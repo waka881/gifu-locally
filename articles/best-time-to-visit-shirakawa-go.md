@@ -96,6 +96,8 @@ Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-ta
 
 For the deepest snow, see [Shirakawa-go in February](shirakawa-go-in-february.html).
 
+For the end of the snow season, see [Shirakawa-go in March](shirakawa-go-in-march.html).
+
 ## FAQ
 
 ### What month is best to visit Shirakawa-go?

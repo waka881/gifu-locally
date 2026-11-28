@@ -95,6 +95,8 @@ Going in January? See [Shirakawa-go in January](shirakawa-go-in-january.html) fo
 
 Going in December? See [Shirakawa-go in December](shirakawa-go-in-december.html) for the first deep snow, buses and tours.
 
+Going in March? See [Shirakawa-go in March](shirakawa-go-in-march.html) for the last of the snow.
+
 ## FAQ
 
 ### Is Shirakawa-go worth visiting in winter?

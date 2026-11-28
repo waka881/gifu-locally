@@ -62,6 +62,8 @@ Choose March for the last of the snow and the winter lights; choose mid-April fo
 
 **Before you go:** you'll rely on your phone for bus times, weather and opening hours. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Adding Shirakawa-go? See [Shirakawa-go in March](shirakawa-go-in-march.html) for the late snow, hours and tours.
+
 ## FAQ
 
 ### Is there snow in Takayama in March?

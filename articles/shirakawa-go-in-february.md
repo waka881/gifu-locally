@@ -60,6 +60,8 @@ Warm, waterproof boots with grip, a warm coat, gloves and a hat: daily lows aver
 
 Going in January instead? See [Shirakawa-go in January](shirakawa-go-in-january.html) for the light-up and tours.
 
+Going in March? See [Shirakawa-go in March](shirakawa-go-in-march.html) for the late snow and opening hours.
+
 ## FAQ
 
 ### Is February a good time to visit Shirakawa-go?

@@ -3,7 +3,7 @@ title: "Shirakawa-go from Kanazawa: Day Trip by Bus or Guided Tour"
 description: "How to visit Shirakawa-go from Kanazawa: the express bus (about 1 hour 20 minutes, ¥2,800; ¥2,900 from December 1, 2026), reservations, luggage, winter delays, a sample day and guided tours that add Takayama."
 summary: Kanazawa is the closest big city to Shirakawa-go, about 1 hour 20 minutes by express bus from Kanazawa Station to Shirakawago Bus Terminal, and the adult fare is ¥2,800 (¥2,900 from December 1, 2026) one way. Book seats in advance through Japan Bus Online, plan 2–3 hours in the village, and allow extra time in winter, when delays of two hours or more can happen. A guided day tour from Kanazawa can add Takayama in 8–10 hours.
 status: 公開
-facts_checked: 2026-11-02
+facts_checked: 2026-11-29
 cta: https://www.klook.com/activity/101875-shirakawago-takayama-join-one-day-bus-tour-kanazawa/|Shirakawa-go and Takayama day tour from Kanazawa|8–10 hour guided bus tour covering both towns, departing Kanazawa. See dates, itinerary and reviews on Klook.|Check dates
 image: Overview of Ogimachi, Shirakawa, from the Ogimachi Castle observation point.jpg
 image_alt: Ogimachi village in Shirakawa-go seen from the observation point
@@ -26,13 +26,13 @@ If you are staying in Kanazawa, Shirakawa-go is one of the easiest day trips you
 | Winter | Delays of two hours or more can occur |
 | Alternative | Guided day tour from Kanazawa, 8–10 hours, adding Takayama |
 
-*Sources: [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/); [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/); [Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of October 2026.*
+*Sources: [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/); [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/); [Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of November 2026.*
 
 ## How do you get from Kanazawa to Shirakawa-go by bus?
 
-The express bus leaves from Kanazawa Station and takes about 1 hour 20 minutes to Shirakawago Bus Terminal. The village is about 1 minute on foot from the terminal, so the whole trip is about 1 hour 30 minutes ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/), as of October 2026).
+The express bus leaves from Kanazawa Station and takes about 1 hour 20 minutes to Shirakawago Bus Terminal. The village is about 1 minute on foot from the terminal, so the whole trip is about 1 hour 30 minutes ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/), as of November 2026).
 
-The bus is part of the line that runs between Takayama, Shirakawa-go and Kanazawa, Takaoka or Toyama. Nohi Bus lists the adult fare between Shirakawa-go and Kanazawa as **¥2,800 (¥2,900 from December 1, 2026) one way**, and between Shirakawa-go and Toyama as ¥2,400 ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of October 2026).
+The bus is part of the line that runs between Takayama, Shirakawa-go and Kanazawa, Takaoka or Toyama. Nohi Bus lists the adult fare between Shirakawa-go and Kanazawa as **¥2,800 (¥2,900 from December 1, 2026) one way**, and between Shirakawa-go and Toyama as ¥2,400 ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026).
 
 **Reservations:** services marked "R" on the timetable need a reserved seat, and reserved services can be booked online through Japan Bus Online. Mobile tickets are only for non-reserved buses (same source). The Tourist Association also links to the reservation pages of Gifu Bus, Nohi Bus and Hokuriku Hida 3-Star Road ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/)). Book your return bus at the same time as the outbound one: it sets how long you can stay.
 
@@ -42,7 +42,7 @@ Flying in? The Tourist Association says the Komatsu Airport Limousine Bus reache
 
 ## What can you see in a day?
 
-The Tourist Association estimates that walking around the village takes about 2–3 hours ([Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of October 2026). A simple plan:
+The Tourist Association estimates that walking around the village takes about 2–3 hours ([Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of November 2026). A simple plan:
 
 | Time | Plan |
 |---|---|
@@ -52,7 +52,7 @@ The Tourist Association estimates that walking around the village takes about 2�
 | Early afternoon | Lunch, then Gassho-zukuri Minkaen open-air museum (¥600) |
 | Afternoon | Bus back to Kanazawa, or on to Takayama |
 
-*Sources: [Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/); [Wada House](https://shirakawa-go.gr.jp/en/active/13/); [Gassho-zukuri Minkaen](https://shirakawa-go.gr.jp/en/active/7/), as of October 2026.*
+*Sources: [Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/); [Wada House](https://shirakawa-go.gr.jp/en/active/13/); [Gassho-zukuri Minkaen](https://shirakawa-go.gr.jp/en/active/7/), as of November 2026.*
 
 Go up to the viewpoint early: the shuttle's last run is 14:40. More on each sight is in our [Shirakawa-go guide](shirakawa-go-from-nagoya.html).
 
@@ -68,12 +68,12 @@ Go up to the viewpoint early: the shuttle's last run is 14:40. More on each sigh
 
 | | Express bus | Guided day tour from Kanazawa |
 |---|---|---|
-| Cost | ¥2,800 (¥2,900 from Dec 1, 2026) each way | Higher; varies by date |
-| Places | Shirakawa-go (add Takayama yourself) | Shirakawa-go and Takayama, including the Takayama Festival Floats Exhibition Hall on one tour |
+| Cost | ¥2,800 (¥2,900 from Dec 1, 2026) each way | From US$202.09 |
+| Places | Shirakawa-go (add Takayama yourself) | Shirakawa-go and Takayama's old town; English-speaking licensed guide |
 | Time | Your own pace within your bus times | 8–10 hours, fixed schedule |
 | Booking | Reserve two bus seats | One booking |
 
-*Tour details from the [Klook listing](https://www.klook.com/activity/101875-shirakawago-takayama-join-one-day-bus-tour-kanazawa/), as of October 2026.*
+*Tour details from the [Klook listing](https://www.klook.com/activity/101875-shirakawago-takayama-join-one-day-bus-tour-kanazawa/), as of November 29, 2026; rated 4.7 from 15 reviews.*
 
 **Choose the bus** if you only want Shirakawa-go and are happy to book seats. **Choose a tour** if you want Takayama too and don't want to plan two bus legs. Compare the time in each place before booking.
 
@@ -95,11 +95,11 @@ Before you go: [Shirakawa-go practical tips](shirakawa-go-practical-tips.html) c
 
 ### How long is the bus from Kanazawa to Shirakawa-go?
 
-About 1 hour 20 minutes from Kanazawa Station to Shirakawago Bus Terminal, or about 1 hour 30 minutes including the short walk to the village ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/), as of October 2026).
+About 1 hour 20 minutes from Kanazawa Station to Shirakawago Bus Terminal, or about 1 hour 30 minutes including the short walk to the village ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/), as of November 2026).
 
 ### How much is the bus from Kanazawa to Shirakawa-go?
 
-Nohi Bus lists the adult fare between Shirakawa-go and Kanazawa as ¥2,800 (¥2,900 from December 1, 2026) one way ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of October 2026).
+Nohi Bus lists the adult fare between Shirakawa-go and Kanazawa as ¥2,800 (¥2,900 from December 1, 2026) one way ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026).
 
 ### Do I need to reserve the bus from Kanazawa to Shirakawa-go?
 
@@ -110,4 +110,4 @@ Check the timetable: services marked "R" need a reserved seat, and they can be b
 If you want to see the thatched gassho-style farmhouses, it is one of the shortest ways to reach them, with about 2–3 hours needed in the village. Read [Is Shirakawa-go worth visiting?](is-shirakawa-go-worth-visiting.html) to decide.
 
 ---
-*Prices, timetables and booking rules change. Check official sources before you travel. Facts last checked: 2026-11-02.*
+*Prices, timetables and booking rules change. Check official sources before you travel. Facts last checked: 2026-11-29.*
