@@ -98,6 +98,8 @@ For the deepest snow, see [Shirakawa-go in February](shirakawa-go-in-february.ht
 
 For the end of the snow season, see [Shirakawa-go in March](shirakawa-go-in-march.html).
 
+For the spring season, see [Shirakawa-go in April](shirakawa-go-in-april.html).
+
 ## FAQ
 
 ### What month is best to visit Shirakawa-go?

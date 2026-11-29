@@ -60,6 +60,8 @@ Travelling in March? See [Takayama in March](takayama-in-march.html) for the wea
 
 Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-takayama.html) for a month-by-month table of weather and festivals.
 
+Adding Shirakawa-go? See [Shirakawa-go in April](shirakawa-go-in-april.html) for cherry blossoms, buses and tours.
+
 ## FAQ
 
 ### When is the Takayama Spring Festival?

@@ -3,7 +3,7 @@ title: "Shinhotaka Ropeway: Tickets, Getting There from Takayama and Is It Worth
 description: "Shinhotaka Ropeway guide: Japan's only two-storey gondola to 2,156 m in the Northern Alps. Fares, departures, the bus from Takayama, parking, winter temperatures and tips."
 summary: The Shinhotaka Ropeway in Okuhida carries you in two stages, including Japan's only two-storey gondola, from 1,117 m to an observation deck at 2,156 m with a 360-degree view of the Northern Alps. The adult round trip costs ¥3,800, it runs year-round every 30 minutes (weather permitting), and the Nohi Bus from Takayama takes about 1 hour 35–45 minutes (¥2,200). Dress warmly: the operator lists January temperatures of −7°C to −10°C.
 status: 公開
-facts_checked: 2026-11-02
+facts_checked: 2026-11-29
 cta: https://www.klook.com/activity/134705-shin-hotaka-ropeway-round-trip-ticket/|Shinhotaka Ropeway round-trip ticket|Mobile ticket for both ropeways, Shinhotaka Onsen to Nishi-Hotakaguchi. Check price and conditions on Klook.|Get tickets
 image: Shinhotaka Ropeway 003.jpg
 image_alt: View of the Northern Alps from the Shinhotaka Ropeway
@@ -45,7 +45,7 @@ The second ropeway uses what the operator calls Japan's only two-storey gondola 
 | No.1 only: Shinhotaka Onsen ↔ Nabedaira Kogen | ¥700 | ¥500 | ¥350 |
 | No.2 only: Shirakabadaira ↔ Nishi-Hotakaguchi | ¥3,700 | ¥2,300 | ¥1,850 |
 
-*Source: [Shinhotaka Ropeway](https://shinhotaka-ropeway.jp/en/price/), as of October 2026. Children are elementary school age; junior high students and older pay adult fares.*
+*Source: [Shinhotaka Ropeway](https://shinhotaka-ropeway.jp/en/price/), as of November 29, 2026. Children are elementary school age; junior high students and older pay adult fares.*
 
 Bags over 6 kg need a baggage ticket (¥1,000 round trip for the whole route). Uphill tickets are valid only on the day of issue (same source). You can also buy a [mobile round-trip ticket on Klook](https://www.klook.com/activity/134705-shin-hotaka-ropeway-round-trip-ticket/); it must be activated on your phone on the day, with an internet connection, and screenshots are not accepted.
 
@@ -105,4 +105,4 @@ Take the Nohi Bus Shinhotaka Line from Takayama Bus Terminal. It takes about 1 h
 Yes, it is open year-round, but it can stop for strong winds and closes for inspection once or twice a year. Average January temperatures are listed at −7°C to −10°C ([Shinhotaka Ropeway FAQ](https://shinhotaka-ropeway.jp/en/faq/)).
 
 ---
-*Prices, timetables and operating conditions change. Check official sources before you go. Facts last checked: 2026-11-02.*
+*Prices, timetables and operating conditions change. Check official sources before you go. Facts last checked: 2026-11-29.*
