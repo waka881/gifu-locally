@@ -62,6 +62,8 @@ Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-ta
 
 Adding Shirakawa-go? See [Shirakawa-go in April](shirakawa-go-in-april.html) for cherry blossoms, buses and tours.
 
+Adding Shirakawa-go in May? See [Shirakawa-go in May](shirakawa-go-in-may.html) for the weather, Golden Week and buses.
+
 ## FAQ
 
 ### When is the Takayama Spring Festival?

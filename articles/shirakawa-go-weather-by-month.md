@@ -67,6 +67,8 @@ For a December trip, see [Shirakawa-go in December](shirakawa-go-in-december.htm
 
 For a spring trip, see [Shirakawa-go in April](shirakawa-go-in-april.html).
 
+For a May trip, see [Shirakawa-go in May](shirakawa-go-in-may.html).
+
 ## FAQ
 
 ### Does Shirakawa-go have snow?

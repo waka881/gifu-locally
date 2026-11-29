@@ -55,7 +55,7 @@ On the association's list, 35 of the 42 places have a booking button that goes t
 
 [[cta|https://www.klook.com/en-US/destination/p60271486-gero-onsen/3-hotel/|Ryokan and hotels in Gero Onsen|Compare riverside ryokan and station hotels for your dates on Klook.|See stays]]
 
-Combining Gero with Takayama? Klook sells a [2-day bus ticket covering Takayama and Gero Onsen](https://www.klook.com/activity/179451-hida-takayama-gero-onsen-2-day-free-ticket/). See also [Nagoya to Gero Onsen](nagoya-to-gero-onsen.html), [Is Gero Onsen worth visiting?](is-gero-onsen-worth-visiting.html), [Gero vs Okuhida](gero-vs-okuhida-onsen.html) and [where to stay for a ryokan night: Takayama, Gero or Okuhida](takayama-gero-okuhida-ryokan.html).
+Combining Gero with Takayama? Klook sells a [2-day bus ticket](https://www.klook.com/activity/179451-hida-takayama-gero-onsen-2-day-free-ticket/) with unlimited rides between the Takayama Nohi Bus Center and Gero Onsen, in front of Gero Station, for US$12.79 for adults (as of November 30, 2026). See also [Nagoya to Gero Onsen](nagoya-to-gero-onsen.html), [Is Gero Onsen worth visiting?](is-gero-onsen-worth-visiting.html), [Gero vs Okuhida](gero-vs-okuhida-onsen.html) and [where to stay for a ryokan night: Takayama, Gero or Okuhida](takayama-gero-okuhida-ryokan.html).
 
 Getting there from Kansai? See [Osaka or Kyoto to Gero Onsen](osaka-kyoto-to-gero-onsen.html).
 

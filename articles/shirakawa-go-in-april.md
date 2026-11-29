@@ -63,6 +63,8 @@ You can, but book early. The Spring Takayama Festival is on April 14–15 every 
 
 **Before you go:** you'll rely on your phone for bus tickets and maps on this trip. Our [Japan eSIM guide](japan-esim-gifu.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Going later in spring? See [Shirakawa-go in May](shirakawa-go-in-may.html), the sunniest month.
+
 ## FAQ
 
 ### When are the cherry blossoms in Shirakawa-go?

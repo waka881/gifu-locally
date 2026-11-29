@@ -100,6 +100,8 @@ For the end of the snow season, see [Shirakawa-go in March](shirakawa-go-in-marc
 
 For the spring season, see [Shirakawa-go in April](shirakawa-go-in-april.html).
 
+For sunny spring weather, see [Shirakawa-go in May](shirakawa-go-in-may.html).
+
 ## FAQ
 
 ### What month is best to visit Shirakawa-go?
