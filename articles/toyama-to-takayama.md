@@ -72,6 +72,8 @@ Both the Hida and the bus arrive by JR Takayama Station, so a hotel near the sta
 
 Going on into the mountains? The [Tateyama Kurobe Alpine Route](tateyama-kurobe-alpine-route-from-takayama.html) is reached from Takayama by the Hida to Toyama (about 90 minutes) and a local train to Tateyama (about 1 hour), from mid-April.
 
+Want to stop at Shirakawa-go on the way? See [Shirakawa-go from Toyama or Takaoka](shirakawa-go-from-toyama-takaoka.html).
+
 ## FAQ
 
 ### How long does it take from Toyama to Takayama?

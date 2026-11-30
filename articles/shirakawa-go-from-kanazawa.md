@@ -91,6 +91,8 @@ Not sure whether to base yourself in Kanazawa or Takayama? See [where to stay fo
 
 Before you go: [Shirakawa-go practical tips](shirakawa-go-practical-tips.html) covers coin lockers, entry fees, the observatory shuttle and money exchange.
 
+Coming from Toyama or Takaoka instead? See [Shirakawa-go from Toyama or Takaoka](shirakawa-go-from-toyama-takaoka.html).
+
 ## FAQ
 
 ### How long is the bus from Kanazawa to Shirakawa-go?

@@ -67,6 +67,8 @@ Want to stay overnight in a thatched house? See [staying overnight in Shirakawa-
 
 **Before you go:** you'll rely on your phone for bus times and maps between the villages. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Starting from the Hokuriku Shinkansen? See [Shirakawa-go from Toyama or Takaoka](shirakawa-go-from-toyama-takaoka.html).
+
 ## FAQ
 
 ### Is Gokayama part of the Shirakawa-go World Heritage site?
