@@ -38,7 +38,7 @@ Not in 2027. The light-up evenings are January 11, 17, 24 and 31, 2027 ([Nohi Bu
 
 ## How do you get to Shirakawa-go in February?
 
-By bus or tour is simplest. The express bus from Takayama takes about 50 minutes, ¥2,900 one way for adults from December 1, 2026, but in winter Nohi Bus warns of delays of two hours or more from heavy snow, expressway closures or traffic waiting to park ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)). If you drive, Shirakawa Village says studless tyres are required and recommends chains and a 4WD vehicle ([Shirakawa Village FAQ](https://www.vill.shirakawa.lg.jp/1466.htm)). Routes are compared in [Takayama to Shirakawa-go](takayama-to-shirakawa-go.html) and [Shirakawa-go from Nagoya](shirakawa-go-from-nagoya.html).
+By bus or tour is simplest. The express bus from Takayama takes about 50 minutes, ¥2,900 one way for adults (since December 1, 2026), but in winter Nohi Bus warns of delays of two hours or more from heavy snow, expressway closures or traffic waiting to park ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)). If you drive, Shirakawa Village says studless tyres are required and recommends chains and a 4WD vehicle ([Shirakawa Village FAQ](https://www.vill.shirakawa.lg.jp/1466.htm)). Routes are compared in [Takayama to Shirakawa-go](takayama-to-shirakawa-go.html) and [Shirakawa-go from Nagoya](shirakawa-go-from-nagoya.html).
 
 | Option | From | What you get |
 |---|---|---|

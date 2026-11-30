@@ -54,7 +54,7 @@ Takayama is a mountain town in northern Gifu with a preserved merchant quarter, 
 
 | Day trip | How to get there | Season | Our guide |
 |---|---|---|---|
-| Shirakawa-go | Express bus, about 50 min, ¥2,800 | All year | [Takayama to Shirakawa-go](takayama-to-shirakawa-go.html) |
+| Shirakawa-go | Express bus, about 50 min, ¥2,900 | All year | [Takayama to Shirakawa-go](takayama-to-shirakawa-go.html) |
 | Shirakawa-go + Gokayama | Day tour from the Nohi Bus Center | All year | [Gokayama vs Shirakawa-go](gokayama-vs-shirakawa-go.html) |
 | Hida Furukawa | Train, about 15 min | All year | [Hida Furukawa or Takayama?](hida-furukawa-or-takayama.html) |
 | Okuhida and Shinhotaka Ropeway | Nohi Bus, about 1 h 35–45 min, ¥2,200 | All year (fewer buses in winter) | [Shinhotaka Ropeway](shinhotaka-ropeway.html) |
@@ -111,7 +111,7 @@ Walk Sanmachi, visit Takayama Jinya and either Hida Folk Village or a sake brewe
 
 ### What is the best day trip from Takayama?
 
-Shirakawa-go is the most popular, about 50 minutes by express bus for ¥2,800 one way ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)).
+Shirakawa-go is the most popular, about 50 minutes by express bus for ¥2,900 one way ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)).
 
 ---
 *Hours and prices change. Check each sight before you go. Facts last checked: 2026-11-03.*

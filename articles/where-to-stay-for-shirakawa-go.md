@@ -1,7 +1,7 @@
 ---
 title: "Where to Stay for Shirakawa-go: Takayama, Kanazawa or a Night in the Village?"
 description: "Choosing a base for Shirakawa-go? Compare Takayama (about 50 minutes by bus, first bus 7:20), Kanazawa (about 1 hour 15 minutes, first bus 8:10) and staying in the village itself (41 places listed by the Tourist Association), with bus fares, times and who each suits."
-summary: For most travellers the best base for Shirakawa-go is Takayama, about 50 minutes away by bus (¥2,800 one way, ¥2,900 from December 1, 2026) with the first bus at 7:20, arriving 8:10; choose Kanazawa if you want a bigger city or are coming on the Hokuriku Shinkansen (about 1 hour 15 minutes by bus, first bus 8:10 arriving 9:25), and stay in the village itself (41 places listed by the Shirakawa-go Tourist Association) if you want to see it early and in the evening.
+summary: For most travellers the best base for Shirakawa-go is Takayama, about 50 minutes away by bus (¥2,900 one way) with the first bus at 7:20, arriving 8:10; choose Kanazawa if you want a bigger city or are coming on the Hokuriku Shinkansen (about 1 hour 15 minutes by bus, first bus 8:10 arriving 9:25), and stay in the village itself (41 places listed by the Shirakawa-go Tourist Association) if you want to see it early and in the evening.
 status: 公開
 facts_checked: 2026-11-12
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Base yourself in Takayama|The Shirakawa-go buses leave from the bus center next to JR Takayama Station. Compare hotels nearby on Klook.|See stays
@@ -20,7 +20,7 @@ Shirakawa-go is a small village, so most visitors sleep in Takayama or Kanazawa 
 | | Takayama | Kanazawa | In Shirakawa-go |
 |---|---|---|---|
 | Bus to the village | About 50 min | About 1 h 15 min | None needed |
-| Adult fare, one way | ¥2,800 (¥2,900 from Dec 1, 2026) | ¥2,800 (¥2,900 from Dec 1, 2026) | — |
+| Adult fare, one way | ¥2,900 | ¥2,900 | — |
 | First bus (arrives) | 7:20 (8:10) | 8:10 (9:25) | — |
 | Getting there | Limited Express Hida from Nagoya, about 2 h 20 min | Hokuriku Shinkansen from Tokyo, about 2 h 28 min | Bus from Takayama or Kanazawa |
 | Places to stay | Hotels near the station, ryokan | City hotels | 41 listed, including gassho farmhouse inns |
@@ -68,7 +68,7 @@ Yes. The Shirakawa-go Tourist Association lists 41 places to stay, including gas
 
 ### How much is the bus to Shirakawa-go?
 
-¥2,800 one way from Takayama or Kanazawa, ¥2,900 from December 1, 2026 (same source).
+¥2,900 one way from Takayama or Kanazawa (since December 1, 2026) (same source).
 
 ---
 *Prices and timetables change. Check Nohi Bus and the Tourist Association before you travel. Facts last checked: 2026-11-12.*

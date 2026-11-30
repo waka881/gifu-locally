@@ -54,7 +54,7 @@ The bus leaves from the Takayama Nohi Bus Center next to JR Takayama Station; ge
 | | Hida Folk Village | Shirakawa-go |
 |---|---|---|
 | What it is | Open-air museum of houses moved from around Hida | A living village; UNESCO World Heritage |
-| From Takayama | About 10 min by bus (¥210) | About 50 min by bus (¥2,800) |
+| From Takayama | About 10 min by bus (¥210) | About 50 min by bus (¥2,900) |
 | Entry | ¥700 | Some houses charge (e.g. Wada House ¥400) |
 | Time needed | Not stated; about 1–2 hours (our estimate) | 2–3 hours suggested |
 

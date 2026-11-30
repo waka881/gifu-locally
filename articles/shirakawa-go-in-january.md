@@ -60,7 +60,7 @@ Very snowy. The Japan Meteorological Agency's 1991–2020 averages for Shirakawa
 
 ## What about January days without the light-up?
 
-The village is open by day, but on other nights day visitors are not admitted after dark, to protect residents' lives and privacy ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/events/106/)). The route bus from Takayama takes about 50 minutes and costs ¥2,900 one way from December 1, 2026, and Nohi Bus warns of delays of two hours or more from heavy snow, expressway closures or traffic waiting to park ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)). If you drive, Shirakawa Village says studless tyres are required and recommends chains and 4WD ([Shirakawa Village FAQ](https://www.vill.shirakawa.lg.jp/1466.htm)). See [Takayama to Shirakawa-go](takayama-to-shirakawa-go.html), and for the next month, [Shirakawa-go in February](shirakawa-go-in-february.html).
+The village is open by day, but on other nights day visitors are not admitted after dark, to protect residents' lives and privacy ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/events/106/)). The route bus from Takayama takes about 50 minutes and costs ¥2,900 one way (since December 1, 2026), and Nohi Bus warns of delays of two hours or more from heavy snow, expressway closures or traffic waiting to park ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)). If you drive, Shirakawa Village says studless tyres are required and recommends chains and 4WD ([Shirakawa Village FAQ](https://www.vill.shirakawa.lg.jp/1466.htm)). See [Takayama to Shirakawa-go](takayama-to-shirakawa-go.html), and for the next month, [Shirakawa-go in February](shirakawa-go-in-february.html).
 
 ## Where should you stay?
 

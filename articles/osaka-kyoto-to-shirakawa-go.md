@@ -20,7 +20,7 @@ There is no direct train or bus from Osaka or Kyoto to Shirakawa-go. You go via 
 | Route | Time | Adult fare | Good for |
 |---|---|---|---|
 | Shinkansen to Nagoya + express bus from Meitetsu Bus Center | About 3 h 45 min from Shin-Osaka | Shinkansen (check JR) + bus ¥3,600–¥4,700 | Fastest; a long day trip |
-| Nohi Bus to Takayama + bus to Shirakawa-go | 5 h 40 min + 50 min, best split over two days | ¥6,500 (Kyoto) / ¥7,000 (Osaka) + ¥2,800 | Seeing Takayama too |
+| Nohi Bus to Takayama + bus to Shirakawa-go | 5 h 40 min + 50 min, best split over two days | ¥6,500 (Kyoto) / ¥7,000 (Osaka) + ¥2,900 | Seeing Takayama too |
 | By car | About 4 h | Fuel, tolls; parking ¥2,000 | Groups; flexible stops |
 
 *Sources: [Shirakawa-go Tourist Association, access](https://shirakawa-go.gr.jp/en/access/); [Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html); [Nohi Bus, Takayama–Kyoto/Osaka](https://www.nouhibus.co.jp/highwaybus/osaka_en/); [Nohi Bus, Shirakawa-go line](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026.*
@@ -45,7 +45,7 @@ Yes. Nohi Bus runs reserved buses from Osaka (Namba OCAT and Osaka Station) and 
 
 *Source: [Nohi Bus](https://www.nouhibus.co.jp/highwaybus/osaka_en/), as of November 2026; an extra summer departure ran in 2025. Fares to Takayama: ¥6,500 from Kyoto, ¥7,000 from Osaka.*
 
-Stay the night in Takayama, then take the 50-minute bus to Shirakawa-go (¥2,800) the next morning and continue to Kanazawa or return to Takayama. See [Takayama to Shirakawa-go](takayama-to-shirakawa-go.html) and [Takayama to Kanazawa by bus](takayama-to-kanazawa-bus.html). For trains to Takayama instead, see [Osaka or Kyoto to Takayama](osaka-kyoto-to-takayama.html).
+Stay the night in Takayama, then take the 50-minute bus to Shirakawa-go (¥2,900) the next morning and continue to Kanazawa or return to Takayama. See [Takayama to Shirakawa-go](takayama-to-shirakawa-go.html) and [Takayama to Kanazawa by bus](takayama-to-kanazawa-bus.html). For trains to Takayama instead, see [Osaka or Kyoto to Takayama](osaka-kyoto-to-takayama.html).
 
 [[cta|https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Stay near the Takayama bus center|Arrive from Kyoto or Osaka, and catch the morning bus to Shirakawa-go. Compare hotels on Klook.|See stays]]
 

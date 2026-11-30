@@ -40,8 +40,8 @@ The Tourist Association says that in recent years the first snow falls around ea
 
 | From | How | Time | Adult fare (one way) |
 |---|---|---|---|
-| Takayama | Nohi Bus | About 50 min | ¥2,800 |
-| Kanazawa | Express bus | About 1 h 20 min | ¥2,800 |
+| Takayama | Nohi Bus | About 50 min | ¥2,900 |
+| Kanazawa | Express bus | About 1 h 20 min | ¥2,900 |
 | Nagoya (Meitetsu Bus Center) | Highway bus | About 2 h 30 min (2 h 50 min from Nagoya Station) | ¥3,600–¥4,700 by date |
 
 *Sources: [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/); [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/); [Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of October 2026.*

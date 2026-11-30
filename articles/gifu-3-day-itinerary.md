@@ -1,7 +1,7 @@
 ---
 title: "Gifu 3-Day Itinerary: Gero Onsen, Takayama and Shirakawa-go from Nagoya"
 description: "A 3-day Gifu itinerary from Nagoya: a ryokan night in Gero Onsen, a day in Takayama's old town, and a morning market plus Shirakawa-go on day 3, with train and bus times, fares and where to stay, from official sources."
-summary: For three days in Gifu from Nagoya, take the Limited Express Hida to Gero Onsen (about 1 h 30–40 min) for a ryokan night on day 1, continue to Takayama (about 45–60 min) for the old town and Takayama Jinya on day 2, and on day 3 visit a morning market and Shirakawa-go (about 50 min by bus, ¥2,800; ¥2,900 from December 1, 2026) before returning to Nagoya or going on to Kanazawa. Book the Shirakawa-go buses in advance, and note that Takayama adds an accommodation tax of ¥100–¥300 per person per night.
+summary: For three days in Gifu from Nagoya, take the Limited Express Hida to Gero Onsen (about 1 h 30–40 min) for a ryokan night on day 1, continue to Takayama (about 45–60 min) for the old town and Takayama Jinya on day 2, and on day 3 visit a morning market and Shirakawa-go (about 50 min by bus, ¥2,900) before returning to Nagoya or going on to Kanazawa. Book the Shirakawa-go buses in advance, and note that Takayama adds an accommodation tax of ¥100–¥300 per person per night.
 status: 公開
 facts_checked: 2026-11-13
 cta: https://www.klook.com/en-US/destination/p60271486-gero-onsen/3-hotel/|Book your Gero Onsen ryokan night|Hot spring inns along the Hida River, a direct train ride from Nagoya. Compare prices and availability on Klook.|See stays
@@ -29,8 +29,8 @@ Want other options than this route? See [things to do in Gifu](things-to-do-in-g
 |---|---|---|---|
 | Nagoya → Gero | Limited Express Hida | About 1 h 30–40 min | Base fare + ¥2,390 reserved-seat charge (normal season) |
 | Gero → Takayama | JR train | About 45–60 min | — |
-| Takayama → Shirakawa-go | Nohi Bus | About 50 min | ¥2,800 (¥2,900 from Dec 1, 2026) |
-| Shirakawa-go → Kanazawa | Express bus | About 1 h 15 min | ¥2,800 (¥2,900 from Dec 1, 2026) |
+| Takayama → Shirakawa-go | Nohi Bus | About 50 min | ¥2,900 |
+| Shirakawa-go → Kanazawa | Express bus | About 1 h 15 min | ¥2,900 |
 | Takayama → Nagoya | Limited Express Hida | About 2 h 20 min | — |
 
 *Sources: [Visit Gifu](https://visitgifu.com/how-to-get-to/nagoya); [JR Central press release](https://jr-central.co.jp/news/release/_pdf/000044393.pdf); [JR Central](https://global.jr-central.co.jp/en/goldenroute/itineraries/takayama-gero-craftsmanship-onsen/); [JR Central, Hida-Takayama](https://global.jr-central.co.jp/en/goldenroute/area/hida-takayama/); [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026.*
@@ -64,7 +64,7 @@ For dinner, see our [Hida beef guide](hida-beef-takayama.html). Stay near the st
 ## Day 3: How do you fit in the morning market and Shirakawa-go?
 
 - **Morning market:** the Miyagawa and Jinya-mae markets open 7:00–12:00 from April to November and 8:00–12:00 from December to March ([Hida Takayama Tourism](https://www.hida.jp/english/touristattractions/takayamacity/historyandculture/4000162.html), as of November 2026). Go early, around 7:00–8:00 in season.
-- **Shirakawa-go:** buses from the Takayama Nohi Bus Center take about 50 minutes and cost ¥2,800 (¥2,900 from December 1, 2026) one way; most departures need a reserved seat, booked on Japan Bus Online ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)). The Tourist Association suggests 2–3 hours in the village ([Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/)).
+- **Shirakawa-go:** buses from the Takayama Nohi Bus Center take about 50 minutes and cost ¥2,900 one way; most departures need a reserved seat, booked on Japan Bus Online ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)). The Tourist Association suggests 2–3 hours in the village ([Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/)).
 
 **Two ways to end the trip:**
 

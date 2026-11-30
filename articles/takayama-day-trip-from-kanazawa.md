@@ -1,7 +1,7 @@
 ---
 title: "Takayama Day Trip from Kanazawa: Bus Times, Fares, a Guided Tour or Staying the Night"
-description: "Can you do Takayama as a day trip from Kanazawa? Yes: the reserved bus takes about 2 hours 15 minutes (¥4,200, ¥4,400 from December 1, 2026), which leaves about 6 hours in Takayama. Bus times both ways, a sample day, the guided Shirakawa-go & Takayama tour from Kanazawa, and when to stay the night instead."
-summary: Yes, you can visit Takayama as a day trip from Kanazawa by taking the 8:10 reserved bus from Kanazawa Station (arriving 10:25) and the 16:30 bus back (arriving 18:45), about 2 hours 15 minutes each way for ¥4,200 (¥4,400 from December 1, 2026), which gives about 6 hours in Takayama; to add Shirakawa-go in the same day, the guided Shirakawago & Takayama Full Day Tour from Kanazawa on Klook (8–10 hours, English guide, from US$202.09 as listed in November 2026) is simpler, and a night in Takayama lets you see the morning markets.
+description: "Can you do Takayama as a day trip from Kanazawa? Yes: the reserved bus takes about 2 hours 15 minutes (¥4,400), which leaves about 6 hours in Takayama. Bus times both ways, a sample day, the guided Shirakawa-go & Takayama tour from Kanazawa, and when to stay the night instead."
+summary: Yes, you can visit Takayama as a day trip from Kanazawa by taking the 8:10 reserved bus from Kanazawa Station (arriving 10:25) and the 16:30 bus back (arriving 18:45), about 2 hours 15 minutes each way for ¥4,400, which gives about 6 hours in Takayama; to add Shirakawa-go in the same day, the guided Shirakawago & Takayama Full Day Tour from Kanazawa on Klook (8–10 hours, English guide, from US$202.09 as listed in November 2026) is simpler, and a night in Takayama lets you see the morning markets.
 status: 公開
 facts_checked: 2026-11-11
 cta: https://www.klook.com/activity/101875-shirakawago-takayama-join-one-day-bus-tour-kanazawa/|Shirakawa-go and Takayama in one day from Kanazawa|English-speaking guide, Shirakawa-go and Takayama's old town without planning buses. Check dates and price on Klook.|See tour
@@ -20,7 +20,7 @@ Kanazawa and Takayama are linked by a reserved bus that runs through Shirakawa-g
 | | Bus on your own | Guided tour (Klook) | Stay a night in Takayama |
 |---|---|---|---|
 | Time each way | About 2 h 15 min | Included in an 8–10 h day | About 2 h 15 min |
-| Cost | ¥4,200 each way (¥4,400 from Dec 1, 2026) | From US$202.09 per person | Bus fare plus a hotel |
+| Cost | ¥4,400 each way | From US$202.09 per person | Bus fare plus a hotel |
 | Time in Takayama | About 6 h (10:25–16:30) | Not stated on the listing | Evening and the next morning |
 | Shirakawa-go too? | Hard in one day | Yes | Yes, on the way |
 | Morning markets? | Only the last 1.5 hours (they close at 12:00) | Not listed | Yes |
@@ -39,7 +39,7 @@ Nohi Bus lists these through buses between Kanazawa Station and the Takayama Bus
 | 15:00 (from Dec 1, 2026) | 17:00 | 12:50 | 15:05 |
 | 16:00 | 18:15 | 16:30 | 18:45 |
 
-The fare is ¥4,200 one way, rising to ¥4,400 from December 1, 2026. Buses marked "R" on the timetable need a reservation, which you can make on Japan Bus Online or by phone (same source). For a day trip, the 8:10 out and the 16:30 back are the only pair that gives you most of a day. Book both before you go.
+The fare is ¥4,400 one way from December 1, 2026. Buses marked "R" on the timetable need a reservation, which you can make on Japan Bus Online or by phone (same source). For a day trip, the 8:10 out and the 16:30 back are the only pair that gives you most of a day. Book both before you go.
 
 ## What can you see in Takayama in about 6 hours?
 
@@ -75,7 +75,7 @@ Yes. Take the 8:10 bus from Kanazawa Station (arriving 10:25) and the 16:30 back
 
 ### How much is the bus from Kanazawa to Takayama?
 
-¥4,200 one way, rising to ¥4,400 from December 1, 2026 (same source).
+¥4,400 one way from December 1, 2026 (same source).
 
 ### How long is the bus from Kanazawa to Takayama?
 

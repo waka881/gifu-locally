@@ -23,7 +23,7 @@ Takayama, in the mountains of northern Gifu, is a regular stop on central Japan 
 | Main sights | Sanmachi old town (free), Takayama Jinya (¥500), Hida Folk Village (¥700), morning markets (free) |
 | From Nagoya | About 2 h 20 min by Limited Express Hida |
 | From Tokyo | About 4 h by train via Nagoya or Toyama, or about 5 h 30 min by bus from Shinjuku |
-| Shirakawa-go | About 50 min by bus, ¥2,800 (¥2,900 from Dec 1, 2026) |
+| Shirakawa-go | About 50 min by bus, ¥2,900 |
 | How long | 1 night minimum; 2 nights to add Shirakawa-go |
 
 *Sources: [Hida Takayama Tourism](https://www.hida.jp/english/touristattractions/takayamacity/historyandculture/4000153.html); [Takayama Jinya](https://jinya.gifu.jp/en/guide/info/); [Hida Folk Village](https://www.hidanosato-tpo.jp/english12.htm); [JR Central](https://global.jr-central.co.jp/en/goldenroute/area/hida-takayama/); [Hida Takayama Tourism, access](https://www.hida.jp/english/traveltips/practicalguide/4000220.html); [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026.*

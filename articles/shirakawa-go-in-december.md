@@ -23,7 +23,7 @@ December is the month Shirakawa-go turns white. This guide uses the Japan Meteor
 | Snow | 201 cm of snowfall; deepest snow 84 cm on average | November: 12 cm and 5 cm |
 | Light-up | None in December | 2027 dates: January 11, 17, 24 and 31 |
 | Evenings | Day visitors are not admitted after dark | Overnight guests only |
-| Bus from Takayama | About 50 minutes; ¥2,900 one way from December 1 | Some buses off December 29–January 3 |
+| Bus from Takayama | About 50 minutes; ¥2,900 one way since December 1 | Some buses off December 29–January 3 |
 | Driving | Studless tyres required | Chains and 4WD recommended |
 
 *Sources: [JMA, Shirakawa (Gifu) normals 1991–2020](https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=52&block_no=1306&year=&month=&day=&view=); [Nohi Bus, light-up 2027](https://www.nouhibus.co.jp/shirakawa_lightup_2027en/); [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/events/106/); [Nohi Bus, Shirakawa-go line](https://www.nouhibus.co.jp/route_bus/shirakawago_en/); [Shirakawa Village FAQ](https://www.vill.shirakawa.lg.jp/1466.htm), as of November 2026.*
@@ -76,7 +76,7 @@ Mostly, but Nohi Bus says some services on the Takayama–Shirakawa-go line do n
 
 ### How much is the bus from Takayama to Shirakawa-go?
 
-¥2,900 one way for adults from December 1, 2026, taking about 50 minutes (same source).
+¥2,900 one way for adults (since December 1, 2026), taking about 50 minutes (same source).
 
 ---
 *Dates, fares and tours change. Check each official site before you go. Facts last checked: 2026-11-28.*

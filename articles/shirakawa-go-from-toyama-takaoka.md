@@ -24,7 +24,7 @@ By the reserved express bus. Nohi Bus's line runs from Toyama Station and from T
 | Toyama Station | About 1 h 20 min | ¥2,400 | 9:00, 10:10, 12:00 |
 | Takaoka Station | About 1 h 40 min | ¥2,200 | 8:15, 9:20, 12:05, 13:50, 14:45 |
 | Shin-Takaoka Station (boarding only) | About 1 h 25 min | ¥2,200 | 8:30 |
-| Kanazawa Station, for comparison | About 1 h 20 min | ¥2,900 from Dec 1, 2026 | See [Shirakawa-go from Kanazawa](shirakawa-go-from-kanazawa.html) |
+| Kanazawa Station, for comparison | About 1 h 20 min | ¥2,900 | See [Shirakawa-go from Kanazawa](shirakawa-go-from-kanazawa.html) |
 
 *Source: [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), timetable effective December 1, 2026, as of November 30, 2026; times from the scheduled departures and arrivals. Kanazawa time from the [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/).*
 
@@ -55,7 +55,7 @@ Choose Toyama if you are staying there or want the shortest ride. Choose Takaoka
 
 ## Can you go on to Takayama?
 
-Yes. The same line continues from Shirakawa-go to Takayama in about 50 minutes, ¥2,900 one way from December 1, 2026 ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)). That makes a one-way route from the Hokuriku Shinkansen through Shirakawa-go to Takayama; see [Toyama to Takayama](toyama-to-takayama.html), [Tokyo to Shirakawa-go](tokyo-to-shirakawa-go.html) and [where to stay in Takayama](where-to-stay-takayama.html). Coin lockers at Shirakawago Bus Terminal cost ¥500 or ¥1,000 per use, 8:00–17:00 ([Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/)).
+Yes. The same line continues from Shirakawa-go to Takayama in about 50 minutes, ¥2,900 one way (since December 1, 2026) ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)). That makes a one-way route from the Hokuriku Shinkansen through Shirakawa-go to Takayama; see [Toyama to Takayama](toyama-to-takayama.html), [Tokyo to Shirakawa-go](tokyo-to-shirakawa-go.html) and [where to stay in Takayama](where-to-stay-takayama.html). Coin lockers at Shirakawago Bus Terminal cost ¥500 or ¥1,000 per use, 8:00–17:00 ([Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/)).
 
 [[cta|https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Hotels near JR Takayama Station|The Shirakawa-go bus arrives at the Nohi Bus Center next to the station. Compare prices on Klook.|See stays]]
 
@@ -73,7 +73,7 @@ About 1 hour 20 minutes, ¥2,400 one way for adults, with a reservation required
 
 ### Does the Toyama–Shirakawa-go fare change on December 1, 2026?
 
-No. Nohi Bus lists ¥2,400 from Toyama and ¥2,200 from Takaoka both before and after December 1; the Kanazawa and Takayama fares rise from ¥2,800 to ¥2,900 (same source).
+No. Nohi Bus lists ¥2,400 from Toyama and ¥2,200 from Takaoka both before and after December 1; the Kanazawa and Takayama fares rose from ¥2,800 to ¥2,900 (same source).
 
 ### Can I visit Gokayama on the way from Takaoka?
 

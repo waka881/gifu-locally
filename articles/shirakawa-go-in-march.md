@@ -42,7 +42,7 @@ No. The Tourist Association gives mid-April to early May for the cherry blossoms
 
 ## How do you get to Shirakawa-go in March?
 
-By bus or tour. The Nohi Bus express from Takayama takes about 50 minutes and costs ¥2,900 one way for adults from December 1, 2026, and Nohi Bus warns that delays of two hours or more can happen from heavy snow, expressway closures or traffic waiting to park ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)). If you drive in the snow season, Shirakawa Village says studless tyres are required and recommends chains and 4WD ([Shirakawa Village FAQ](https://www.vill.shirakawa.lg.jp/1466.htm)).
+By bus or tour. The Nohi Bus express from Takayama takes about 50 minutes and costs ¥2,900 one way for adults (since December 1, 2026), and Nohi Bus warns that delays of two hours or more can happen from heavy snow, expressway closures or traffic waiting to park ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)). If you drive in the snow season, Shirakawa Village says studless tyres are required and recommends chains and 4WD ([Shirakawa Village FAQ](https://www.vill.shirakawa.lg.jp/1466.htm)).
 
 | Option | From | What you get |
 |---|---|---|

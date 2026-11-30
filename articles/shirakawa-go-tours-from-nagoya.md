@@ -43,7 +43,7 @@ Two hours is enough for the main sights: the Shirakawa-go Tourist Association es
 |---|---|---|
 | Getting there | Coach from Nagoya Station, seat guaranteed | Highway bus from Nagoya, about 2 h 50 min from Nagoya Station (2 h 30 min from Meitetsu Bus Center) |
 | Cost | Listed from about US$45–50 per person on Klook (October 2026), lunch extra on most tours | ¥3,600–¥4,700 one way by date, so roughly ¥7,200–¥9,400 return |
-| Takayama too? | Included | Add the Takayama–Shirakawa-go bus (¥2,800) and the train back to Nagoya |
+| Takayama too? | Included | Add the Takayama–Shirakawa-go bus (¥2,900) and the train back to Nagoya |
 | Time in Shirakawa-go | About 2 hours | As long as you like, until the last bus |
 | Reservations | One booking | Reserved seats needed on most buses |
 

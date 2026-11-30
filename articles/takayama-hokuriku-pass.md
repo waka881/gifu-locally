@@ -49,8 +49,8 @@ It depends on how much of the route you use. These are fares on the route that w
 | Part of the route | Price without the pass | Source |
 |---|---|---|
 | Limited Express Hida, Nagoya–Takayama: reserved seat charge only | ¥2,730 (base fare extra) | [JR Central](https://jr-central.co.jp/news/release/_pdf/000044393.pdf), July 2025 |
-| Nohi Bus Takayama–Shirakawa-go | ¥2,800 | [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/) |
-| Bus Shirakawa-go–Kanazawa | ¥2,800 | [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/) |
+| Nohi Bus Takayama–Shirakawa-go | ¥2,900 | [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/) |
+| Bus Shirakawa-go–Kanazawa | ¥2,900 | [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/) |
 | **Subtotal before JR base fares and the trip on from Kanazawa** | **¥8,330** | |
 
 The pass costs ¥19,800, so on the classic route the rest has to come from the JR base fare from Nagoya to Takayama and the trip from Kanazawa onward to Kyoto, Osaka or Kansai Airport. Check those two prices for your dates in a route search, add them to ¥8,330, and compare with ¥19,800.

@@ -23,7 +23,7 @@ December brings the first real snow to Takayama and the run-up to the New Year h
 | Winter illumination | From December 1, 16:30–21:30 | Nakabashi Bridge and Miyagawa River area |
 | Morning markets | Daily, 8:00–12:00 | Miyagawa and Jinya-mae |
 | Takayama Jinya | 8:45–16:30; closed December 29–January 3 | ¥500 for adults |
-| Takayama–Shirakawa-go bus | ¥2,900 one way from December 1, 2026 | Was ¥2,800 |
+| Takayama–Shirakawa-go bus | ¥2,900 one way (since December 1, 2026) | Was ¥2,800 |
 | Okuhida ice illuminations | From late December | Aodaru at Fukuji Onsen, free |
 | Gero Onsen fireworks | December 5, 12, 19 and 24, 2026, from 20:00 | About 5 minutes on foot from JR Gero Station |
 
@@ -47,7 +47,7 @@ Takayama Jinya is closed from December 29 to January 3 ([Takayama Jinya](https:/
 
 ## What changes for buses from December 1, 2026?
 
-Nohi Bus revises fares and timetables from December 1, 2026: Takayama to Shirakawa-go goes from ¥2,800 to ¥2,900, Takayama to Kanazawa from ¥4,200 to ¥4,400 and Takayama to Toyama from ¥3,800 to ¥3,900 ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026). See [Takayama to Shirakawa-go](takayama-to-shirakawa-go.html) and [Takayama to Kanazawa by bus](takayama-to-kanazawa-bus.html).
+Nohi Bus revised fares and timetables on December 1, 2026: Takayama to Shirakawa-go goes from ¥2,800 to ¥2,900, Takayama to Kanazawa from ¥4,200 to ¥4,400 and Takayama to Toyama from ¥3,800 to ¥3,900 ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026). See [Takayama to Shirakawa-go](takayama-to-shirakawa-go.html) and [Takayama to Kanazawa by bus](takayama-to-kanazawa-bus.html).
 
 [[cta|https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Hotels near JR Takayama Station|A short walk to the old town, the illumination and the bus center. Compare prices for your December dates on Klook.|See stays]]
 
@@ -71,7 +71,7 @@ Hida Takayama Tourism lists it from December 1 to March 15, 16:30–21:30, aroun
 
 ### How much is the bus from Takayama to Shirakawa-go in December 2026?
 
-¥2,900 one way for adults from December 1, 2026 ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)).
+¥2,900 one way for adults (since December 1, 2026) ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)).
 
 ---
 *Dates, fares and hours change. Check each official site before you go. Facts last checked: 2026-11-25.*
