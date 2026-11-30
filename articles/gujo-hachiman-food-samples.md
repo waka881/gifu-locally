@@ -3,7 +3,7 @@ title: "Making Fake Food in Gujo Hachiman: Food Sample Workshops, Booking and Ge
 description: "Gujo Hachiman makes more food replicas (sampuru) than anywhere in Japan, and you can make your own. Sample Village Iwasaki, Sample Kobo and the Shirotori workshop compared: hours, closed days, reservations, access from Nagoya and tips."
 summary: You can make your own Japanese food replica (sampuru) in Gujo Hachiman, which the Gujo Tourism Federation says has the largest food-sample production in Japan; the two workshops in town are Sample Village Iwasaki (5 minutes on foot from Gujo Hachiman Station, 10:00–16:00 with experiences until 15:00, closed Tuesdays, reservation required) and Sample Kobo (about 20 minutes on foot from the station, booking by phone or online, experience fee includes its museum entry), so book a slot before you go and pair it with a castle-town walk on a day trip from Nagoya.
 status: 公開
-facts_checked: 2026-11-02
+facts_checked: 2026-11-30
 cta: https://www.klook.com/destination/p50051351-gujo-hachiman-castle/3-hotel/|Stay a night in Gujo Hachiman|Workshops close mid-afternoon; staying lets you add the castle and old town without rushing. Compare stays on Klook.|See stays
 image: Gujo from Gujo Hachiman castle.jpg
 image_alt: View over Gujo Hachiman town from Gujo Hachiman Castle
@@ -22,7 +22,7 @@ The plastic and wax food in Japanese restaurant windows is called *sampuru* (fro
 | Where | 250 Jonan-cho, Hachiman-cho | 956 Hashimoto-cho, Hachiman-cho | Shirotori area, near Amidagataki Waterfall |
 | From Gujo Hachiman Station | About 5 min on foot | About 20 min on foot | Not in town; by car |
 | Hours | 10:00–16:00 (experiences until 15:00) | Shop 10:00–17:00 | Check before you go |
-| Closed | Tuesdays; also December 29–January 5 and a few set days | Shop open year-round except New Year; Gujo Tourism Federation lists Wednesdays closed | Check before you go |
+| Closed | Tuesdays; also the first Thursday in October, the first Saturday in February and December 29–January 5 | Shop open year-round except New Year; Gujo Tourism Federation lists Wednesdays closed | Check before you go |
 | What you make | About 10 options, e.g. shrimp tempura and lettuce, parfait, ramen, sushi | e.g. a sweets tart, a "spilled ice cream" smartphone stand | About 10 options, e.g. omelet rice, takoyaki, deco sweets tart |
 | Booking | Required; by phone (+81-575-65-3378) or the online calendar on its site | By phone (+81-575-67-1870, 10:00–16:00) or online via Jalan | Check before you go |
 
@@ -80,4 +80,4 @@ Sample Village Iwasaki is about 5 minutes on foot, and Sample Kobo about 20 minu
 No. Gifu Prefecture's tourism site lists it as closed on Tuesdays, and Iwasaki's own site adds December 29–January 5 and a few set days (sources above).
 
 ---
-*Hours and booking rules change. Check with each workshop before you go. Facts last checked: 2026-11-02.*
+*Hours and booking rules change. Check with each workshop before you go. Facts last checked: 2026-11-30.*
