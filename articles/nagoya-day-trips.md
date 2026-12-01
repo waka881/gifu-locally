@@ -137,6 +137,8 @@ Would rather not plan the buses? Compare [Magome and Tsumago day tours from Nago
 
 Not skiing? See [snow day trips from Nagoya for non-skiers](snow-day-trip-from-nagoya.html): sledding, snow tubing and an onsen at Bokka no Sato.
 
+For Shirakawa-go with hotel pickup, see the [private tour from Nagoya](shirakawa-go-private-tour-from-nagoya.html).
+
 ## FAQ
 
 ### What is a good first day trip from Nagoya to Gifu?

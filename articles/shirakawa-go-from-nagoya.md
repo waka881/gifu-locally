@@ -145,6 +145,8 @@ If you're leaning toward a tour, you can browse Shirakawa-go day tours departing
 
 Coming from Osaka or Kyoto? See [Osaka or Kyoto to Shirakawa-go](osaka-kyoto-to-shirakawa-go.html).
 
+Want door-to-door transport? See the [Shirakawa-go private tour from Nagoya](shirakawa-go-private-tour-from-nagoya.html).
+
 ## FAQ
 
 ### How long does it take to get from Nagoya to Shirakawa-go?

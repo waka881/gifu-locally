@@ -63,6 +63,8 @@ In winter, Nohi Bus warns of delays of two hours or more on the Shirakawa-go lin
 
 Already staying in Takayama? See [Shirakawa-go tour from Takayama](shirakawa-go-tour-from-takayama.html).
 
+Travelling as a family or group? See the [private tour from Nagoya](shirakawa-go-private-tour-from-nagoya.html) with hotel pickup.
+
 ## FAQ
 
 ### Can you do Shirakawa-go as a day trip from Nagoya?

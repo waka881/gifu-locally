@@ -3,7 +3,7 @@ title: "Takayama Jinya: Tickets, Hours, Free English Guide and What to See"
 description: "Takayama Jinya is the only surviving Edo-period provincial government office in Japan. Admission (¥500, free for 18 and under), opening hours by season, the free English summary tour, what to see inside, how to get there and how to combine it with the morning market."
 summary: Takayama Jinya, the only surviving main building of an Edo-period provincial government office in Japan, costs ¥500 (free for visitors 18 and under) and opens 8:45–17:00 from April to October and 8:45–16:30 from November to March, closing December 29–January 3; it is about 10 minutes on foot from JR Takayama Station, and you can join a free 30–40 minute English summary tour by asking at the ticket counter or phoning ahead, so go in the morning after the Jinya-mae market outside.
 status: 公開
-facts_checked: 2026-11-03
+facts_checked: 2026-12-01
 cta: https://www.klook.com/activity/199718-takayama-takayama-jinya-old-town-private-walking-tour/|Private Jinya and old town walking tour|A 2-hour English tour that starts at Takayama Jinya and includes sake tasting. Check dates and price on Klook.|See tour
 image: 2024-10-27 Takayama Jinya.jpg
 image_alt: The gate of Takayama Jinya, the former government office in Takayama
@@ -46,13 +46,13 @@ The official highlights include ([Takayama Jinya](https://jinya.gifu.jp/en/highl
 
 Yes, and it's free. The English **summary guide** takes about 30–40 minutes for groups of 1 to 15; you must enter at least 2 hours before closing. Book at the ticket counter or by phone on +81-577-32-0643 (8:30–17:00). Guides are limited, so your preferred time may not be available, and small groups may be combined ([Takayama Jinya](https://jinya.gifu.jp/en/guide/guidetour/)).
 
-If you'd rather have a private guide for the whole old town, Klook lists a 2-hour private English walking tour that starts at Takayama Jinya and includes sake tasting at a historic brewery, from about US$142, for 2 to 8 people. The listing doesn't say whether Jinya admission is included ([Klook](https://www.klook.com/activity/199718-takayama-takayama-jinya-old-town-private-walking-tour/), as of November 2026).
+If you'd rather have a private guide for the whole old town, Klook lists a 2-hour private English walking tour that starts at Takayama Jinya and includes sake tasting at a historic brewery, at US$140.99, for 2 to 8 people. The listing doesn't say whether Jinya admission is included ([Klook](https://www.klook.com/activity/199718-takayama-takayama-jinya-old-town-private-walking-tour/), as of November 2026).
 
 | Option | Cost | Length | Good for |
 |---|---|---|---|
 | Visit on your own | ¥500 | Your pace | Budget, flexible |
 | Free English summary guide | ¥500 entry only | About 30–40 min | Understanding the building |
-| Klook private walking tour | From about US$142 | 2 hours, Jinya + old town + sake | A guided half day |
+| Klook private walking tour | From US$140.99 | 2 hours, Jinya + old town + sake | A guided half day |
 
 [[cta|https://www.klook.com/activity/199718-takayama-takayama-jinya-old-town-private-walking-tour/|Book a private English walking tour|Starts at Takayama Jinya, continues through the old town, with sake tasting. Check dates on Klook.|See tour]]
 
@@ -89,4 +89,4 @@ Yes. The free English summary guide takes about 30–40 minutes; book at the tic
 About 10 minutes on foot from JR Takayama Station ([Takayama Jinya](https://jinya.gifu.jp/en/guide/access/)).
 
 ---
-*Hours, prices and guide availability change. Check before you go. Facts last checked: 2026-11-03.*
+*Hours, prices and guide availability change. Check before you go. Facts last checked: 2026-12-01.*
