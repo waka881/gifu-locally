@@ -3,7 +3,7 @@ title: "Takayama in Winter: What's Open, Illuminations and Getting There in Snow
 description: "Visiting Takayama in winter: winter opening hours, the Miyagawa riverside and Hida Folk Village illuminations, ice events in Okuhida, Shirakawa-go light-up dates and snow travel tips."
 summary: Takayama is fully open in winter, with shorter hours at some sights (the morning markets open at 8:00 from December to March, and Takayama Jinya closes at 16:30 from November to March). Evening illuminations along the Miyagawa River and at Hida Folk Village, plus ice events in nearby Okuhida, are the winter highlights, and Shirakawa-go's light-up is on January 11, 17, 24 and 31, 2027. Travel by train or bus rather than driving, and allow extra time: buses can be delayed by snow, and taxis can have waits of over an hour on snowy days.
 status: 公開
-facts_checked: 2026-11-03
+facts_checked: 2026-12-02
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Stay near JR Takayama Station this winter|The station area keeps you close to trains and the bus center when roads are snowy. Compare hotels on Klook.|See stays
 image: Takayama's Early Winter Welcome (NE).jpg
 image_alt: Takayama under early winter snow
@@ -42,18 +42,18 @@ Days are short, so start early and save the illuminations for the evening. For a
 
 ## What are the winter illuminations and events?
 
-Hida Takayama Tourism's event calendar lists these winter events. The dates below are from the official calendar for the 2025–26 season; check the linked pages for the 2026–27 dates before you go.
+Hida Takayama Tourism's event calendar lists these winter events. The dates below are for the 2026–27 season where the official calendars list them; check the linked pages before you go.
 
-| Event | Where | 2025–26 dates (official calendar) | Hours |
+| Event | Where | 2026–27 dates | Hours |
 |---|---|---|---|
 | Winter Illumination in Takayama | Nakabashi Bridge and Miyagawa River area | December 1 – March 15 | 16:30–21:30 |
-| Winter Illumination of Hida-no-Sato | Hida Folk Village | January 10 – February 28 | Night |
+| Winter Illumination of Hida-no-Sato | Hida Folk Village | January 9 – February 28, 2027 | Evening |
 | Nijuyokka-ichi (24th-Day Fair) | A street in Takayama closed to traffic | January 24 every year | Daytime |
 | Setsubun parade | From a temple gate past Takayama Station and Honmachi Street | Early February every year | — |
-| Aodaru Illumination | Fukuji Onsen, Okuhida | Late December – late March | 17:00–22:00, free |
+| Aodaru Illumination | Fukuji Onsen, Okuhida | Late December – February 28 | 17:00–22:00, free |
 | Taruma Kanekori Illumination | Shin-Hirayu Onsen, Okuhida | Late December – February 28 | 17:00–21:30 |
 
-*Sources: Hida Takayama Tourism event calendar for [December](https://www.hida.jp/english/festivalsandevents/eventcalendar/4000181.html), [January](https://www.hida.jp/english/festivalsandevents/eventcalendar/4000180.html) and [February](https://www.hida.jp/english/festivalsandevents/eventcalendar/4000184.html), checked October 2026.*
+*Sources: Hida Takayama Tourism event calendar for [December](https://www.hida.jp/english/festivalsandevents/eventcalendar/4000181.html), [January](https://www.hida.jp/english/festivalsandevents/eventcalendar/4000180.html) and [February](https://www.hida.jp/english/festivalsandevents/eventcalendar/4000184.html); December events as of December 2026. Hida Folk Village dates from [Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_3323.html), as of November 2026.*
 
 The Nijuyokka-ichi fair, held since 1872, sells handmade crafts from local farmers, and the street is closed to traffic for the day. The Aodaru ice columns at Fukuji Onsen are about 1 hour 10 minutes by bus from JR Takayama Station ([Hida Takayama Tourism](https://www.hida.jp/english/festivalsandevents/eventcalendar/4000180.html)). To combine the Okuhida ice events with a hot spring night, see [Gero Onsen vs Okuhida Onsen](gero-vs-okuhida-onsen.html). For snowy mountain views from 2,156 m, see the [Shinhotaka Ropeway](shinhotaka-ropeway.html).
 
@@ -64,7 +64,7 @@ The 41st Shirakawa-go Light-Up is on **January 11, 17, 24 and 31, 2027** ([Shira
 ## How do you get to Takayama in winter?
 
 - **Train:** the Limited Express Hida runs from JR Nagoya Station to Takayama in approximately 2 hours 20 minutes ([JR Central](https://global.jr-central.co.jp/en/goldenroute/area/hida-takayama/), as of October 2026).
-- **Highway bus:** the Nohi Bus from Nagoya takes 2 hours 40 minutes and costs ¥3,600 one way, or ¥3,300 with the web discount ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/nagoya_en/), as of October 2026). Highway buses can be delayed by snow.
+- **Highway bus:** the Nohi Bus from Nagoya takes 2 hours 40 minutes and costs ¥3,600 one way, or ¥3,300 with the web discount; bookings open one month ahead ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/nagoya_en/), as of December 2026). Highway buses can be delayed by snow.
 - **Driving:** Hida Takayama Tourism asks visitors not to drive rental cars with normal tyres to Takayama in winter ([Hida Takayama Tourism](https://www.hida.jp/english/traveltips/practicalguide/4000219.html)).
 
 More options are in [Nagoya to Takayama](takayama-from-nagoya.html).
@@ -120,7 +120,7 @@ Hida Takayama Tourism asks visitors not to drive rental cars with normal tyres t
 
 ### When is the Takayama winter illumination?
 
-Hida Takayama Tourism listed the Winter Illumination in the Nakabashi and Miyagawa River area for December 1 to March 15 in the 2025–26 season, 16:30–21:30. Check the [official event calendar](https://www.hida.jp/english/festivalsandevents/eventcalendar/4000181.html) for this winter's dates.
+December 1 to March 15, 16:30–21:30, in the Nakabashi and Miyagawa River area, according to the [Hida Takayama Tourism event calendar](https://www.hida.jp/english/festivalsandevents/eventcalendar/4000181.html) for winter 2026–27 (as of December 2026).
 
 ---
-*Prices, hours and event dates change. Check official sources before you go. Facts last checked: 2026-11-03.*
+*Prices, hours and event dates change. Check official sources before you go. Facts last checked: 2026-12-02.*

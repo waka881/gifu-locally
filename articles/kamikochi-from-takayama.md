@@ -101,6 +101,8 @@ Coming from the Nagano side? The Matsumoto–Takayama bus also stops at Hirayu O
 
 Going on into the mountains? The [Tateyama Kurobe Alpine Route](tateyama-kurobe-alpine-route-from-takayama.html) is reached from Takayama by the Hida to Toyama (about 90 minutes) and a local train to Tateyama (about 1 hour), from mid-April.
 
+Combining the Alps with a village? See [Shirakawa-go in summer](shirakawa-go-in-summer.html).
+
 ## FAQ
 
 ### How long does it take from Takayama to Kamikochi?

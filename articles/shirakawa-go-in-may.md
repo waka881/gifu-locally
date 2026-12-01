@@ -67,6 +67,8 @@ Takayama is the usual base, about 50 minutes away by bus, and from April its mor
 
 **Before you go:** you'll rely on your phone for bus tickets and maps on this trip. Our [Japan eSIM guide](japan-esim-gifu.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Going later? See [Shirakawa-go in summer](shirakawa-go-in-summer.html) for June to August weather, rain and buses.
+
 ## FAQ
 
 ### Is May a good time to visit Shirakawa-go?
