@@ -64,6 +64,8 @@ Adding Shirakawa-go? See [Shirakawa-go in April](shirakawa-go-in-april.html) for
 
 Adding Shirakawa-go in May? See [Shirakawa-go in May](shirakawa-go-in-may.html) for the weather, Golden Week and buses.
 
+Month by month: [Takayama in April](takayama-in-april.html) has the 2027 festival schedule and April weather.
+
 ## FAQ
 
 ### When is the Takayama Spring Festival?

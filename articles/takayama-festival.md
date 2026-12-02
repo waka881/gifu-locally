@@ -82,6 +82,8 @@ In April, Hida-Furukawa's [Furukawa Festival](furukawa-festival.html) (April 19â
 
 Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-takayama.html) for a month-by-month table of weather and festivals.
 
+Visiting in spring? See [Takayama in April](takayama-in-april.html) for the 2027 dates, weather and hotel booking.
+
 ## FAQ
 
 ### When is the Takayama Festival in 2027?

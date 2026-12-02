@@ -64,6 +64,8 @@ Choose March for the last of the snow and the winter lights; choose mid-April fo
 
 Adding Shirakawa-go? See [Shirakawa-go in March](shirakawa-go-in-march.html) for the late snow, hours and tours.
 
+Going next month? See [Takayama in April](takayama-in-april.html) for the Spring Festival dates and cherry blossoms.
+
 ## FAQ
 
 ### Is there snow in Takayama in March?

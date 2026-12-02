@@ -3,7 +3,7 @@ title: "Things to Do in Takayama: Top Sights, Prices, Hours and Day Trips"
 description: "The best things to do in Takayama, Gifu: Sanmachi old town, the morning markets, Takayama Jinya, Hida Folk Village, sake breweries, Hida beef, the festival floats, and day trips to Shirakawa-go, Hida Furukawa, Okuhida and Kamikochi, with prices, hours and how long each takes."
 summary: The top things to do in Takayama are walking the Sanmachi old town (about 12 minutes on foot from JR Takayama Station, free), visiting a morning market before noon, touring Takayama Jinya (¥500, closed December 29–January 3), seeing thatched farmhouses at Hida Folk Village (¥700), tasting sake at the old breweries and eating Hida beef; with a second day, take the roughly 50-minute bus to Shirakawa-go, and with a third, add Hida Furukawa, the Okuhida hot springs and Shinhotaka Ropeway, or Kamikochi in season.
 status: 公開
-facts_checked: 2026-11-03
+facts_checked: 2026-12-03
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Stay in Takayama to see more|The morning markets close at noon, so a night in town makes the difference. Compare hotels near JR Takayama Station on Klook.|See stays
 image: Takayamacity center Old town No,2.JPG
 image_alt: Old merchant houses in central Takayama
@@ -28,7 +28,7 @@ Takayama is a mountain town in northern Gifu with a preserved merchant quarter, 
 | 7 | Festival Floats Exhibition Hall | ¥1,000 | 9:00–16:30 Dec–Feb | [Floats Exhibition Hall](takayama-festival-floats-exhibition-hall.html) |
 | 8 | Takayama Festival (April 14–15, October 9–10) | Free to watch | Fixed dates | [Takayama Festival](takayama-festival.html) |
 
-*Sources: [Takayama Jinya](https://jinya.gifu.jp/en/guide/info/); [Hida Takayama Tourism](https://www.hida.jp/english/touristattractions/takayamacity/historyandculture/4000162.html); [Hida Folk Village](https://www.hidanosato-tpo.jp/english12.htm); [Floats Exhibition Hall](https://www.hida.jp/english/touristattractions/takayamacity/historyandculture/4000170.html); [JNTO, sake breweries](https://www.japan.travel/en/spot/153/); [Klook](https://www.klook.com/activity/35490-sake-brewery-tour-takayama/), as of November 2026. Details and more sources in each linked guide.*
+*Sources: [Takayama Jinya](https://jinya.gifu.jp/en/guide/info/); [Hida Takayama Tourism](https://www.hida.jp/english/touristattractions/takayamacity/historyandculture/4000162.html); [Hida Folk Village](https://www.hidanosato-tpo.jp/english12.htm); [Floats Exhibition Hall](https://www.hida.jp/english/touristattractions/takayamacity/historyandculture/4000170.html); [JNTO, sake breweries](https://www.japan.travel/en/spot/153/); [Klook](https://www.klook.com/activity/35490-sake-brewery-tour-takayama/), as of December 2026. Details and more sources in each linked guide.*
 
 ## What is there to do in Takayama's old town?
 
@@ -61,7 +61,7 @@ Takayama is a mountain town in northern Gifu with a preserved merchant quarter, 
 | Kamikochi | Bus via Hirayu Onsen, about 90 min, ¥3,000 | April 17–November 15 (2026) | [Kamikochi from Takayama](kamikochi-from-takayama.html) |
 | Gero Onsen | Train, about 45–60 min | All year | [Gero Onsen guide](gero-onsen-guide.html) |
 
-*Sources: [Nohi Bus, Shirakawa-go](https://www.nouhibus.co.jp/route_bus/shirakawago_en/); [Nohi Bus, Shinhotaka line](https://www.nouhibus.co.jp/route_bus/shinhotaka-line-en/); [Nohi Bus, Kamikochi line](https://www.nouhibus.co.jp/route_bus/kamikochi-line-en/); [JR Central](https://global.jr-central.co.jp/en/goldenroute/itineraries/takayama-gero-craftsmanship-onsen/), as of November 2026. Furukawa time from our linked guide.*
+*Sources: [Nohi Bus, Shirakawa-go](https://www.nouhibus.co.jp/route_bus/shirakawago_en/); [Nohi Bus, Shinhotaka line](https://www.nouhibus.co.jp/route_bus/shinhotaka-line-en/); [Nohi Bus, Kamikochi line](https://www.nouhibus.co.jp/route_bus/kamikochi-line-en/); [JR Central](https://global.jr-central.co.jp/en/goldenroute/itineraries/takayama-gero-craftsmanship-onsen/), as of December 2026. Furukawa time from our linked guide.*
 
 [[cta|https://www.klook.com/en-US/activity/90970-historic-villages-shirakawa-go-gokayama-join-bus-trip-takayama/|Shirakawa-go and Gokayama in one day|A full-day tour from the Takayama Nohi Bus Center that stops at both villages. Check dates on Klook.|See tour]]
 
@@ -114,4 +114,4 @@ Walk Sanmachi, visit Takayama Jinya and either Hida Folk Village or a sake brewe
 Shirakawa-go is the most popular, about 50 minutes by express bus for ¥2,900 one way ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)).
 
 ---
-*Hours and prices change. Check each sight before you go. Facts last checked: 2026-11-03.*
+*Hours and prices change. Check each sight before you go. Facts last checked: 2026-12-03.*
