@@ -104,6 +104,8 @@ Travelling in March? See [Takayama in March](takayama-in-march.html) for the wea
 
 Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-takayama.html) for a month-by-month table of weather and festivals.
 
+Heading into the mountains? See [Okuhida in winter](okuhida-in-winter.html) for the ice illuminations, the ropeway in snow and the bus fares.
+
 ## FAQ
 
 ### Is Takayama worth visiting in winter?

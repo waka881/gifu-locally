@@ -55,6 +55,8 @@ Still deciding between Okuhida and somewhere easier to reach? See [Gero vs Okuhi
 
 Travelling in February? See [Takayama in February](takayama-in-february.html) for the weather, the illumination dates and the Okuhida ice events.
 
+Staying in winter? See [Okuhida in winter](okuhida-in-winter.html) for the Aodaru and Taruma Kanekori ice illuminations.
+
 ## FAQ
 
 ### What are the five Okuhida hot spring villages?

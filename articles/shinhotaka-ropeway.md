@@ -86,6 +86,8 @@ To pick a hot spring village near the ropeway, see [where to stay in Okuhida](wh
 
 **Save on buses and the ropeway:** compare the Nohi Bus value tickets in our [Okuhida bus pass guide](okuhida-bus-pass.html).
 
+Going in snow? See [Okuhida in winter](okuhida-in-winter.html) for the ice illuminations and winter buses.
+
 ## FAQ
 
 ### How much is the Shinhotaka Ropeway?

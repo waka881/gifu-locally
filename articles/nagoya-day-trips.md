@@ -3,7 +3,7 @@ title: "Day Trips from Nagoya to Gifu, Ranked by Effort"
 description: "Seven Gifu day trips from Nagoya, from a 20-minute train ride to Gifu City to a full day out to Shirakawa-go, with travel times from official sources."
 summary: Gifu City is about 20 minutes from Nagoya by JR train, Gujo Hachiman about 1 hour 20 minutes by highway bus from JR Nagoya Station, and Gero Onsen about 1 hour 40 minutes by JR Limited Express Hida. Shirakawa-go takes about 2 hours 50 minutes in total by express bus via the Meitetsu Bus Center, so it needs an early start. Gifu City suits a first visit with little planning, while Gujo Hachiman or Gero Onsen suit a full day out.
 status: 公開
-facts_checked: 2026-11-03
+facts_checked: 2026-12-02
 cta: https://www.klook.com/activity/197419-shirakawa-go-takayama-and-gujo-hachiman-day-tour-from-nagoya/|See three Gifu towns in one day from Nagoya|Shirakawa-go, Takayama and Gujo Hachiman on one guided tour. See dates and reviews on Klook.|Check dates
 image: Gifu Castle.jpg
 image_alt: Gifu Castle on Mount Kinka
@@ -33,7 +33,7 @@ Sources and dates for each figure are in the sections below.
 
 ## 1. Gifu City: the easiest trip
 
-**Getting there:** About 20 minutes by train between JR Nagoya Station and JR Gifu Station ([Visit Gifu](https://visitgifu.com/how-to-get-to/nagoya), as of October 2026).
+**Getting there:** About 20 minutes by train between JR Nagoya Station and JR Gifu Station ([Visit Gifu](https://visitgifu.com/how-to-get-to/nagoya), as of December 2026).
 
 **Who it suits:** First-time visitors, anyone with half a day, and travelers who like history.
 
@@ -87,7 +87,7 @@ Gujo takes more effort because of the last leg. Most buses stop at the Gujo Hach
 
 ## 6. Gero Onsen: a hot spring day out
 
-**Getting there:** About 1 hour 40 minutes by JR Limited Express Hida between Nagoya Station and Gero Station ([Visit Gifu](https://visitgifu.com/how-to-get-to/nagoya), as of October 2026).
+**Getting there:** About 1 hour 40 minutes by JR Limited Express Hida between Nagoya Station and Gero Station ([Visit Gifu](https://visitgifu.com/how-to-get-to/nagoya), as of December 2026).
 
 **Who it suits:** Anyone who wants a relaxing day with a hot spring bath, and travelers heading on to Takayama.
 
@@ -97,12 +97,12 @@ The train ride is longer, but it's a single direct limited express with no trans
 
 ## 7. Shirakawa-go: the most effort
 
-**Getting there:** Two options, according to the Shirakawa-go Tourist Association ([official access page](https://shirakawa-go.gr.jp/en/access/), as of October 2026):
+**Getting there:** Two options, according to the Shirakawa-go Tourist Association ([official access page](https://shirakawa-go.gr.jp/en/access/), as of December 2026):
 
 - **Express bus:** Walk about 5 minutes from Nagoya Station to the Meitetsu Bus Center, then take the express bus to Shirakawago Bus Terminal. The bus takes about 2 hours 30 minutes, or about 2 hours 50 minutes in total.
 - **Train and bus:** Take the JR Limited Express Hida from Nagoya to Takayama (about 2 hours 20 minutes), then an express bus to Shirakawa-go (about 50 minutes). That's about 3 hours 25 minutes in total.
 
-The official access page doesn't list fares. It links to bus reservation sites, so plan and book ahead.
+The official access page doesn't list fares. Gifu Bus lists the reserved Nagoya–Shirakawa-go highway bus at ¥3,600–¥4,700 one way depending on the date, with bookings opening one month ahead ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of November 29, 2026). If you'd rather not plan the buses, a Klook day tour from Nagoya covers Shirakawa-go, Takayama and Gujo Hachiman in 10 hours 30 minutes with 2.5 hours in Shirakawa-go, rated 4.9 from 205 reviews ([Klook](https://www.klook.com/activity/197419-shirakawa-go-takayama-and-gujo-hachiman-day-tour-from-nagoya/), as of December 2, 2026).
 
 **Who it suits:** Travelers who want to see the gassho-style farmhouses and don't mind a long day, or who can stay overnight.
 
@@ -142,13 +142,13 @@ For Shirakawa-go with hotel pickup, see the [private tour from Nagoya](shirakawa
 ## FAQ
 
 ### What is a good first day trip from Nagoya to Gifu?
-Gifu City suits a first visit with little planning: it is about 20 minutes by train between JR Nagoya Station and JR Gifu Station ([Visit Gifu](https://visitgifu.com/how-to-get-to/nagoya), as of October 2026). It suits first-time visitors, anyone with half a day, and travelers who like history.
+Gifu City suits a first visit with little planning: it is about 20 minutes by train between JR Nagoya Station and JR Gifu Station ([Visit Gifu](https://visitgifu.com/how-to-get-to/nagoya), as of December 2026). It suits first-time visitors, anyone with half a day, and travelers who like history.
 
 ### How long does it take to get from Nagoya to Gero Onsen?
-About 1 hour 40 minutes by JR Limited Express Hida between Nagoya Station and Gero Station ([Visit Gifu](https://visitgifu.com/how-to-get-to/nagoya), as of October 2026).
+About 1 hour 40 minutes by JR Limited Express Hida between Nagoya Station and Gero Station ([Visit Gifu](https://visitgifu.com/how-to-get-to/nagoya), as of December 2026).
 
 ### How do you get from Nagoya to Shirakawa-go?
-Walk about 5 minutes from Nagoya Station to the Meitetsu Bus Center and take the express bus to Shirakawago Bus Terminal, about 2 hours 50 minutes in total. Alternatively, take the JR Limited Express Hida to Takayama and an express bus from there, about 3 hours 25 minutes in total ([official access page](https://shirakawa-go.gr.jp/en/access/), as of October 2026).
+Walk about 5 minutes from Nagoya Station to the Meitetsu Bus Center and take the express bus to Shirakawago Bus Terminal, about 2 hours 50 minutes in total. Alternatively, take the JR Limited Express Hida to Takayama and an express bus from there, about 3 hours 25 minutes in total ([official access page](https://shirakawa-go.gr.jp/en/access/), as of December 2026).
 
 ### How do you get from Nagoya to Seki?
 Take the train to JR Gifu Station (about 20 minutes), then Gifu Bus B81 (Gifu Seki Line) from bus zone 14 to the Oyana stop, about 35–40 minutes ([Gifu Bus timetable](https://www.gifubus.co.jp/2610_gifu-seki.pdf), as of October 2026).
@@ -157,4 +157,4 @@ Take the train to JR Gifu Station (about 20 minutes), then Gifu Bus B81 (Gifu Se
 No. Inuyama, often listed among day trips from Nagoya, is in Aichi Prefecture.
 
 ---
-*Prices, hours and schedules change. Check official sources before you go. Facts last checked: 2026-11-03.*
+*Prices, hours and schedules change. Check official sources before you go. Facts last checked: 2026-12-02.*

@@ -62,6 +62,8 @@ Travelling in March? See [Takayama in March](takayama-in-march.html) for the wea
 
 Adding Shirakawa-go? See [Shirakawa-go in February](shirakawa-go-in-february.html) for snow, buses and day tours.
 
+For a night in the mountains, see [Okuhida in winter](okuhida-in-winter.html).
+
 ## FAQ
 
 ### Is February a good time to visit Takayama?
