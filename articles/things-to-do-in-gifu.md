@@ -3,7 +3,7 @@ title: "Things to Do in Gifu Prefecture: Takayama, Shirakawa-go, Gero and More"
 description: "The best things to do in Gifu Prefecture, Japan: Takayama's old town, Shirakawa-go's thatched village, Gero Onsen, Gujo Hachiman, Gifu City, Seki knives, Mino washi, the Magome–Tsumago walk, Monet's Pond and the Okuhida mountains, with travel times from Nagoya and how many days you need."
 summary: The top things to do in Gifu Prefecture are Takayama's old town and morning markets (about 2 hours 20 minutes from Nagoya by Limited Express Hida), the UNESCO-listed thatched village of Shirakawa-go (about 50 minutes by bus from Takayama), the hot springs of Gero Onsen and Okuhida, and closer to Nagoya, Gifu City (about 20 minutes by train), the castle town of Gujo Hachiman, Seki's knife shops, Mino's washi paper and the Nakasendo walk from Magome; three days lets you combine Gero, Takayama and Shirakawa-go.
 status: 公開
-facts_checked: 2026-11-04
+facts_checked: 2026-12-04
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Base yourself in Takayama|The hub for Shirakawa-go, Okuhida and the old town. Compare hotels near JR Takayama Station on Klook.|See stays
 image: Overview of Ogimachi, Shirakawa, from the Ogimachi Castle observation point.jpg
 image_alt: Ogimachi village in Shirakawa-go, Gifu, seen from the observation point
@@ -46,7 +46,7 @@ Gifu Prefecture sits just north of Nagoya and stretches up into the Japanese Alp
 
 ## What can you do in southern Gifu on a day trip from Nagoya?
 
-Gifu City is the easiest: about 20 minutes by JR rapid train from Nagoya ([Gifu City in one day](gifu-city-one-day.html)). Start with a [morning service breakfast](gifu-morning-service.html), a local coffee-shop custom. Further out are Gujo Hachiman's castle town and [food-sample workshops](gujo-hachiman-food-samples.html), Seki's blades, Mino's paper, and the Nakasendo from Magome, which is in Nakatsugawa, Gifu ([Magome to Tsumago walk](magome-tsumago-walk.html)). For a ranked list by effort, see [Nagoya day trips](nagoya-day-trips.html). In winter, Gujo has the ski resorts closest to Nagoya: see [skiing near Nagoya](skiing-near-nagoya.html).
+Gifu City is the easiest: about 20 minutes by JR rapid train from Nagoya ([Gifu City in one day](gifu-city-one-day.html)). Start with a [morning service breakfast](gifu-morning-service.html), a local coffee-shop custom. In winter, check before you go: the Mt. Kinka Ropeway is closed for inspection on December 1–28, 2026 and January 7–February 16, 2027 (planned), and Gifu Castle's keep is closed for renovation until around late October 2027 ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/spot/923/); [Gifu Convention & Visitors Bureau](https://www.gifucvb.or.jp/sightseeing/gifu-castle.php), as of November 2026; see [Gifu Castle](gifu-castle.html)). Further out are Gujo Hachiman's castle town and [food-sample workshops](gujo-hachiman-food-samples.html), Seki's blades, Mino's paper, and the Nakasendo from Magome, which is in Nakatsugawa, Gifu ([Magome to Tsumago walk](magome-tsumago-walk.html)). For a ranked list by effort, see [Nagoya day trips](nagoya-day-trips.html). In winter, Gujo has the ski resorts closest to Nagoya: see [skiing near Nagoya](skiing-near-nagoya.html).
 
 [[cta|https://www.klook.com/activity/197419-shirakawa-go-takayama-and-gujo-hachiman-day-tour-from-nagoya/|Three Gifu towns in one day from Nagoya|Shirakawa-go, Takayama and Gujo Hachiman on one guided tour. Check dates on Klook.|See tour]]
 
@@ -95,4 +95,4 @@ JR trains reach Gifu City in about 20 minutes; the Limited Express Hida continue
 Three days covers Gero Onsen, Takayama and Shirakawa-go; see our [3-day Gifu itinerary](gifu-3-day-itinerary.html).
 
 ---
-*Times and prices change. Check each linked guide and official sources before you go. Facts last checked: 2026-11-04.*
+*Times and prices change. Check each linked guide and official sources before you go. Facts last checked: 2026-12-04.*

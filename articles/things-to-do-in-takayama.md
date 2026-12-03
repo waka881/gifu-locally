@@ -95,6 +95,8 @@ Travelling in December? See [Takayama in December](takayama-in-december.html) fo
 
 Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-takayama.html) for a month-by-month table of weather and festivals.
 
+Want to book ahead? See [Takayama tours and tickets](takayama-tours-and-tickets.html) for guided tours and bus passes compared.
+
 ## FAQ
 
 ### What is Takayama best known for?

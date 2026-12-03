@@ -61,6 +61,8 @@ Klook lists a guided Takayama & Shirakawa-go One Day Tour from Takayama, about 9
 
 Time for one more museum? The [Kusakabe Folk Museum](kusakabe-folk-museum.html) is a merchant house about five minutes on foot from the old town.
 
+Prefer a guide? [Takayama tours and tickets](takayama-tours-and-tickets.html) compares the walking tours and day tours.
+
 ## FAQ
 
 ### Is one day enough for Takayama?

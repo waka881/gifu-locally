@@ -52,6 +52,8 @@ Both the bus and the tour start near JR Takayama Station, so a hotel near the st
 
 **Before you go:** you'll rely on your phone for bus reservations and meeting your guide. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+For other tours and passes from Takayama, see [Takayama tours and tickets](takayama-tours-and-tickets.html).
+
 ## FAQ
 
 ### Is a Shirakawa-go tour from Takayama worth it?
