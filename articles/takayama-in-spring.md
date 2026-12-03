@@ -24,7 +24,7 @@ Spring in Takayama brings the year's first big festival, cherry blossoms and the
 | Cherry blossoms in the mountains | From around late April | Okuhida about a month after the lowlands; Asahi in the second half of April |
 | Morning markets | Daily, 7:00–12:00 from April | 8:00–12:00 from December to March |
 | Kamikochi bus line | April 17–November 15 in 2026 | From Takayama via Hirayu Onsen |
-| Tateyama Kurobe Alpine Route | April 15–November 30 in 2026 | Snow wall from mid-April to mid-June |
+| Tateyama Kurobe Alpine Route | April 15–November 30, 2027 (scheduled) | Snow wall from mid-April to mid-June |
 
 *Sources: [Hida Takayama Tourism, Spring Takayama Festival](https://www.hida.jp/english/festivalsandevents/4000208.html); [Gifu Prefecture tourism, cherry blossom spots](https://www.kankou-gifu.jp/article/detail_60.html); [Hida Takayama Tourism, morning markets](https://www.hida.jp/english/touristattractions/takayamacity/historyandculture/4000162.html); [Nohi Bus, Kamikochi line](https://www.nouhibus.co.jp/route_bus/kamikochi-line-en/); [Tateyama Kurobe Alpine Route](https://alpen-route.com/en/transport/opening.html); [Toyama City tourism](https://www.toyamashi-kankoukyoukai.jp/en/spot/alpineroute/), as of November 2026. 2027 dates for the bus and the Alpine Route had not been announced.*
 
@@ -39,7 +39,7 @@ The Gifu Prefecture tourism site lists Shiroyama Park, with about 1,000 Somei-yo
 ## What opens again in spring?
 
 - **Kamikochi:** the Nohi Bus Kamikochi line ran from April 17 to November 15 in 2026; the trip from Takayama takes about 90 minutes via Hirayu Onsen ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/kamikochi-line-en/)). See [Kamikochi from Takayama](kamikochi-from-takayama.html).
-- **Tateyama Kurobe Alpine Route:** open from April 15 in 2026, with the snow wall at Murodo from mid-April to mid-June ([Tateyama Kurobe Alpine Route](https://alpen-route.com/en/transport/opening.html); [Toyama City tourism](https://www.toyamashi-kankoukyoukai.jp/en/spot/alpineroute/)). See [Alpine Route from Takayama](tateyama-kurobe-alpine-route-from-takayama.html).
+- **Tateyama Kurobe Alpine Route:** scheduled to open on April 15, 2027 ([2027 announcement](https://www.alpen-route.com/en/2027info)), with the snow wall at Murodo from mid-April to mid-June ([Tateyama Kurobe Alpine Route](https://alpen-route.com/en/transport/opening.html); [Toyama City tourism](https://www.toyamashi-kankoukyoukai.jp/en/spot/alpineroute/)). See [Alpine Route from Takayama](tateyama-kurobe-alpine-route-from-takayama.html).
 - **Morning markets:** they run all year, but open an hour earlier, at 7:00, from April ([Hida Takayama Tourism](https://www.hida.jp/english/touristattractions/takayamacity/historyandculture/4000162.html)). See [Takayama morning market](takayama-morning-market.html).
 
 The [Shinhotaka Ropeway](shinhotaka-ropeway.html) runs all year, so it is also an option in spring.
@@ -65,6 +65,8 @@ Adding Shirakawa-go? See [Shirakawa-go in April](shirakawa-go-in-april.html) for
 Adding Shirakawa-go in May? See [Shirakawa-go in May](shirakawa-go-in-may.html) for the weather, Golden Week and buses.
 
 Month by month: [Takayama in April](takayama-in-april.html) has the 2027 festival schedule and April weather.
+
+Month by month: [Takayama in May](takayama-in-may.html) covers May weather and the mountain routes.
 
 ## FAQ
 

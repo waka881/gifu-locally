@@ -103,6 +103,8 @@ Going on into the mountains? The [Tateyama Kurobe Alpine Route](tateyama-kurobe-
 
 Combining the Alps with a village? See [Shirakawa-go in summer](shirakawa-go-in-summer.html).
 
+Planning a spring trip? See [Takayama in May](takayama-in-may.html).
+
 ## FAQ
 
 ### How long does it take from Takayama to Kamikochi?

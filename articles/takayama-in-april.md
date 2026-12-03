@@ -62,6 +62,8 @@ Summer hours begin. The Miyagawa morning market opens 7:00–12:00 from April to
 
 **Before you go:** you'll rely on your phone for festival schedule changes, train times and maps. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Going later in spring? See [Takayama in May](takayama-in-may.html) for Kamikochi, the Alpine Route snow wall and Golden Week.
+
 ## FAQ
 
 ### When is the Takayama Spring Festival in 2027?

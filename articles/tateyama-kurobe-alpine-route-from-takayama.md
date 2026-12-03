@@ -1,7 +1,7 @@
 ---
 title: "Tateyama Kurobe Alpine Route from Takayama: Season, Fares, Snow Wall and How to Get There"
-description: "How to do the Tateyama Kurobe Alpine Route from Takayama: the Limited Express Hida to Toyama (about 90 minutes), then the Toyama Chiho Railway to Tateyama (about 1 hour). The route ran April 15–November 30 in 2026; Tateyama–Ogizawa costs ¥10,940 one way for adults, and the snow wall stands from mid-April to mid-June."
-summary: From Takayama, reach the Tateyama Kurobe Alpine Route by taking the Limited Express Hida to Toyama (about 90 minutes) and the Toyama Chiho Railway from Dentetsu-Toyama to Tateyama (about 1 hour); the 37.2 km route over the Northern Alps to Ogizawa costs ¥10,940 one way for adults, runs only from mid-April (April 15–November 30 in 2026), and its snow wall at Murodo (2,450 m) can be seen from mid-April to mid-June.
+description: "How to do the Tateyama Kurobe Alpine Route from Takayama: the Limited Express Hida to Toyama (about 90 minutes), then the Toyama Chiho Railway to Tateyama (about 1 hour). The route is scheduled to run April 15–November 30, 2027; Tateyama–Ogizawa costs ¥10,940 one way for adults, and the snow wall stands from mid-April to mid-June."
+summary: From Takayama, reach the Tateyama Kurobe Alpine Route by taking the Limited Express Hida to Toyama (about 90 minutes) and the Toyama Chiho Railway from Dentetsu-Toyama to Tateyama (about 1 hour); the 37.2 km route over the Northern Alps to Ogizawa costs ¥10,940 one way for adults, runs only from mid-April (April 15–November 30, 2027, as scheduled), and its snow wall at Murodo (2,450 m) can be seen from mid-April to mid-June.
 status: 公開
 facts_checked: 2026-11-20
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Stay in Takayama before the Alpine Route|The Hida to Toyama leaves from JR Takayama Station. Compare hotels by the station on Klook.|See stays
@@ -19,7 +19,7 @@ The Tateyama Kurobe Alpine Route crosses the Northern Alps between Toyama and Na
 
 | | Details |
 |---|---|
-| Season | April 15–November 30 in 2026; 2027 dates not yet announced (as of November 2026) |
+| Season | April 15–November 30, 2027 (scheduled; announced December 1, 2026); online booking opens around early March 2027 |
 | Length | 37.2 km, with a maximum elevation difference of 1,975 m |
 | Takayama → Toyama | Limited Express Hida, about 90 minutes |
 | Dentetsu-Toyama → Tateyama | Toyama Chiho Railway, about 1 hour (next to JR Toyama Station) |
@@ -63,6 +63,8 @@ Spending the night before in Takayama lets you combine the old town with an earl
 
 **Before you go:** you'll rely on your phone for Web Tickets, boarding times and weather on the mountain. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Going in spring? See [Takayama in May](takayama-in-may.html) for the weather and other day trips that month.
+
 ## FAQ
 
 ### How do I get from Takayama to the Tateyama Kurobe Alpine Route?
@@ -71,7 +73,7 @@ Take the Limited Express Hida to Toyama (about 90 minutes), then the Toyama Chih
 
 ### When is the Alpine Route open?
 
-In 2026 it ran from April 15 to November 30; the 2027 dates had not been announced as of November 2026 ([Tateyama Kurobe Alpine Route](https://alpen-route.com/en/transport/opening.html)).
+The 2027 season is scheduled to run from April 15 to November 30, 2027, with online bookings opening around early March 2027 ([Tateyama Kurobe Alpine Route](https://www.alpen-route.com/en/2027info), as of December 3, 2026).
 
 ### How much is the Tateyama Kurobe Alpine Route?
 

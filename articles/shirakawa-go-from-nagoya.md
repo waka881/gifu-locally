@@ -3,7 +3,7 @@ title: "Shirakawa-go from Nagoya: Day Trip by Highway Bus or Guided Tour"
 description: "How to visit Shirakawa-go from Nagoya in a day: the reserved highway bus, guided tours, what to see, fees and the 2027 light-up."
 summary: The Nagoya–Shirakawa-go highway bus leaves from the Meitetsu Bus Center, about a 5-minute walk from Nagoya Station, and takes about 2 hours 30 minutes, or about 2 hours 50 minutes in total from Nagoya Station. Seats must be reserved, bookings open one month before the travel date, and the adult one-way fare ranges from 3,600 yen to 4,700 yen depending on the date. A guided day tour from Nagoya suits travelers who would rather not deal with reservations, want a guide or want to add another town such as Takayama in one day.
 status: 公開
-facts_checked: 2026-11-04
+facts_checked: 2026-12-03
 cta: https://www.klook.com/activity/197419-shirakawa-go-takayama-and-gujo-hachiman-day-tour-from-nagoya/|Skip the bus planning: Shirakawa-go day tour from Nagoya|Guided tour that also stops in Takayama and Gujo Hachiman. See dates, itinerary and reviews on Klook.|Check dates
 image: Shirakawa-go 002.jpg
 image_alt: Gassho-style farmhouses in Ogimachi village, Shirakawa-go
@@ -19,13 +19,13 @@ Shirakawa-go, the gassho-zukuri farmhouse village in the mountains of northern G
 
 ### The direct route: Meitetsu Bus Center to Shirakawa-go
 
-The simplest public-transport option is the **Nagoya–Shirakawa-go highway bus** (名古屋白川郷線). It leaves from the **Meitetsu Bus Center**, about a 5-minute walk from Nagoya Station. The bus takes about 2 hours 30 minutes to Shirakawago Bus Terminal, and the village is a 1-minute walk from there. The trip from Nagoya Station takes about 2 hours 50 minutes in total ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/), as of October 2026). Gifu Bus's own timetable estimate is a little longer, 2 hours 42 minutes outbound and 2 hours 46 minutes back, so allow for that when planning connections ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of November 2026).
+The simplest public-transport option is the **Nagoya–Shirakawa-go highway bus** (名古屋白川郷線). It leaves from the **Meitetsu Bus Center**, about a 5-minute walk from Nagoya Station. The bus takes about 2 hours 30 minutes to Shirakawago Bus Terminal, and the village is a 1-minute walk from there. The trip from Nagoya Station takes about 2 hours 50 minutes in total ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/), as of December 2026). Gifu Bus's own timetable estimate is a little longer, 2 hours 42 minutes outbound and 2 hours 46 minutes back, so allow for that when planning connections ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of November 2026).
 
-The route is run jointly by Gifu Bus, Meitetsu Bus and Hokuriku Railroad. Between Nagoya and Shirakawa-go, it also stops at Kosoku Kakamigahara, Kosoku Seki, Gujo-Hachiman IC and Kosoku Hirugano-kogen ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of October 2026).
+The route is run jointly by Gifu Bus, Meitetsu Bus and Hokuriku Railroad. Between Nagoya and Shirakawa-go, it also stops at Kosoku Kakamigahara, Kosoku Seki, Gujo-Hachiman IC and Kosoku Hirugano-kogen ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of November 29, 2026).
 
 ### Reservations are required
 
-You need a reservation for this bus. Seats are reserved, and if the bus is full you cannot board without one. Bookings open **one month before** the travel date ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of October 2026). You can book:
+You need a reservation for this bus. Seats are reserved, and if the bus is full you cannot board without one. Bookings open **one month before** the travel date ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of November 29, 2026). You can book:
 
 - **Online** through Highway Bus.com. Online bookings have a payment deadline, and unpaid bookings are cancelled automatically.
 - **By phone**, then pick up your ticket at a counter such as the Meitetsu Bus Center.
@@ -34,17 +34,17 @@ Book your return seat when you book the outbound trip. On a day trip, your retur
 
 ### Fare
 
-The adult one-way fare from the Meitetsu Bus Center to Shirakawa-go **depends on the travel date**. It ranges from **3,600 yen to 4,700 yen** across five date categories (S, A, B, C, D), and each date's category is shown on a fare calendar. Child fares are half the adult fare ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of October 2026). Check the calendar for your date before you budget.
+The adult one-way fare from the Meitetsu Bus Center to Shirakawa-go **depends on the travel date**. It ranges from **3,600 yen to 4,700 yen** across five date categories (S, A, B, C, D), and each date's category is shown on a fare calendar. Child fares are half the adult fare ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of November 29, 2026). Check the calendar for your date before you budget.
 
 Gifu Bus does not post the full timetable on the route page itself; it is a PDF linked from that page. Download the current version when you plan, because schedules change.
 
 ### Alternative: train to Takayama, then bus
 
-You can also take the JR Limited Express Hida from Nagoya to Takayama (about 2 hours 20 minutes), then an express bus to Shirakawago Bus Terminal (about 50 minutes). The total is about 3 hours 25 minutes from Nagoya Station ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/), as of October 2026). This route takes longer, but it suits travelers who want to see Takayama as well or are using a rail pass (see the [Takayama-Hokuriku pass](takayama-hokuriku-pass.html), which covers both the Hida and the Takayama–Shirakawa-go bus). The Tourist Association links to [Nohi Bus](https://www.nouhibus.co.jp/) for the Takayama–Shirakawa-go leg. Continuing to Kanazawa? See our [Nagoya–Takayama–Shirakawa-go–Kanazawa route guide](nagoya-takayama-shirakawa-go-kanazawa.html). Staying in Kanazawa instead? See [Shirakawa-go from Kanazawa](shirakawa-go-from-kanazawa.html).
+You can also take the JR Limited Express Hida from Nagoya to Takayama (about 2 hours 20 minutes), then an express bus to Shirakawago Bus Terminal (about 50 minutes). The total is about 3 hours 25 minutes from Nagoya Station ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/), as of December 2026). This route takes longer, but it suits travelers who want to see Takayama as well or are using a rail pass (see the [Takayama-Hokuriku pass](takayama-hokuriku-pass.html), which covers both the Hida and the Takayama–Shirakawa-go bus). The Tourist Association links to [Nohi Bus](https://www.nouhibus.co.jp/) for the Takayama–Shirakawa-go leg. Continuing to Kanazawa? See our [Nagoya–Takayama–Shirakawa-go–Kanazawa route guide](nagoya-takayama-shirakawa-go-kanazawa.html). Staying in Kanazawa instead? See [Shirakawa-go from Kanazawa](shirakawa-go-from-kanazawa.html).
 
 ### Weather and delays
 
-Gifu Bus notes that highway buses can be delayed by road and weather conditions. It does not refund fares or cover missed connections caused by delays ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of October 2026). In winter, leave plenty of time before any onward train or flight.
+Gifu Bus notes that highway buses can be delayed by road and weather conditions. It does not refund fares or cover missed connections caused by delays ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of November 29, 2026). In winter, leave plenty of time before any onward train or flight.
 
 ## The alternative: guided day tours from Nagoya
 
@@ -62,7 +62,7 @@ On Klook, examples include a [Shirakawa-go, Takayama and Gujo Hachiman day tour 
 
 ## What to see in Shirakawa-go
 
-The Tourist Association estimates that walking around the village takes **about 2–3 hours** ([Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of October 2026). Fit the following around your bus or tour times.
+The Tourist Association estimates that walking around the village takes **about 2–3 hours** ([Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of December 2026). Fit the following around your bus or tour times.
 
 ### Shiroyama viewpoint (observation deck)
 
@@ -71,7 +71,7 @@ Visit Gifu describes the Shiroyama Viewpoint as offering a panoramic view of the
 - **Fare:** 200 yen one way, cash only, paid on the bus
 - **Hours:** daily from 10:00 to 14:40, every 20 minutes, with a break from 12:00 to 13:00
 
-(Source: [Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of October 2026.)
+(Source: [Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of December 2026.)
 
 The shuttle's last run is in the early afternoon. If the view matters to you, go up early in your visit.
 
@@ -82,7 +82,7 @@ Visit Gifu calls Wada House the oldest and largest remaining gassho-zukuri house
 - **Admission:** adults (junior high school age and up) 400 yen, elementary school children 200 yen, **cash only**
 - **Hours:** 9:00–17:00, closed irregularly
 
-(Source: [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/active/13/), as of October 2026.)
+(Source: [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/active/13/), as of December 2026.)
 
 ### Myozenji Temple Museum
 
@@ -91,7 +91,7 @@ Myozenji Museum is a short stop that pairs easily with Wada House.
 - **Admission:** adults 300 yen, children 100 yen
 - **Hours:** 8:30–17:00 (April–November), 9:00–16:00 (December–March), closed irregularly
 
-(Source: [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/active/12/), as of October 2026.)
+(Source: [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/active/12/), as of December 2026.)
 
 ### Gassho-zukuri Minkaen (Open-air Museum)
 
@@ -101,7 +101,7 @@ The open-air museum brings together gassho-style houses in one place. It is abou
 - **Hours:** 8:40–17:00 (March–November), 9:00–16:00 (December–February)
 - **Closed:** Thursdays from December to March. When a Thursday is a national holiday, it opens that day and closes the day before instead.
 
-(Source: [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/active/7/), as of October 2026.)
+(Source: [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/active/7/), as of December 2026.)
 
 ## Winter light-up (2027)
 
@@ -121,7 +121,7 @@ Because of these rules, many visitors from Nagoya go to the light-up on an organ
 - **Lock in your return bus first.** Reserved seats mean you can't count on catching an earlier or later bus.
 - **Watch the shuttle's hours.** The viewpoint shuttle stops at 14:40 and pauses at midday.
 - **Pack light.** Gifu Bus says luggage space is limited and asks passengers to keep bags to a minimum. If you have checked out of your Nagoya hotel, you can leave suitcases in Nagoya for the day: [Radical Storage lists luggage storage spots in Nagoya](https://radicalstorage.com/luggage-storage/nagoya), with prices shown per bag per day (as of October 2026).
-- **Driving instead?** The village's designated lot (Seseragi Park) charges 2,000 yen for a standard car and is open 8:00–17:00, with last entry at 16:30 ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/), as of October 2026). On light-up days, every vehicle needs a parking reservation, and ordinary cars must move from Seseragi Park to the Terao temporary lot by 15:00 (same source).
+- **Driving instead?** The village's designated lot (Seseragi Park) charges 2,000 yen for a standard car and is open 8:00–17:00, with last entry at 16:30 ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/), as of December 2026). On light-up days, every vehicle needs a parking reservation, and ordinary cars must move from Seseragi Park to the Terao temporary lot by 15:00 (same source).
 - **Respect the residents.** Many of the houses are still homes ([Visit Gifu](https://visitgifu.com/see-do/unesco-world-heritage-site-shirakawa-go/)). Keep to public paths and don't enter private property.
 
 ## Bus or tour?
@@ -151,23 +151,23 @@ Want door-to-door transport? See the [Shirakawa-go private tour from Nagoya](shi
 
 ### How long does it take to get from Nagoya to Shirakawa-go?
 
-The highway bus from the Meitetsu Bus Center takes about 2 hours 30 minutes to Shirakawago Bus Terminal, or about 2 hours 50 minutes in total from Nagoya Station. Going by JR Limited Express Hida to Takayama and then express bus takes about 3 hours 25 minutes ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/), as of October 2026).
+The highway bus from the Meitetsu Bus Center takes about 2 hours 30 minutes to Shirakawago Bus Terminal, or about 2 hours 50 minutes in total from Nagoya Station. Going by JR Limited Express Hida to Takayama and then express bus takes about 3 hours 25 minutes ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/), as of December 2026).
 
 ### How much is the bus from Nagoya to Shirakawa-go?
 
-The adult one-way fare from the Meitetsu Bus Center ranges from 3,600 yen to 4,700 yen across five date categories, and child fares are half the adult fare ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of October 2026).
+The adult one-way fare from the Meitetsu Bus Center ranges from 3,600 yen to 4,700 yen across five date categories, and child fares are half the adult fare ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of November 29, 2026).
 
 ### Do I need to reserve the bus from Nagoya to Shirakawa-go?
 
-Yes. Seats are reserved, you cannot board a full bus without a reservation, and bookings open one month before the travel date ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of October 2026). You can book online through Highway Bus.com or by phone.
+Yes. Seats are reserved, you cannot board a full bus without a reservation, and bookings open one month before the travel date ([Gifu Bus](https://www.gifubus.co.jp/highway/shirakawago.html), as of November 29, 2026). You can book online through Highway Bus.com or by phone.
 
 ### How much time do I need in Shirakawa-go?
 
-The Tourist Association estimates that walking around the village takes about 2–3 hours ([Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of October 2026).
+The Tourist Association estimates that walking around the village takes about 2–3 hours ([Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of December 2026).
 
 ### When is the Shirakawa-go light-up in 2027?
 
 The light-up takes place on four days in 2027: January 11, January 17, January 24 and January 31 ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/), as of October 2026). The 2026 event was run on a fully advance-reservation basis ([Gifu Prefecture tourism site](https://www.kankou-gifu.jp/event/detail_1287.html), as of October 2026), so confirm the 2027 rules on the official overview page.
 
 ---
-*Prices, hours and bus schedules change. Check official sources before you go. Facts last checked: 2026-11-04.*
+*Prices, hours and bus schedules change. Check official sources before you go. Facts last checked: 2026-12-03.*
