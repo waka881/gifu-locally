@@ -71,6 +71,8 @@ For a May trip, see [Shirakawa-go in May](shirakawa-go-in-may.html).
 
 Visiting from June to August? See [Shirakawa-go in summer](shirakawa-go-in-summer.html) for which month is driest and how to get there.
 
+Visiting from September to November? See [Shirakawa-go in autumn](shirakawa-go-in-autumn.html).
+
 ## FAQ
 
 ### Does Shirakawa-go have snow?

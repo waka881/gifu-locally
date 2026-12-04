@@ -3,7 +3,7 @@ title: "Where to Stay in Okuhida Onsen: Hirayu, Fukuji, Shin-Hirayu, Tochio or S
 description: "Which Okuhida hot spring village to stay in: Hirayu for buses and Kamikochi, Shinhotaka for the ropeway and Alps views, Fukuji for a quiet mountain hamlet, Shin-Hirayu and Tochio in between. Bus fares from Takayama, what each village is like and how to book."
 summary: Stay in Hirayu Onsen if you want the easiest bus connections (about 53–58 minutes and ¥1,600 from Takayama, and the transfer point for Kamikochi in season), in Shinhotaka Onsen if the Shinhotaka Ropeway and Northern Alps views are the point (¥2,200 from Takayama), or in Fukuji, Shin-Hirayu or Tochio for quieter riverside or mountain-village inns in between; the Okuhida tourism association lists the five villages and links to a stay search, and you can compare prices on Klook.
 status: 公開
-facts_checked: 2026-11-04
+facts_checked: 2026-12-04
 cta: https://www.klook.com/en-US/destination/c6370-gifu/3-hotel/|Compare Okuhida and Gifu stays|Mountain onsen inns and hotels across Gifu. Check prices and availability on Klook.|See stays
 image: Hirayu onsen02n3872.jpg
 image_alt: Inns in Hirayu Onsen, Okuhida, in the mountains of Takayama
@@ -25,7 +25,7 @@ Okuhida Onsengo is a group of five hot spring villages in the mountains east of 
 | Tochio Onsen | Riverside spa town known for home cooking and stream fishing; Kojin no Yu open-air bath by the Kamata River | ¥1,930 | Riverside, simple inns |
 | Shinhotaka Onsen | Open-air bath resort on a plateau facing the Northern Alps; trailhead for Mt. Yari and Mt. Hotaka | ¥2,200 (Shinhotaka Ropeway stop) | The ropeway, mountain views, hikers |
 
-*Sources: [Okuhida Onsengo, hot springs](https://www.okuhida.or.jp/en/hot-springs/); [Nohi Bus, Shinhotaka line](https://www.nouhibus.co.jp/route_bus/shinhotaka-line-en/), as of November 2026. Bus times to Hirayu from the timetable; buses can be badly delayed by snow.*
+*Sources: [Okuhida Onsengo, hot springs](https://www.okuhida.or.jp/en/hot-springs/); [Nohi Bus, Shinhotaka line](https://www.nouhibus.co.jp/route_bus/shinhotaka-line-en/), as of December 2026. Bus times to Hirayu from the timetable; buses can be badly delayed by snow.*
 
 ## Why stay in Hirayu Onsen?
 
@@ -65,7 +65,7 @@ Hirayu, Fukuji, Shin-Hirayu, Tochio and Shinhotaka ([Okuhida Onsengo](https://ww
 
 ### Which Okuhida village is easiest to reach?
 
-Hirayu Onsen: about 53–58 minutes by Nohi Bus from Takayama for ¥1,600, with the Matsumoto bus and the seasonal Kamikochi buses stopping there too ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shinhotaka-line-en/), as of November 2026).
+Hirayu Onsen: about 53–58 minutes by Nohi Bus from Takayama for ¥1,600, with the Matsumoto bus and the seasonal Kamikochi buses stopping there too ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shinhotaka-line-en/), as of December 2026).
 
 ### How much is the bus from Takayama to Okuhida?
 
@@ -76,4 +76,4 @@ From ¥1,600 to Hirayu Onsen up to ¥2,200 to the Shinhotaka Ropeway, adult one 
 Yes, but some buses run only from April 1 to November 30, snow can delay buses, and Shinhotaka's public mixed open-air bath closes in winter (sources above). See [Takayama in winter](takayama-in-winter.html).
 
 ---
-*Bus fares, timetables and bath hours change. Check before you travel. Facts last checked: 2026-11-04.*
+*Bus fares, timetables and bath hours change. Check before you travel. Facts last checked: 2026-12-04.*

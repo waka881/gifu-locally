@@ -104,6 +104,8 @@ For sunny spring weather, see [Shirakawa-go in May](shirakawa-go-in-may.html).
 
 For green scenery and the easiest travel, see [Shirakawa-go in summer](shirakawa-go-in-summer.html).
 
+For the autumn leaves, see [Shirakawa-go in autumn](shirakawa-go-in-autumn.html).
+
 ## FAQ
 
 ### What month is best to visit Shirakawa-go?

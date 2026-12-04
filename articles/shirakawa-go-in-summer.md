@@ -64,6 +64,8 @@ Yes. Summer is when the routes into the Northern Alps are open: in 2026 the Nohi
 
 **Before you go:** you'll rely on your phone for bus reservations, weather and maps on this trip. Our [Japan eSIM guide](japan-esim-gifu.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Going later in the year? See [Shirakawa-go in autumn](shirakawa-go-in-autumn.html) for the autumn leaves.
+
 ## FAQ
 
 ### Is summer a good time to visit Shirakawa-go?
