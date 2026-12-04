@@ -73,6 +73,8 @@ Travelling in March? See [Takayama in March](takayama-in-march.html) for the wea
 
 Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-takayama.html) for a month-by-month table of weather and festivals.
 
+Visiting from June to August? See [Takayama in summer](takayama-in-summer.html) for which month is driest.
+
 ## FAQ
 
 ### Does Takayama get snow?

@@ -66,6 +66,8 @@ It can be. The first days of May fall in Golden Week, a run of national holidays
 
 For the month before, see [Takayama in April](takayama-in-april.html), with the Spring Festival on April 14–15, 2027.
 
+Going later? See [Takayama in summer](takayama-in-summer.html) for June to August weather and the summer Kamikochi buses.
+
 ## FAQ
 
 ### Is May a good time to visit Takayama?

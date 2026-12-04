@@ -70,6 +70,8 @@ For a winter trip that includes Shirakawa-go, see also the [best time to visit S
 
 Planning around the Spring Festival? See [Takayama in April](takayama-in-april.html).
 
+For June to August, see [Takayama in summer](takayama-in-summer.html).
+
 ## FAQ
 
 ### What is the best month to visit Takayama?

@@ -105,6 +105,8 @@ Combining the Alps with a village? See [Shirakawa-go in summer](shirakawa-go-in-
 
 Planning a spring trip? See [Takayama in May](takayama-in-may.html).
 
+Going in July or August? See [Takayama in summer](takayama-in-summer.html).
+
 ## FAQ
 
 ### How long does it take from Takayama to Kamikochi?

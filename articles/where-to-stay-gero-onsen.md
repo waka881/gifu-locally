@@ -3,7 +3,7 @@ title: "Where to Stay in Gero Onsen: Riverside, Station or Hillside, and How to 
 description: "Where to stay in Gero Onsen: the Gero Onsen Tourism Association lists 42 ryokan and hotels around Gero Station. How the riverside, station-side and hillside inns differ, ryokan vs hotel vs minshuku, meal plans, and how to book."
 summary: Stay by the Hida River if you want a classic ryokan with river views, near Gero Station if you arrive late or leave early by train, or on the hill above town for quieter views; the Gero Onsen Tourism Association lists 42 ryokan, hotels, minshuku and onsen business hotels around Gero Station, most bookable through the Gero Onsen Ryokan Cooperative, and you can also compare prices on Klook. Public baths and foot baths are a short walk from the station, so even a simple hotel works for bathing.
 status: 公開
-facts_checked: 2026-11-02
+facts_checked: 2026-12-05
 cta: https://www.klook.com/en-US/destination/p60271486-gero-onsen/3-hotel/|Compare stays in Gero Onsen|Ryokan and hotels by the Hida River and near Gero Station. Check prices and availability on Klook.|See stays
 image: Hida River and Gero Onsen from Mutsumi Bridge.jpg
 image_alt: Ryokan along the Hida River in Gero Onsen, seen from Mutsumi Bridge
@@ -33,7 +33,7 @@ The tourism association lists 42 ryokan and hotels under "Ryokan and hotels arou
 ## Riverside, station or hillside: which area should you choose?
 
 - **Riverside** if the ryokan is the point of the trip. Several inns on the list are described as beside or overlooking the Hida River, and the Kur Garden Rotenburo public bath has an open-air bath by the river too ([Gero Onsen Tourism Association](https://www.gero-spa.com/spot/detail_4.html)).
-- **Near the station** if you are stopping for one night between Nagoya and Takayama. Sachi-no-yu public bath is about 4 minutes on foot from the station and Shirasagi-no-yu about 7 minutes ([Gero Onsen Tourism Association](https://www.gero-spa.com/spot/detail_5.html); [Shirasagi-no-yu](https://www.gero-spa.com/spot/detail_3.html)), so you can bathe even if your hotel is simple.
+- **Near the station** if you are stopping for one night between Nagoya and Takayama. Sachi-no-yu public bath is about 4 minutes on foot from the station and Shirasagi-no-yu about 7 minutes ([Gero Onsen Tourism Association](https://www.gero-spa.com/spot/detail_5.html); [Shirasagi-no-yu](https://www.gero-spa.com/spot/detail_3.html)), so you can bathe even if your hotel is simple. Both cost ¥470 for adults; Sachi-no-yu closes on Tuesdays and the fourth Monday, and Shirasagi-no-yu on Wednesdays (same sources, as of December 2026).
 - **On the hill** if you want quiet and views, and don't mind a climb or a pick-up. Check with the inn whether it offers a station shuttle before you book.
 
 ## Ryokan, hotel or minshuku?
@@ -82,4 +82,4 @@ Yes. The association's list includes room-only (sudomari) places and hotels, and
 Most inns on the official list book through the Japanese-language Gero Onsen Ryokan Cooperative site; for English, compare them on a booking site such as Klook.
 
 ---
-*Accommodation lists change. Check with each inn before you book. Facts last checked: 2026-11-02.*
+*Accommodation lists change. Check with each inn before you book. Facts last checked: 2026-12-05.*
