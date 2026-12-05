@@ -61,6 +61,8 @@ Would rather not plan the transport? Klook sells a [guided day tour from Nagoya]
 
 **Before you go:** you'll rely on your phone to call the workshop and find your way between bus stops. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Visiting in summer? Stay for [Gujo Odori](gujo-odori.html), the town's dance festival.
+
 ## FAQ
 
 ### Why is Gujo Hachiman famous for food samples?

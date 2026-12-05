@@ -3,7 +3,7 @@ title: "Gifu City in One Day: Ropeway, Old Town and a Slow Breakfast"
 description: "A simple one-day plan for Gifu City: morning service breakfast, the Mt. Kinka Ropeway (castle keep closed for renovation until late 2027), and the Kawaramachi old town."
 summary: Gifu City is about 20 minutes from Nagoya by JR rapid train, and one day is enough for a morning service breakfast, the Mt. Kinka Ropeway and the Kawaramachi old town. From JR Gifu Station, a Gifu Bus to the Gifu Park stop takes about 15 minutes, and the 4-minute ropeway costs ¥1,300 round trip for adults (as of October 2026). The Gifu Castle keep has been closed for renovation since May 19, 2026, with reopening planned for November 2027.
 status: 公開
-facts_checked: 2026-11-05
+facts_checked: 2026-12-06
 cta: https://yesim.tpk.lu/T6xnCd9w|Get mobile data before you land|Japan eSIM data plans by number of days and GB. See plans and prices on Yesim.|See plans
 image: Mount Kinka and Gifu Castle from Twinarch138.jpg
 image_alt: Mount Kinka with Gifu Castle on its summit
@@ -36,9 +36,9 @@ Start at a neighborhood coffee shop for **morning service**: order a drink befor
 
 **Getting there:** From stop 12 at the bus terminal at JR Gifu Station, take a Gifu Bus toward Nagarabashi (or the City Loop, counter-clockwise) for about 15 minutes and get off at the Gifu Koen/Gifu-jo (Gifu Park/Gifu Castle) stop. The ropeway base station is about a 3-minute walk ([Gifu Convention & Visitors Bureau](https://www.kankou-gifu.jp/spot/923/), [Gifu Castle](https://www.gltjp.com/en/directory/item/11946)).
 
-**The ropeway:** The ride takes about 4 minutes. An adult round trip costs ¥1,300 (one way ¥800). It normally runs 9:00 to 18:00, with later evening service on some dates; on Fridays, weekends and holidays from October 1 to November 30 it runs until 20:30. It closes for maintenance on set dates, including December 1 to 28, 2026 and January 7 to February 16, 2027 ([source](https://www.kankou-gifu.jp/spot/923/), [Gifu CVB](https://www.gifucvb.or.jp/sightseeing/gifu-castle.php), as of October 2026).
+**The ropeway:** The ride takes about 4 minutes. An adult round trip costs ¥1,300 (one way ¥800). It normally runs 9:00 to 18:00, with later evening service on some dates; on Fridays, weekends and holidays from October 1 to November 30 it runs until 20:30. It closes for maintenance on set dates, including December 1 to 28, 2026 and January 7 to February 16, 2027 ([source](https://www.kankou-gifu.jp/spot/923/), [Gifu CVB](https://www.gifucvb.or.jp/sightseeing/gifu-castle.php), as of December 2026).
 
-**The castle (closed for renovation):** Saito Dosan held this mountain during the Warring States period, and Oda Nobunaga later made it his base. The castle keep, a 1956 reconstruction, has been **closed for renovation since May 19, 2026**, with work planned to run until late October 2027 and reopening planned for November 2027. The castle museum is also closed, and the summit area in front of the keep is closed to through traffic ([Gifu Convention & Visitors Bureau](https://www.gifucvb.or.jp/sightseeing/gifu-castle.php), as of October 2026). Check that page for the latest before you plan your visit around the castle.
+**The castle (closed for renovation):** Saito Dosan held this mountain during the Warring States period, and Oda Nobunaga later made it his base. The castle keep, a 1956 reconstruction, has been **closed for renovation since May 19, 2026**, with work planned to run until late October 2027 and reopening planned for November 2027. The castle museum is also closed, and the summit area in front of the keep is closed to through traffic ([Gifu Convention & Visitors Bureau](https://www.gifucvb.or.jp/sightseeing/gifu-castle.php), as of December 2026). Check that page for the latest before you plan your visit around the castle.
 
 Tip: if you visit on an autumn weekend evening, the later ropeway hours mean you can catch the city lights from the summit.
 
@@ -72,13 +72,13 @@ How hot or cold is it? See [Gifu City weather by month](gifu-weather-by-month.ht
 From stop 12 at the bus terminal at JR Gifu Station, take a Gifu Bus toward Nagarabashi (or the City Loop, counter-clockwise) for about 15 minutes and get off at the Gifu Koen/Gifu-jo (Gifu Park/Gifu Castle) stop. The ropeway base station is about a 3-minute walk ([Gifu Convention & Visitors Bureau](https://www.kankou-gifu.jp/spot/923/)).
 
 ### How much does the Mt. Kinka Ropeway cost and how long is the ride?
-An adult round trip costs ¥1,300 and one way costs ¥800, and the ride takes about 4 minutes ([source](https://www.kankou-gifu.jp/spot/923/), as of October 2026). It normally runs 9:00 to 18:00, and until 20:30 on Fridays, weekends and holidays from October 1 to November 30.
+An adult round trip costs ¥1,300 and one way costs ¥800, and the ride takes about 4 minutes ([source](https://www.kankou-gifu.jp/spot/923/), as of December 2026). It normally runs 9:00 to 18:00, and until 20:30 on Fridays, weekends and holidays from October 1 to November 30.
 
 ### Is Gifu Castle open?
-The castle keep has been closed for renovation since May 19, 2026, with work planned until late October 2027 and reopening planned for November 2027 ([Gifu Convention & Visitors Bureau](https://www.gifucvb.or.jp/sightseeing/gifu-castle.php), as of October 2026). The castle museum is also closed.
+The castle keep has been closed for renovation since May 19, 2026, with work planned until late October 2027 and reopening planned for November 2027 ([Gifu Convention & Visitors Bureau](https://www.gifucvb.or.jp/sightseeing/gifu-castle.php), as of December 2026). The castle museum is also closed.
 
 ### When is the Mt. Kinka Ropeway closed for maintenance?
-It closes on set dates, including December 1 to 28, 2026 and January 7 to February 16, 2027 ([Gifu CVB](https://www.gifucvb.or.jp/sightseeing/gifu-castle.php), as of October 2026).
+It closes on set dates, including December 1 to 28, 2026 and January 7 to February 16, 2027 ([Gifu CVB](https://www.gifucvb.or.jp/sightseeing/gifu-castle.php), as of December 2026).
 
 ### How far is Gifu City from Nagoya?
 Gifu City is about 20 minutes from Nagoya by JR rapid train, so it works as a one-day trip.
@@ -89,4 +89,4 @@ Gifu City is about 20 minutes from Nagoya by JR rapid train, so it works as a on
 - **Tours and tickets:** browse everything else for your Japan trip on [Klook](https://klook.tpk.lu/zp1hCE5f).
 
 ---
-*Prices, hours and bus routes change. Check official sources before you go. Facts last checked: 2026-11-05.*
+*Prices, hours and bus routes change. Check official sources before you go. Facts last checked: 2026-12-06.*

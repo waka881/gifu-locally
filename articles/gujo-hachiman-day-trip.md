@@ -72,6 +72,8 @@ Gujo Hachiman has traditional inns with dinner and breakfast, as well as room-on
 
 Not skiing? See [snow day trips from Nagoya for non-skiers](snow-day-trip-from-nagoya.html): sledding, snow tubing and an onsen at Bokka no Sato.
 
+Planning a summer night? See [Gujo Odori](gujo-odori.html) for the dance festival dates and where to stay.
+
 ## FAQ
 
 ### How do I get from Nagoya to Gujo Hachiman?

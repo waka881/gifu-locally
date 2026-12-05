@@ -139,6 +139,8 @@ Not skiing? See [snow day trips from Nagoya for non-skiers](snow-day-trip-from-n
 
 For Shirakawa-go with hotel pickup, see the [private tour from Nagoya](shirakawa-go-private-tour-from-nagoya.html).
 
+In summer, Gujo Hachiman's [Gujo Odori](gujo-odori.html) dance festival is worth an overnight stay.
+
 ## FAQ
 
 ### What is a good first day trip from Nagoya to Gifu?
