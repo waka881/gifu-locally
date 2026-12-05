@@ -71,6 +71,8 @@ Near JR Takayama Station, next to the Nohi Bus Center where the Kamikochi, Shinh
 
 For the month before, see [Takayama in May](takayama-in-may.html).
 
+Going later? See [Takayama in autumn](takayama-in-autumn.html) for the October festival and autumn weather.
+
 ## FAQ
 
 ### How hot is Takayama in August?

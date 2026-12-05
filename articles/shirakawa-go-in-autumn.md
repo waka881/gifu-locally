@@ -70,6 +70,8 @@ Takayama is the easiest base, with the express bus leaving from the Nohi Bus Cen
 
 Going earlier in the year? See [Shirakawa-go in summer](shirakawa-go-in-summer.html), and for the first deep snow, [Shirakawa-go in December](shirakawa-go-in-december.html).
 
+Staying in Takayama? See [Takayama in autumn](takayama-in-autumn.html) for the Autumn Takayama Festival.
+
 ## FAQ
 
 ### When is the best time to see autumn leaves in Shirakawa-go?

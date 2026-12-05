@@ -72,6 +72,8 @@ Planning around the Spring Festival? See [Takayama in April](takayama-in-april.h
 
 For June to August, see [Takayama in summer](takayama-in-summer.html).
 
+Planning around the Autumn Festival? See [Takayama in autumn](takayama-in-autumn.html).
+
 ## FAQ
 
 ### What is the best month to visit Takayama?

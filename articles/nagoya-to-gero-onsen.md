@@ -3,7 +3,7 @@ title: "Nagoya to Gero Onsen: Train, Tickets, Discounts and a Day Trip Plan"
 description: "How to get from Nagoya to Gero Onsen on the Limited Express Hida: journey time, the ticketless limited express charge, Hayatoku discounts, TOICA for the base fare, and a simple day trip plan."
 summary: Take the JR Limited Express Hida from Nagoya Station to Gero Station, about 1 hour 30–40 minutes. The ticketless limited express charge is ¥2,390 for an adult reserved seat (or from ¥2,060 with the Hayatoku 3 advance discount) plus the base fare, which you can pay with a TOICA IC card. Gero works as a day trip from Nagoya, with public baths from ¥470 a short walk from the station.
 status: 公開
-facts_checked: 2026-11-04
+facts_checked: 2026-12-05
 cta: https://www.klook.com/en-US/destination/p60271486-gero-onsen/3-hotel/|Turn the day trip into an onsen night|An evening and morning bath is the main reason to stay. Compare ryokan and hotels in Gero Onsen on Klook.|See stays
 image: Hida River and Gero Onsen from Mutsumi Bridge.jpg
 image_alt: Gero Onsen and the Hida River seen from Mutsumi Bridge
@@ -70,7 +70,7 @@ The tourism association's model course (same source) arrives at 14:22, picks up 
 | Gero Onsen Gassho Village (open-air museum of thatched houses) | About 20 min on foot | ¥800 |
 | Sagi no Ashiyu foot bath | About 8 min on foot | Free, 24 hours |
 
-*Sources: Gero Onsen Tourism Association pages for [Sachi-no-yu](https://www.gero-spa.com/spot/detail_5.html), [Shirasagi-no-yu](https://www.gero-spa.com/spot/detail_3.html), [Kur Garden](https://www.gero-spa.com/spot/detail_4.html), [Gassho Village](https://www.gero-spa.com/spot/detail_12.html) and [Sagi no Ashiyu](https://www.gero-spa.com/spot/detail_6.html), as of October 2026. Each bath has its own closing day; check before you go.*
+*Sources: Gero Onsen Tourism Association pages for [Sachi-no-yu](https://www.gero-spa.com/spot/detail_5.html), [Shirasagi-no-yu](https://www.gero-spa.com/spot/detail_3.html), [Kur Garden](https://www.gero-spa.com/spot/detail_4.html), [Gassho Village](https://www.gero-spa.com/spot/detail_12.html) and [Sagi no Ashiyu](https://www.gero-spa.com/spot/detail_6.html); prices and closing days checked December 2026 (Sagi no Ashiyu October 2026). Each bath has its own closing day; check before you go.*
 
 To try ryokan baths instead, the Yumeguri Tegata pass costs ¥2,500 for three day-use baths at member inns, valid for six months ([Gero Onsen Tourism Association](https://www.gero-spa.com/spot/detail_50.html)). Our [Gero Onsen guide](gero-onsen-guide.html) has hours, closing days and bath etiquette.
 
@@ -109,4 +109,4 @@ Yes, for the base fare. Since October 1, 2025, TOICA can be used at Gero Station
 Yes, if you want an easy hot spring visit: the train is direct, and public baths such as Sachi-no-yu and Shirasagi-no-yu (¥470 for adults) are 4–7 minutes on foot from the station ([Gero Onsen Tourism Association](https://www.gero-spa.com/spot/), as of October 2026).
 
 ---
-*Prices, timetables and ticket rules change. Check official sources before you travel. Facts last checked: 2026-11-04.*
+*Prices, timetables and ticket rules change. Check official sources before you travel. Facts last checked: 2026-12-05.*

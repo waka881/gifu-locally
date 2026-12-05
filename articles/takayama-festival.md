@@ -84,6 +84,8 @@ Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-ta
 
 Visiting in spring? See [Takayama in April](takayama-in-april.html) for the 2027 dates, weather and hotel booking.
 
+Visiting in October? See [Takayama in autumn](takayama-in-autumn.html) for the 2027 dates, weather and hotel booking.
+
 ## FAQ
 
 ### When is the Takayama Festival in 2027?
