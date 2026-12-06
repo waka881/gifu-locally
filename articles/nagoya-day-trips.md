@@ -141,6 +141,8 @@ For Shirakawa-go with hotel pickup, see the [private tour from Nagoya](shirakawa
 
 In summer, Gujo Hachiman's [Gujo Odori](gujo-odori.html) dance festival is worth an overnight stay.
 
+From May to October, Gifu City adds [ukai cormorant fishing](gifu-ukai.html) in the evening.
+
 ## FAQ
 
 ### What is a good first day trip from Nagoya to Gifu?

@@ -66,6 +66,8 @@ For spring trips, see [Gifu cherry blossom spots](gifu-cherry-blossom-spots.html
 
 How hot or cold is it? See [Gifu City weather by month](gifu-weather-by-month.html) for the Japan Meteorological Agency's official averages.
 
+Visiting between May and October? Stay for the [cormorant fishing](gifu-ukai.html) on the Nagara River.
+
 ## FAQ
 
 ### How do you get to the Mt. Kinka Ropeway from Gifu Station?

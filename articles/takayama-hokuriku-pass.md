@@ -3,7 +3,7 @@ title: "Takayama-Hokuriku Area Tourist Pass: What It Covers and Is It Worth It?"
 description: "The JR Takayama-Hokuriku Area Tourist Pass explained: ¥19,800 for 5 days, the Hida from Nagoya, Nohi Bus to Shirakawa-go and Kanazawa, the Hokuriku Shinkansen, 6 free reserved seats, and how to tell if it pays off."
 summary: The Takayama-Hokuriku Area Tourist Pass costs ¥19,800 for adults (¥9,900 for children) and gives 5 consecutive days on JR from Nagoya to Takayama and Toyama, the Hokuriku Shinkansen between Toyama and Tsuruga, JR from Tsuruga to Kyoto, Osaka and Kansai Airport, and the reserved Nohi Bus line Takayama–Shirakawa-go–Kanazawa/Toyama, with up to 6 free reserved seats. It is usually worth it for the full loop Nagoya → Takayama → Shirakawa-go → Kanazawa → Kyoto or Osaka, and usually not for a Takayama round trip alone.
 status: 公開
-facts_checked: 2026-11-05
+facts_checked: 2026-12-06
 cta: https://www.klook.com/activity/2969-5-day-jr-takayama-hokuriku-area-tourist-pass-jr-pass/|Buy the Takayama-Hokuriku pass before you fly|Klook mails you a paper exchange order to swap for the pass at a JR office in Japan. Check price, delivery time and conditions.|See pass
 image: Takayama Train and Bus Station from above.jpg
 image_alt: Takayama's train and bus station seen from above
@@ -28,11 +28,13 @@ If your Japan trip runs from Nagoya into the Japanese Alps and out through Kanaz
 | Not covered | Tokaido Shinkansen Kyoto–Shin-Osaka |
 | Where to buy | JR West online reservation, travel agents outside Japan, or station ticket offices |
 
-*Source: [Takayama-Hokuriku Area Tourist Pass, JR Central and JR West](https://touristpass.jp/en/takayama_hokuriku/), as of October 2026.*
+*Source: [Takayama-Hokuriku Area Tourist Pass, JR Central and JR West](https://touristpass.jp/en/takayama_hokuriku/), as of December 2026.*
+
+**Travelling over New Year?** The official page says all seats on the Limited Express Hida are reserved-only from December 25, 2026 to January 5, 2027, so pick up one of your free reserved-seat tickets before boarding (same source).
 
 ## What does the pass cover?
 
-The official page lists ([JR Central and JR West](https://touristpass.jp/en/takayama_hokuriku/), as of October 2026):
+The official page lists ([JR Central and JR West](https://touristpass.jp/en/takayama_hokuriku/), as of December 2026):
 
 - **JR trains:** non-reserved seats in ordinary cars of limited express, express, rapid and local trains between Nagoya and Toyama on the Tokaido and Takayama lines, between Tsuruga and Kyoto and the Osaka city area, and between the Osaka city area and Kansai Airport.
 - **Hokuriku Shinkansen:** non-reserved ordinary seats between Toyama and Tsuruga. Kanazawa is on this section.
@@ -67,7 +69,7 @@ The pass covers the Nohi Bus line between Takayama, Shirakawa-go and Kanazawa, b
 
 ## Where can you buy it?
 
-The official page lists three ways ([JR Central and JR West](https://touristpass.jp/en/takayama_hokuriku/), as of October 2026):
+The official page lists three ways ([JR Central and JR West](https://touristpass.jp/en/takayama_hokuriku/), as of December 2026):
 
 | Where | Notes |
 |---|---|
@@ -92,7 +94,7 @@ The official page lists three ways ([JR Central and JR West](https://touristpass
 
 ### How much is the Takayama-Hokuriku Area Tourist Pass?
 
-¥19,800 for adults and ¥9,900 for children aged 6 to 11, valid for 5 consecutive days ([JR Central and JR West](https://touristpass.jp/en/takayama_hokuriku/), as of October 2026).
+¥19,800 for adults and ¥9,900 for children aged 6 to 11, valid for 5 consecutive days ([JR Central and JR West](https://touristpass.jp/en/takayama_hokuriku/), as of December 2026).
 
 ### Does the Takayama-Hokuriku pass cover the bus to Shirakawa-go?
 
@@ -107,4 +109,4 @@ It covers the Hokuriku Shinkansen between Toyama and Tsuruga, including Kanazawa
 Usually not. The pass is designed for the longer loop through Takayama, Shirakawa-go, Kanazawa and Kyoto or Osaka. For a Takayama round trip, compare it with separate tickets and advance discounts in our [Nagoya to Takayama guide](takayama-from-nagoya.html).
 
 ---
-*Prices, coverage and booking rules change. Check the official pass page before you buy. Facts last checked: 2026-11-05.*
+*Prices, coverage and booking rules change. Check the official pass page before you buy. Facts last checked: 2026-12-06.*

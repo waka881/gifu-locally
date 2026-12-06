@@ -76,6 +76,8 @@ In spring, the [Usuzumi cherry](usuzumi-cherry-blossom.html), a tree over 1,500 
 
 Would rather not plan the buses? Compare [Magome and Tsumago day tours from Nagoya](magome-tsumago-tour-from-nagoya.html) with going on your own.
 
+Summer evenings in Gifu City: see [Gifu ukai](gifu-ukai.html) for the cormorant fishing boats.
+
 ## FAQ
 
 ### What is Gifu Prefecture best known for?

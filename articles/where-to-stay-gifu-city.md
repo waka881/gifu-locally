@@ -129,6 +129,8 @@ Into planes and rockets? The [Gifu-Kakamigahara Air and Space Museum](kakamigaha
 
 How hot or cold is it? See [Gifu City weather by month](gifu-weather-by-month.html) for the Japan Meteorological Agency's official averages.
 
+The full guide to the boats, fares and booking is in [Gifu ukai](gifu-ukai.html).
+
 ## FAQ
 
 ### Should I stay near Gifu Station or at Nagaragawa Onsen?
