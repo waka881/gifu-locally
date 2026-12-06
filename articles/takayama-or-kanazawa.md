@@ -3,7 +3,7 @@ title: "Takayama or Kanazawa: Which Should You Visit (or How to Do Both)?"
 description: "Takayama or Kanazawa? Compare the mountain old town of Takayama with the bigger city of Kanazawa: sights and prices, getting there from Tokyo and Nagoya, Shirakawa-go access, and how to link the two by the 2-hour-15-minute bus via Shirakawa-go."
 summary: Choose Takayama for a small mountain town with morning markets, sake breweries and Takayama Jinya (about 2 hours 20 minutes from Nagoya by Limited Express Hida), or Kanazawa for a bigger city with Kenrokuen garden (¥320) and the Higashi Chaya teahouse district (2 hours 28 minutes from Tokyo by Hokuriku Shinkansen); they are linked by a bus via Shirakawa-go that takes about 2 hours 15 minutes for ¥4,400, so most first-time visitors do both with a night in each.
 status: 公開
-facts_checked: 2026-11-05
+facts_checked: 2026-12-07
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Book your Takayama night|Most Takayama sights and the Shirakawa-go bus are a walk from the station. Compare hotels on Klook.|See stays
 image: Higashi Chaya district, Kanazawa (3810723944).jpg
 image_alt: Wooden teahouses in the Higashi Chaya district of Kanazawa
@@ -26,7 +26,7 @@ Takayama and Kanazawa are often compared because they sit on either side of Shir
 | To Shirakawa-go | About 50 min by bus, ¥2,900 | About 1 h 20 min by bus, ¥2,900 |
 | Between the two | Bus via Shirakawa-go, about 2 h 15 min, ¥4,400 | |
 
-*Sources: [Takayama Jinya](https://jinya.gifu.jp/en/guide/info/); [Kenrokuen](https://shiro-niwa.pref.ishikawa.lg.jp/kenrokuen-garden/e/info.html); [Visit Kanazawa](https://visitkanazawa.jp/en/higashi); [JR West](https://www.westjr.co.jp/global/en/shinkansen/hokuriku-shinkansen/); [Hida Takayama Tourism](https://www.hida.jp/english/traveltips/practicalguide/4000220.html); [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026.*
+*Sources: [Takayama Jinya](https://jinya.gifu.jp/en/guide/info/); [Kenrokuen](https://shiro-niwa.pref.ishikawa.lg.jp/kenrokuen-garden/e/info.html); [Visit Kanazawa](https://visitkanazawa.jp/en/higashi); [JR West](https://www.westjr.co.jp/global/en/shinkansen/hokuriku-shinkansen/); [Hida Takayama Tourism](https://www.hida.jp/english/traveltips/practicalguide/4000220.html); [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of December 2026.*
 
 ## What is Takayama like?
 
@@ -46,7 +46,7 @@ Unsure about Takayama itself? See [Is Takayama worth visiting?](is-takayama-wort
 
 ## How do you visit both Takayama and Kanazawa?
 
-Nohi Bus runs reserved buses from the Takayama Nohi Bus Center to Kanazawa Station via Shirakawa-go, about 2 hours 15 minutes for ¥4,400; to stop in Shirakawa-go, buy two tickets (¥2,900 each leg) and use a coin locker at the bus terminal. See [Takayama to Kanazawa by bus](takayama-to-kanazawa-bus.html) for the timetable. Nohi Bus says fares and timetables will be revised from December 1, 2026 ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)), so check the page for your date.
+Nohi Bus runs reserved buses from the Takayama Nohi Bus Center to Kanazawa Station via Shirakawa-go, about 2 hours 15 minutes for ¥4,400; to stop in Shirakawa-go, buy two tickets (¥2,900 each leg) and use a coin locker at the bus terminal. See [Takayama to Kanazawa by bus](takayama-to-kanazawa-bus.html) for the timetable. These are the fares on Nohi Bus's page after its December 1, 2026 revision, and in winter Nohi Bus warns of delays of two hours or more ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of December 2026).
 
 | Route | Good for |
 |---|---|
@@ -80,7 +80,7 @@ Takayama suits travellers who want a small mountain town with markets and sake; 
 
 ### How far is Takayama from Kanazawa?
 
-About 2 hours 15 minutes by Nohi Bus via Shirakawa-go, ¥4,400 one way for adults ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026).
+About 2 hours 15 minutes by Nohi Bus via Shirakawa-go, ¥4,400 one way for adults ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of December 2026).
 
 ### Is Shirakawa-go closer to Takayama or Kanazawa?
 
@@ -91,4 +91,4 @@ Takayama: about 50 minutes by bus, compared with about 1 hour 20 minutes from Ka
 2 hours 28 minutes by Hokuriku Shinkansen ([JR West](https://www.westjr.co.jp/global/en/shinkansen/hokuriku-shinkansen/)).
 
 ---
-*Prices, timetables and opening hours change. Check before you travel. Facts last checked: 2026-11-05.*
+*Prices, timetables and opening hours change. Check before you travel. Facts last checked: 2026-12-07.*

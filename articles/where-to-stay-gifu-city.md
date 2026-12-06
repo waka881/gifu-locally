@@ -131,6 +131,8 @@ How hot or cold is it? See [Gifu City weather by month](gifu-weather-by-month.ht
 
 The full guide to the boats, fares and booking is in [Gifu ukai](gifu-ukai.html).
 
+Gifu City is also a base for Mino's April festival; see [Mino Matsuri](mino-matsuri.html).
+
 ## FAQ
 
 ### Should I stay near Gifu Station or at Nagaragawa Onsen?

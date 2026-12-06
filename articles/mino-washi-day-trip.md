@@ -112,6 +112,8 @@ Seki is on the same Nagoya–Seki–Mino highway bus line and is famous for its 
 
 For more ideas for day trips into Gifu, see our [Nagoya day trips hub](nagoya-day-trips.html). If you're planning several trips, you can also browse tours and passes on [Klook](https://klook.tpk.lu/zp1hCE5f).
 
+For the town's spring festival, with palanquins covered in pink washi, see [Mino Matsuri](mino-matsuri.html).
+
 ## FAQ
 
 ### How do I get to Mino from Nagoya?

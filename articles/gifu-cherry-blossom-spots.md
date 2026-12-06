@@ -62,6 +62,8 @@ If your dates fall on the Takayama Festival (April 14–15), yes: the festival f
 
 Planning for April or May? See [Takayama in spring](takayama-in-spring.html) for the festival, cherry blossoms and the mountain routes that reopen in mid-April.
 
+Also in April, Mino's festival parades palanquins decorated with pink Mino washi; see [Mino Matsuri](mino-matsuri.html).
+
 ## FAQ
 
 ### When is cherry blossom season in Gifu?

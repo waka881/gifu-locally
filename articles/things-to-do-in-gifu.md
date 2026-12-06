@@ -78,6 +78,8 @@ Would rather not plan the buses? Compare [Magome and Tsumago day tours from Nago
 
 Summer evenings in Gifu City: see [Gifu ukai](gifu-ukai.html) for the cormorant fishing boats.
 
+In April, Mino's old town holds its washi flower-palanquin festival; see [Mino Matsuri](mino-matsuri.html).
+
 ## FAQ
 
 ### What is Gifu Prefecture best known for?
