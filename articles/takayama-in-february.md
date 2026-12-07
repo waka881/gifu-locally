@@ -64,6 +64,8 @@ Adding Shirakawa-go? See [Shirakawa-go in February](shirakawa-go-in-february.htm
 
 For a night in the mountains, see [Okuhida in winter](okuhida-in-winter.html).
 
+From February 15 to 25, the frozen Hirayu Great Falls are lit up at night; see the [Hirayu Otaki ice festival](hirayu-otaki-ice-festival.html).
+
 ## FAQ
 
 ### Is February a good time to visit Takayama?

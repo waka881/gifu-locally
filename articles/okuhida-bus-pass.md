@@ -61,6 +61,8 @@ Bus times, journey lengths and what to see at the top are in our [Shinhotaka Rop
 
 Other bookable passes and tours are compared in [Takayama tours and tickets](takayama-tours-and-tickets.html).
 
+In February, the bus also takes you to the [Hirayu Otaki ice festival](hirayu-otaki-ice-festival.html).
+
 ## FAQ
 
 ### How much is the Okuhida Marugoto Value Ticket?

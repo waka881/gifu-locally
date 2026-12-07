@@ -57,6 +57,8 @@ Travelling in February? See [Takayama in February](takayama-in-february.html) fo
 
 Staying in winter? See [Okuhida in winter](okuhida-in-winter.html) for the Aodaru and Taruma Kanekori ice illuminations.
 
+Staying in Hirayu in late February? See the [Hirayu Otaki ice festival](hirayu-otaki-ice-festival.html).
+
 ## FAQ
 
 ### What are the five Okuhida hot spring villages?

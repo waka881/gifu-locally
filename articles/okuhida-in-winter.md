@@ -75,6 +75,8 @@ Pick Fukuji or Shin-Hirayu to walk to an ice illumination, and Shinhotaka for th
 
 **Before you go:** you'll rely on your phone for the bus timetable, ropeway status and snow updates in the mountains. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+For the frozen-falls light-up every February 15–25, see the [Hirayu Otaki ice festival](hirayu-otaki-ice-festival.html).
+
 ## FAQ
 
 ### When are the Okuhida ice illuminations in 2026–27?
