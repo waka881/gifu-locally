@@ -60,6 +60,8 @@ Yes, if you want to see the fireworks and soak afterwards. Hirayu is the gateway
 
 **Before you go:** you'll rely on your phone for bus times, snow and road updates and maps after dark. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Earlier in February, Nakao in Shinhotaka Onsen displays lit snow huts; see the [Nakao Kamakura Festival](nakao-kamakura-festival.html).
+
 ## FAQ
 
 ### When is the Hirayu Otaki Kekka Festival in 2027?

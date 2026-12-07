@@ -66,6 +66,8 @@ For a night in the mountains, see [Okuhida in winter](okuhida-in-winter.html).
 
 From February 15 to 25, the frozen Hirayu Great Falls are lit up at night; see the [Hirayu Otaki ice festival](hirayu-otaki-ice-festival.html).
 
+From February 1 to 10, Nakao in Shinhotaka Onsen lights up its snow huts; see the [Nakao Kamakura Festival](nakao-kamakura-festival.html).
+
 ## FAQ
 
 ### Is February a good time to visit Takayama?

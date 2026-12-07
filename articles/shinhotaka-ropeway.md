@@ -88,6 +88,8 @@ To pick a hot spring village near the ropeway, see [where to stay in Okuhida](wh
 
 Going in snow? See [Okuhida in winter](okuhida-in-winter.html) for the ice illuminations and winter buses.
 
+In early February, the village of Nakao below the ropeway holds a snow-hut festival; see the [Nakao Kamakura Festival](nakao-kamakura-festival.html).
+
 ## FAQ
 
 ### How much is the Shinhotaka Ropeway?

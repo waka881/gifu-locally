@@ -3,7 +3,7 @@ title: "Tokyo to Shirakawa-go: Hokuriku Shinkansen via Toyama or Kanazawa, or vi
 description: "How to get from Tokyo to Shirakawa-go: the Hokuriku Shinkansen to Toyama and the express bus (about 4 hours in total), via Kanazawa (2 hours 28 minutes plus 1 hour 20 minutes), or the Shinjuku bus to Takayama with a night there. Times, fares, bus departures and booking tips."
 summary: The fastest way from Tokyo to Shirakawa-go is the Hokuriku Shinkansen to Toyama and then the express bus (about 1 hour 20 minutes, ¥2,400), about 4 hours in total according to the Shirakawa-go Tourist Association; going via Kanazawa (2 hours 28 minutes by Shinkansen, then 1 hour 20 minutes by bus for ¥2,900) lets you stay in Kanazawa first, and the cheapest is the Shinjuku–Takayama highway bus (about 5 hours 30 minutes, ¥8,000) with a night in Takayama and a 50-minute bus the next morning.
 status: 公開
-facts_checked: 2026-11-06
+facts_checked: 2026-12-08
 cta: https://www.klook.com/en-US/destination/c445-kanazawa/3-hotel/|Stay in Kanazawa before Shirakawa-go|Kanazawa is 2 hours 28 minutes from Tokyo and 1 hour 20 minutes from Shirakawa-go. Compare hotels on Klook.|See stays
 image: JRE E7 Hokuriku Shinkansen at Toyama Station 2016-04-12.jpg
 image_alt: A Hokuriku Shinkansen train arriving at Toyama Station
@@ -29,7 +29,7 @@ Shirakawa-go has no station. From Tokyo you take the Hokuriku Shinkansen to Toya
 
 Via Toyama. The Tourist Association lists the Hokuriku Shinkansen to Toyama (2 hours 15 minutes) and the express bus to the Shirakawago Bus Terminal (1 hour 20 minutes), about 4 hours in total ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/access/)); JR West gives Tokyo–Toyama as 2 hours 8 minutes ([JR West](https://www.westjr.co.jp/global/en/shinkansen/hokuriku-shinkansen/)).
 
-The catch is that there are only a few buses from Toyama: Nohi Bus lists departures from Toyama Station at **9:00, 10:10 and 12:00**, and buses back from Shirakawa-go to Toyama at **9:10, 14:10 and 15:30** ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026). Some need a reservation. Nohi Bus plans a fare and timetable revision from December 1, 2026, so check the page for your date. See [Toyama to Takayama](toyama-to-takayama.html) for this bus in detail.
+The catch is that there are only a few buses from Toyama: Nohi Bus lists departures from Toyama Station at **9:00, 10:10 and 12:00**, and buses back from Shirakawa-go to Toyama at **9:10, 14:10 and 15:30** ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of December 2026). Some need a reservation. Nohi Bus plans a fare and timetable revision from December 1, 2026, so check the page for your date. See [Toyama to Takayama](toyama-to-takayama.html) for this bus in detail.
 
 ## Is it better to go via Kanazawa?
 
@@ -69,11 +69,11 @@ Not on the official routes. The nearest is the Shinjuku–Takayama highway bus, 
 
 ### Should I go via Toyama or Kanazawa?
 
-Toyama is quicker by train, but the bus from Toyama runs only a few times a day (9:00, 10:10 and 12:00 as of November 2026); Kanazawa is 20 minutes further by Shinkansen and a good place to stay ([JR West](https://www.westjr.co.jp/global/en/shinkansen/hokuriku-shinkansen/); [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)).
+Toyama is quicker by train, but the bus from Toyama runs only a few times a day (9:00, 10:10 and 12:00 as of December 2026); Kanazawa is 20 minutes further by Shinkansen and a good place to stay ([JR West](https://www.westjr.co.jp/global/en/shinkansen/hokuriku-shinkansen/); [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)).
 
 ### Can I do a day trip to Shirakawa-go from Tokyo?
 
 Yes, but it means about 8 hours of travel for 2–3 hours in the village; an overnight stop is easier.
 
 ---
-*Timetables and fares change, with a bus revision planned from December 1, 2026. Check before you travel. Facts last checked: 2026-11-06.*
+*Timetables and fares change, with a bus revision planned from December 1, 2026. Check before you travel. Facts last checked: 2026-12-08.*
