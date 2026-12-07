@@ -1,9 +1,9 @@
 ---
 title: "Toyama to Takayama: Limited Express Hida vs the Bus via Shirakawa-go"
 description: "How to get from Toyama to Takayama: the JR Limited Express Hida (about 90 minutes) or the Nohi/Chitetsu bus via Shirakawa-go (about 2 hours 20 minutes, ¥3,900), with bus times, the Takayama-Hokuriku pass, and connections from the Hokuriku Shinkansen and Kanazawa."
-summary: The fastest way from Toyama to Takayama is the JR Limited Express Hida, about 90 minutes direct, while the bus from Toyama Station takes about 2 hours 20 minutes for ¥3,900 but stops at Shirakawa-go on the way (¥2,400 Toyama–Shirakawa-go), with three departures a day (9:00, 10:10 and 12:00 as of November 2026); both are covered by the Takayama-Hokuriku Area Tourist Pass, and Toyama is 2 hours 8 minutes from Tokyo on the Hokuriku Shinkansen.
+summary: The fastest way from Toyama to Takayama is the JR Limited Express Hida, about 90 minutes direct, while the bus from Toyama Station takes about 2 hours 20 minutes for ¥3,900 but stops at Shirakawa-go on the way (¥2,400 Toyama–Shirakawa-go), with three departures a day (9:00, 10:10 and 12:00 as of December 2026); both are covered by the Takayama-Hokuriku Area Tourist Pass, and Toyama is 2 hours 8 minutes from Tokyo on the Hokuriku Shinkansen.
 status: 公開
-facts_checked: 2026-11-05
+facts_checked: 2026-12-07
 cta: https://www.klook.com/activity/2969-5-day-jr-takayama-hokuriku-area-tourist-pass-jr-pass/|Takayama-Hokuriku Area Tourist Pass|5 days of JR trains via Toyama, the Hida and the Shirakawa-go bus. Check price and conditions on Klook.|See pass
 image: Toyama Station.jpg
 image_alt: The south entrance of Toyama Station, where trains and buses to Takayama leave
@@ -26,7 +26,7 @@ Toyama is the Hokuriku Shinkansen station closest to Takayama, so it is the natu
 | Booking | Reserve a seat (all seats reserved December 25–January 5) | Some departures need a reservation |
 | Takayama-Hokuriku pass | Covered | Covered (reservation required) |
 
-*Sources: [Hida Takayama Tourism, access](https://www.hida.jp/english/traveltips/practicalguide/4000220.html); [Nohi Bus, Takayama–Shirakawa-go–Kanazawa/Toyama](https://www.nouhibus.co.jp/route_bus/shirakawago_en/); [Takayama-Hokuriku Area Tourist Pass](https://touristpass.jp/en/takayama_hokuriku/), as of November 2026.*
+*Sources: [Hida Takayama Tourism, access](https://www.hida.jp/english/traveltips/practicalguide/4000220.html); [Nohi Bus, Takayama–Shirakawa-go–Kanazawa/Toyama](https://www.nouhibus.co.jp/route_bus/shirakawago_en/); [Takayama-Hokuriku Area Tourist Pass](https://touristpass.jp/en/takayama_hokuriku/), as of December 2026.*
 
 ## How long is the train from Toyama to Takayama?
 
@@ -50,7 +50,7 @@ Nohi Bus and Toyama Chiho Railway run buses between Toyama Station and Takayama 
 | 13:10 | 14:10 | about 15:30 |
 | 14:30 | 15:30 | about 16:50 |
 
-*Source: [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026. "About" times are worked out from the listed Toyama–Shirakawa-go time of about 1 h 20 min. Nohi Bus says fares and timetables will be revised from December 1, 2026, so check the page for your date.*
+*Source: [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of December 2026. "About" times are worked out from the listed Toyama–Shirakawa-go time of about 1 h 20 min.*
 
 Fares are ¥3,900 Toyama–Takayama (since December 1, 2026) and ¥2,400 Toyama–Shirakawa-go (adult, one way). Some departures need a reservation, through Japan Bus Online or the Toyama Chiho Railway highway bus reservation center, +81-76-433-4890 (8:30–19:00). Nohi Bus warns that delays of two hours or more can happen because of parking queues at Shirakawa-go, snow or expressway closures (same source).
 
@@ -82,7 +82,7 @@ About 90 minutes by JR Limited Express Hida, or about 2 hours 20 minutes by bus 
 
 ### How much is the bus from Toyama to Takayama?
 
-¥3,900 for adults one way (since December 1, 2026), or ¥2,400 to Shirakawa-go, unchanged ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026).
+¥3,900 for adults one way (since December 1, 2026), or ¥2,400 to Shirakawa-go, unchanged ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of December 2026).
 
 ### Can I go from Toyama to Shirakawa-go by bus?
 
@@ -93,4 +93,4 @@ Yes. Buses leave Toyama Station at 9:00, 10:10 and 12:00 and take about 1 hour 2
 Yes. It covers the Limited Express Hida between Toyama and Takayama, and the Nohi Bus via Shirakawa-go with reservations ([Takayama-Hokuriku Area Tourist Pass](https://touristpass.jp/en/takayama_hokuriku/)).
 
 ---
-*Timetables and fares change, with a bus revision planned from December 1, 2026. Check Nohi Bus and JR before you travel. Facts last checked: 2026-11-05.*
+*Timetables and fares change, with a bus revision planned from December 1, 2026. Check Nohi Bus and JR before you travel. Facts last checked: 2026-12-07.*
