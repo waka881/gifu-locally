@@ -1,6 +1,7 @@
 """Commonsで記事ごとの写真候補を探し、ライセンス情報つきで出力する（Actionsで実行）。"""
 import json, re, urllib.parse, urllib.request
 Q = {
+    "nakao-kamakura-festival": "かまくら 中尾 OR Nakao Okuhida OR 新穂高温泉 冬 OR kamakura Gifu",
     "hirayu-otaki-ice-festival": "Hirayu Otaki OR 平湯大滝 OR Hirayu falls OR 平湯温泉",
     "mino-matsuri": "美濃まつり OR Mino Matsuri OR 花みこし 美濃 OR Mino udatsu",
     "gifu-ukai": "長良川鵜飼 OR Ukai Nagara River OR cormorant fishing Gifu",
