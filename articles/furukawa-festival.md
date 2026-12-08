@@ -57,6 +57,8 @@ Staying in Takayama puts you about 15 minutes from Hida-Furukawa and close to th
 
 **Before you go:** you'll rely on your phone for train times on festival nights and the drum route. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+In winter, the town's other big night is the January 15 candlelit pilgrimage; see [Sanmairi](sanmairi-hida-furukawa.html).
+
 ## FAQ
 
 ### When is the Furukawa Festival?

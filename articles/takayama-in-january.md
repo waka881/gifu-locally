@@ -62,6 +62,8 @@ Travelling in December? See [Takayama in December](takayama-in-december.html) fo
 
 Adding Shirakawa-go? See [Shirakawa-go in January](shirakawa-go-in-january.html) for the light-up tours from Takayama and the snow.
 
+On January 15, nearby Hida Furukawa holds its candlelit temple pilgrimage; see [Sanmairi](sanmairi-hida-furukawa.html).
+
 ## FAQ
 
 ### Is January a good time to visit Takayama?

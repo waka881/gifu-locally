@@ -3,7 +3,7 @@ title: "Osaka or Kyoto to Shirakawa-go: Fastest Route, Bus via Takayama and Pass
 description: "How to get from Osaka or Kyoto to Shirakawa-go: Shinkansen to Nagoya plus the express bus (about 3 hours 45 minutes from Shin-Osaka), the Nohi Bus to Takayama with a night there, or a loop with the Takayama-Hokuriku pass, plus booking tips."
 summary: The fastest way from Osaka or Kyoto to Shirakawa-go is the Tokaido Shinkansen to Nagoya (about 1 hour from Shin-Osaka) and then the reserved express bus from the Meitetsu Bus Center (about 2 hours 30–45 minutes, ¥3,600–¥4,700), about 3 hours 45 minutes in all; it's a long day trip, so many travellers instead take the Nohi Bus from Kyoto or Osaka to Takayama (5 hours 40 minutes, ¥6,500–¥7,000), stay the night, and ride 50 minutes to Shirakawa-go the next morning.
 status: 公開
-facts_checked: 2026-11-06
+facts_checked: 2026-12-09
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Break the trip in Takayama|Shirakawa-go is 50 minutes away by bus from Takayama. Compare hotels near JR Takayama Station on Klook.|See stays
 image: Shirakawa Gassho-zukuri 39.jpg
 image_alt: Thatched gassho-zukuri houses in Shirakawa-go
@@ -39,11 +39,11 @@ Yes. Nohi Bus runs reserved buses from Osaka (Namba OCAT and Osaka Station) and 
 
 | From | Departure | Arrives Takayama |
 |---|---|---|
-| Namba (OCAT) | 8:30 / 15:15 | 14:02 / 20:57 |
-| Osaka Station (Higashi-Umeda) | 8:50 / 15:40 | 14:02 / 20:57 |
-| Kyoto Station (Hachijo Exit) | 9:50 / 16:45 | 14:02 / 20:57 |
+| Namba (OCAT) | 7:30 / 8:30 / 14:20 | 13:22 / 14:22 / 20:12 |
+| Osaka Station (Higashi-Umeda) | 7:55 / 8:55 / 14:45 | 13:22 / 14:22 / 20:12 |
+| Kyoto Station (Hachijo Exit) | 9:00 / 10:00 / 15:50 | 13:22 / 14:22 / 20:12 |
 
-*Source: [Nohi Bus](https://www.nouhibus.co.jp/highwaybus/osaka_en/), as of November 2026; an extra summer departure ran in 2025. Fares to Takayama: ¥6,500 from Kyoto, ¥7,000 from Osaka.*
+*Source: [Nohi Bus](https://www.nouhibus.co.jp/highwaybus/osaka_en/), as of December 2026; three buses a day, run by Nohi Bus and Kintetsu Bus, bookable one month ahead. Fares to Takayama: ¥6,500 from Kyoto, ¥7,000 from Osaka.*
 
 Stay the night in Takayama, then take the 50-minute bus to Shirakawa-go (¥2,900) the next morning and continue to Kanazawa or return to Takayama. See [Takayama to Shirakawa-go](takayama-to-shirakawa-go.html) and [Takayama to Kanazawa by bus](takayama-to-kanazawa-bus.html). For trains to Takayama instead, see [Osaka or Kyoto to Takayama](osaka-kyoto-to-takayama.html).
 
@@ -82,7 +82,7 @@ It's possible via Nagoya but means about 7–8 hours of travel for 2–3 hours i
 
 ### How much is the bus from Kyoto to Takayama?
 
-¥6,500 for adults one way, or ¥7,000 from Osaka; seats must be reserved ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/osaka_en/), as of November 2026).
+¥6,500 for adults one way, or ¥7,000 from Osaka; seats must be reserved ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/osaka_en/), as of December 2026).
 
 ---
-*Timetables and fares change. Check each operator before you travel. Facts last checked: 2026-11-06.*
+*Timetables and fares change. Check each operator before you travel. Facts last checked: 2026-12-09.*

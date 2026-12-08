@@ -59,6 +59,8 @@ From Nagoya, Hida City gives about 2 hours 40 minutes by train or 2 hours 45 min
 
 In April, Hida-Furukawa's [Furukawa Festival](furukawa-festival.html) (April 19–20) follows a few days after the Takayama Festival, with the Okoshi Daiko drum procession on the night of the 19th.
 
+On January 15, Furukawa's streets are lit by candles for a three-temple pilgrimage; see [Sanmairi](sanmairi-hida-furukawa.html).
+
 ## FAQ
 
 ### Is Hida Furukawa worth visiting?

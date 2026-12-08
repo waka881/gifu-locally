@@ -106,6 +106,8 @@ Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-ta
 
 Heading into the mountains? See [Okuhida in winter](okuhida-in-winter.html) for the ice illuminations, the ropeway in snow and the bus fares.
 
+For Hida Furukawa's candlelit pilgrimage on January 15, see [Sanmairi](sanmairi-hida-furukawa.html).
+
 ## FAQ
 
 ### Is Takayama worth visiting in winter?
