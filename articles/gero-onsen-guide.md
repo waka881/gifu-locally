@@ -135,6 +135,8 @@ Visiting in winter? [Gero Onsen winter fireworks](gero-onsen-winter-fireworks.ht
 
 For spring trips, see [Gifu cherry blossom spots](gifu-cherry-blossom-spots.html), from Gifu Park in late March to Okuhida in late April.
 
+For Gero's February flower-hat dance, see the [Ta-no-Kami Festival](gero-dengaku-festival.html).
+
 ## FAQ
 
 ### How much is the train from Nagoya to Gero Onsen?

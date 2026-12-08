@@ -63,6 +63,8 @@ Getting there from Kansai? See [Osaka or Kyoto to Gero Onsen](osaka-kyoto-to-ger
 
 Visiting in winter? [Gero Onsen winter fireworks](gero-onsen-winter-fireworks.html) has the December 2026 show dates and the Saturday fireworks from January to March.
 
+Visiting in mid-February? See the [Ta-no-Kami (Hanagasa) Festival](gero-dengaku-festival.html).
+
 ## FAQ
 
 ### How many ryokan are there in Gero Onsen?

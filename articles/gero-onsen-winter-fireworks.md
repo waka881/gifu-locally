@@ -51,6 +51,8 @@ Travelling in December? See [Takayama in December](takayama-in-december.html) fo
 
 Travelling in March? See [Takayama in March](takayama-in-march.html) for the weather, the last winter events and the switch to spring hours.
 
+On February 13–14, a shrine in Gero holds its flower-hat harvest dance; see the [Ta-no-Kami Festival](gero-dengaku-festival.html).
+
 ## FAQ
 
 ### When are the Gero Onsen fireworks in December 2026?
