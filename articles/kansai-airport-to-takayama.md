@@ -3,7 +3,7 @@ title: "Kansai Airport to Takayama: Haruka and Shinkansen via Nagoya, Direct Hid
 description: "How to get from Kansai Airport (KIX) to Takayama: the Haruka to Shin-Osaka, Shinkansen to Nagoya and Limited Express Hida (about 4 hours of riding), the once-daily direct Hida from Osaka, or the Nohi Bus from Osaka. Times, fares, timetables and when to stay a night in Osaka."
 summary: The fastest way from Kansai Airport to Takayama is the Haruka to Shin-Osaka (50 minutes), the Nozomi Shinkansen to Nagoya (50 minutes) and the Limited Express Hida to Takayama (about 2 hours 20 minutes), about 4 hours of riding plus connections; if you land late, stay a night in Osaka and take the one direct morning Hida from Osaka Station (7:58, arriving Takayama 12:14 as of October 2026) or the Nohi Bus from Osaka (8:50, about 5 hours 10 minutes, ¥7,000).
 status: 公開
-facts_checked: 2026-11-07
+facts_checked: 2026-12-09
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Book your first night in Takayama|The Hida train and the Osaka bus both arrive by JR Takayama Station. Compare hotels on Klook.|See stays
 image: JRW 281 Haruka at Kansai Airport Station (32283424130).jpg
 image_alt: A JR West Haruka airport express at Kansai Airport Station
@@ -45,11 +45,11 @@ Not directly. Take the airport shuttle bus to Osaka Station or Namba (65 minutes
 
 | From | Departure | Arrives Takayama Bus Terminal |
 |---|---|---|
-| Namba (OCAT) | 8:30 / 15:15 | 14:02 / 20:57 |
-| Osaka Station (Higashi-Umeda) | 8:50 / 15:40 | 14:02 / 20:57 |
-| Kyoto Station (Hachijo Exit) | 9:50 / 16:45 | 14:02 / 20:57 |
+| Namba (OCAT) | 7:30 / 8:30 / 14:20 | 13:22 / 14:22 / 20:12 |
+| Osaka Station (Higashi-Umeda) | 7:55 / 8:55 / 14:45 | 13:22 / 14:22 / 20:12 |
+| Kyoto Station (Hachijo Exit) | 9:00 / 10:00 / 15:50 | 13:22 / 14:22 / 20:12 |
 
-*Source: [Nohi Bus](https://www.nouhibus.co.jp/highwaybus/osaka_en/), as of November 2026; an extra summer departure ran in 2025. Adult fare ¥7,000 from Osaka, ¥6,500 from Kyoto.*
+*Source: [Nohi Bus](https://www.nouhibus.co.jp/highwaybus/osaka_en/), as of December 2026; three buses a day, run by Nohi Bus and Kintetsu Bus. Adult fare ¥7,000 from Osaka, ¥6,500 from Kyoto.*
 
 All seats are reserved, and bookings open one month ahead through Japan Bus Online or the operators' reservation centers (same source). If you land in the morning, the afternoon departures (15:15 from Namba, 15:40 from Osaka Station) are the ones to aim for.
 
@@ -79,11 +79,11 @@ No. The nearest is the once-daily direct Hida from Osaka Station at 7:58, which 
 
 ### How much is the bus from Osaka to Takayama?
 
-¥7,000 one way from Osaka, with reserved seats only ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/osaka_en/), as of November 2026).
+¥7,000 one way from Osaka, with reserved seats only ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/osaka_en/), as of December 2026).
 
 ### Is Kansai or Centrair airport better for Takayama?
 
 Centrair is closer: about 60 minutes to Nagoya, then 140 minutes on the Hida, compared with about 4 hours of riding from Kansai Airport (same source as above).
 
 ---
-*Timetables and fares change. Check JR and Nohi Bus before you travel. Facts last checked: 2026-11-07.*
+*Timetables and fares change. Check JR and Nohi Bus before you travel. Facts last checked: 2026-12-09.*

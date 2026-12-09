@@ -66,6 +66,8 @@ Adding Shirakawa-go? See [Shirakawa-go in March](shirakawa-go-in-march.html) for
 
 Going next month? See [Takayama in April](takayama-in-april.html) for the Spring Festival dates and cherry blossoms.
 
+From March 1 to April 3, heirloom hina dolls are on show around town; see [Takayama Hina Matsuri](takayama-hina-matsuri.html).
+
 ## FAQ
 
 ### Is there snow in Takayama in March?

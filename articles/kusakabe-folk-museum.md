@@ -47,6 +47,8 @@ The museum says it is about five minutes on foot from the old town ([Kusakabe Fo
 
 **Before you go:** you'll rely on your phone for maps around town. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+In March, look out for the town's heirloom doll displays; see [Takayama Hina Matsuri](takayama-hina-matsuri.html).
+
 ## FAQ
 
 ### How much is the Kusakabe Folk Museum?

@@ -64,6 +64,8 @@ Summer hours begin. The Miyagawa morning market opens 7:00–12:00 from April to
 
 Going later in spring? See [Takayama in May](takayama-in-may.html) for Kamikochi, the Alpine Route snow wall and Golden Week.
 
+Early April also brings the end of the hina doll displays and the Ikibina procession on April 3; see [Takayama Hina Matsuri](takayama-hina-matsuri.html).
+
 ## FAQ
 
 ### When is the Takayama Spring Festival in 2027?

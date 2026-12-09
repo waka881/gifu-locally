@@ -68,6 +68,8 @@ Month by month: [Takayama in April](takayama-in-april.html) has the 2027 festiva
 
 Month by month: [Takayama in May](takayama-in-may.html) covers May weather and the mountain routes.
 
+Before the festival, hina doll displays run from March 1 to April 3; see [Takayama Hina Matsuri](takayama-hina-matsuri.html).
+
 ## FAQ
 
 ### When is the Takayama Spring Festival?
