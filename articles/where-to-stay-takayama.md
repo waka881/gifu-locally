@@ -120,6 +120,8 @@ Planning for April or May? See [Takayama in spring](takayama-in-spring.html) for
 
 Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-takayama.html) for a month-by-month table of weather and festivals.
 
+Planning Kamikochi too? See [where to stay for Kamikochi](where-to-stay-for-kamikochi.html).
+
 ## FAQ
 
 ### Is it better to stay near Takayama Station or in the old town?

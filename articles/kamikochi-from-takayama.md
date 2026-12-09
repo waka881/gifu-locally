@@ -107,6 +107,8 @@ Planning a spring trip? See [Takayama in May](takayama-in-may.html).
 
 Going in July or August? See [Takayama in summer](takayama-in-summer.html).
 
+Thinking of staying closer? Compare the valley, Hirayu Onsen and Takayama in [where to stay for Kamikochi](where-to-stay-for-kamikochi.html).
+
 ## FAQ
 
 ### How long does it take from Takayama to Kamikochi?

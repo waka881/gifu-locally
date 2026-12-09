@@ -73,6 +73,8 @@ For the month before, see [Takayama in May](takayama-in-may.html).
 
 Going later? See [Takayama in autumn](takayama-in-autumn.html) for the October festival and autumn weather.
 
+For a night closer to the mountains, see [where to stay for Kamikochi](where-to-stay-for-kamikochi.html).
+
 ## FAQ
 
 ### How hot is Takayama in August?

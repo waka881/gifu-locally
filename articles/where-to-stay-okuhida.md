@@ -59,6 +59,8 @@ Staying in winter? See [Okuhida in winter](okuhida-in-winter.html) for the Aodar
 
 Staying in Hirayu in late February? See the [Hirayu Otaki ice festival](hirayu-otaki-ice-festival.html).
 
+Going on to Kamikochi? See [where to stay for Kamikochi](where-to-stay-for-kamikochi.html).
+
 ## FAQ
 
 ### What are the five Okuhida hot spring villages?
