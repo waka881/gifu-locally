@@ -74,6 +74,8 @@ Not skiing? See [snow day trips from Nagoya for non-skiers](snow-day-trip-from-n
 
 Planning a summer night? See [Gujo Odori](gujo-odori.html) for the dance festival dates and where to stay.
 
+Staying the night? See [where to stay in Gujo Hachiman](where-to-stay-gujo-hachiman.html).
+
 ## FAQ
 
 ### How do I get from Nagoya to Gujo Hachiman?

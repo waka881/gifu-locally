@@ -63,6 +63,8 @@ Would rather not plan the transport? Klook sells a [guided day tour from Nagoya]
 
 Visiting in summer? Stay for [Gujo Odori](gujo-odori.html), the town's dance festival.
 
+To spend the evening in town too, see [where to stay in Gujo Hachiman](where-to-stay-gujo-hachiman.html).
+
 ## FAQ
 
 ### Why is Gujo Hachiman famous for food samples?

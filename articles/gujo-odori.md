@@ -62,6 +62,8 @@ Make a day of it before the dancing starts: the castle, the water channels and a
 
 **Before you go:** you'll rely on your phone for bus times, the nightly venue and maps late at night. Our [Japan eSIM guide](japan-esim-gifu.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Rooms in town are few; see [where to stay in Gujo Hachiman](where-to-stay-gujo-hachiman.html).
+
 ## FAQ
 
 ### When is Gujo Odori in 2027?

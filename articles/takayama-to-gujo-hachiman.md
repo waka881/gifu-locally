@@ -66,6 +66,8 @@ Short on time? A [guided day tour from Nagoya](https://www.klook.com/activity/19
 
 Going for the summer dance festival? See [Gujo Odori](gujo-odori.html): the dancing starts after the last bus back.
 
+Thinking of a night there? See [where to stay in Gujo Hachiman](where-to-stay-gujo-hachiman.html).
+
 ## FAQ
 
 ### How long is the bus from Takayama to Gujo Hachiman?
