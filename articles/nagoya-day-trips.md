@@ -143,6 +143,8 @@ In summer, Gujo Hachiman's [Gujo Odori](gujo-odori.html) dance festival is worth
 
 From May to October, Gifu City adds [ukai cormorant fishing](gifu-ukai.html) in the evening.
 
+For the mountains, see [Kamikochi from Nagoya](kamikochi-from-nagoya.html).
+
 ## FAQ
 
 ### What is a good first day trip from Nagoya to Gifu?

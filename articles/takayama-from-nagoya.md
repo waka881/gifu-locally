@@ -129,6 +129,8 @@ A simple overnight plan:
 
 Visiting between December and March? See [Takayama in winter](takayama-in-winter.html) for winter hours, illuminations and snow tips.
 
+Going on to the Alps? See [Kamikochi from Nagoya](kamikochi-from-nagoya.html).
+
 ## FAQ
 
 ### How long does it take to get from Nagoya to Takayama?

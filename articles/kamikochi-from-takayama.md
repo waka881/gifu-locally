@@ -109,6 +109,8 @@ Going in July or August? See [Takayama in summer](takayama-in-summer.html).
 
 Thinking of staying closer? Compare the valley, Hirayu Onsen and Takayama in [where to stay for Kamikochi](where-to-stay-for-kamikochi.html).
 
+Starting in Nagoya? See [Kamikochi from Nagoya](kamikochi-from-nagoya.html) for the day tour and train routes.
+
 ## FAQ
 
 ### How long does it take from Takayama to Kamikochi?

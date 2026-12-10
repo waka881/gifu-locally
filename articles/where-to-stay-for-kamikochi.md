@@ -49,6 +49,8 @@ For choice and convenience. Takayama has far more hotels, and the Kamikochi bus 
 
 For other summer trips from Takayama, see [Takayama in summer](takayama-in-summer.html) and the [Shinhotaka Ropeway](shinhotaka-ropeway.html).
 
+Coming from Nagoya? See [Kamikochi from Nagoya](kamikochi-from-nagoya.html).
+
 ## FAQ
 
 ### Is it better to stay in Kamikochi or Takayama?
