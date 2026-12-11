@@ -79,6 +79,8 @@ For the frozen-falls light-up every February 15–25, see the [Hirayu Otaki ice 
 
 For the snow huts lit up at Hakusan Shrine every February 1–10, see the [Nakao Kamakura Festival](nakao-kamakura-festival.html).
 
+For winter bus times, see [Takayama to Hirayu Onsen](takayama-to-hirayu-onsen.html).
+
 ## FAQ
 
 ### When are the Okuhida ice illuminations in 2026–27?

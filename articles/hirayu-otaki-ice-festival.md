@@ -62,6 +62,8 @@ Yes, if you want to see the fireworks and soak afterwards. Hirayu is the gateway
 
 Earlier in February, Nakao in Shinhotaka Onsen displays lit snow huts; see the [Nakao Kamakura Festival](nakao-kamakura-festival.html).
 
+Bus times from Takayama are in [Takayama to Hirayu Onsen](takayama-to-hirayu-onsen.html).
+
 ## FAQ
 
 ### When is the Hirayu Otaki Kekka Festival in 2027?

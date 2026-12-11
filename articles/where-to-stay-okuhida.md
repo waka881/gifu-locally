@@ -61,6 +61,8 @@ Staying in Hirayu in late February? See the [Hirayu Otaki ice festival](hirayu-o
 
 Going on to Kamikochi? See [where to stay for Kamikochi](where-to-stay-for-kamikochi.html).
 
+Bus times and fares are in [Takayama to Hirayu Onsen](takayama-to-hirayu-onsen.html).
+
 ## FAQ
 
 ### What are the five Okuhida hot spring villages?

@@ -63,6 +63,8 @@ Other bookable passes and tours are compared in [Takayama tours and tickets](tak
 
 In February, the bus also takes you to the [Hirayu Otaki ice festival](hirayu-otaki-ice-festival.html).
 
+Just going to Hirayu? See [Takayama to Hirayu Onsen](takayama-to-hirayu-onsen.html).
+
 ## FAQ
 
 ### How much is the Okuhida Marugoto Value Ticket?
