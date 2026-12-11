@@ -3,7 +3,7 @@ title: "Takayama to Shirakawa-go Day Trip: Bus Timetable, Tickets and a Simple P
 description: "How to do a day trip from Takayama to Shirakawa-go by Nohi Bus: departure times, which buses need a reservation, the ¥2,900 fare, last buses back, luggage and a sample day."
 summary: Buses from the Takayama Nohi Bus Center reach Shirakawa-go in about 50 minutes for ¥2,900 one way, with departures from 7:20 to 17:50, and the last bus back leaves Shirakawa-go at 17:30. Most departures need a reserved seat (marked "R"), so book both directions on Japan Bus Online, and plan 2–3 hours in the village, for example the 8:10 bus out and a bus back around 12:35–13:30.
 status: 公開
-facts_checked: 2026-11-08
+facts_checked: 2026-12-12
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Stay next to the Shirakawa-go buses|The buses leave from the Nohi Bus Center next to JR Takayama Station. Compare hotels nearby on Klook.|See stays
 image: Overview of Ogimachi, Shirakawa, from the Ogimachi Castle observation point.jpg
 image_alt: Ogimachi village in Shirakawa-go seen from the observation point
@@ -22,12 +22,12 @@ Takayama is the closest major base for Shirakawa-go, and the bus makes it an eas
 | From | Takayama Nohi Bus Center, next to JR Takayama Station |
 | Time | About 50 minutes (some buses about 1 hour 7 minutes) |
 | Adult fare | ¥2,900 one way (since December 1, 2026) |
-| First / last bus out | 7:20 / 17:50 |
-| Last bus back | 17:30 from Shirakawa-go |
+| First / last bus out | 7:20 / 17:50 (19:00 on weekdays) |
+| Last bus back | 17:30 from Shirakawa-go, arriving 18:35 |
 | Reservations | Needed on buses marked "R"; book through Japan Bus Online |
 | Time in the village | About 2–3 hours to walk around |
 
-*Sources: [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/); [Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of November 2026.*
+*Sources: [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/); [Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of December 2026.*
 
 ## What time are the buses from Takayama to Shirakawa-go?
 
@@ -51,7 +51,7 @@ Departures from the Takayama Nohi Bus Center, from the Nohi Bus timetable ([Nohi
 | 14:30 | 15:20 | R |
 | 14:50 | 15:57 | Not reserved |
 
-Later buses leave at 16:20, 16:30 and 17:50, too late for a day trip. Several companies run these services together under the same timetable. Timetables change, so check the current one for your date. Prefer a guide? Compare the bus with a [guided tour from Takayama](shirakawa-go-tour-from-takayama.html). From December 1, 2026, Nohi Bus's revised timetable adds reserved departures at 9:10 and 9:50 from Takayama, and the return times change, so check the new table if you travel from December ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), checked November 8, 2026).
+Later buses leave at 16:20, 16:30 and 17:50 (plus 19:00 on weekdays), too late for a day trip. Several companies run these services together under the same timetable. Timetables change, so check the current one for your date. Prefer a guide? Compare the bus with a [guided tour from Takayama](shirakawa-go-tour-from-takayama.html). From December 1, 2026, Nohi Bus's revised timetable adds reserved departures at 9:10 and 9:50 from Takayama, and the return times change, so check the new table if you travel from December ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), checked November 8, 2026).
 
 ## What time is the last bus back to Takayama?
 
@@ -117,7 +117,7 @@ Before you go: [Shirakawa-go practical tips](shirakawa-go-practical-tips.html) c
 
 ### How long is the bus from Takayama to Shirakawa-go?
 
-About 50 minutes on most buses; some non-reserved buses take about 1 hour 7 minutes ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of October 2026).
+About 50 minutes on most buses; some non-reserved buses take about 1 hour 7 minutes ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of December 2026).
 
 ### How much is the bus from Takayama to Shirakawa-go?
 
@@ -132,4 +132,4 @@ About 50 minutes on most buses; some non-reserved buses take about 1 hour 7 minu
 For buses marked "R", yes; book on Japan Bus Online. Some departures are non-reserved, but booking a reserved bus is the safer choice (same source).
 
 ---
-*Timetables, prices and booking rules change. Check official sources before you go. Facts last checked: 2026-11-08.*
+*Timetables, prices and booking rules change. Check official sources before you go. Facts last checked: 2026-12-12.*

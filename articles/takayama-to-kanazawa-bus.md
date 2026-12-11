@@ -86,6 +86,8 @@ Nohi Bus warns that delays of two hours or more can happen on this line, caused 
 
 Still deciding where to spend more time? See [Takayama or Kanazawa?](takayama-or-kanazawa.html) Based in Kanazawa? See [Takayama day trip from Kanazawa](takayama-day-trip-from-kanazawa.html).
 
+Going the other way? See [Kanazawa to Takayama](kanazawa-to-takayama.html).
+
 ## FAQ
 
 ### How long is the bus from Takayama to Kanazawa?

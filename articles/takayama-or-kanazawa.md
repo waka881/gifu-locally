@@ -72,6 +72,8 @@ Staying in Kanazawa and short on time? Takayama works as a long day trip by bus;
 
 Going on into the mountains? The [Tateyama Kurobe Alpine Route](tateyama-kurobe-alpine-route-from-takayama.html) is reached from Takayama by the Hida to Toyama (about 90 minutes) and a local train to Tateyama (about 1 hour), from mid-April.
 
+Starting in Kanazawa? See [Kanazawa to Takayama](kanazawa-to-takayama.html) for the bus timetable.
+
 ## FAQ
 
 ### Is Takayama or Kanazawa better?

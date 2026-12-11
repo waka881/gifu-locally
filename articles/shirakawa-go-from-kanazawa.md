@@ -93,6 +93,8 @@ Before you go: [Shirakawa-go practical tips](shirakawa-go-practical-tips.html) c
 
 Coming from Toyama or Takaoka instead? See [Shirakawa-go from Toyama or Takaoka](shirakawa-go-from-toyama-takaoka.html).
 
+Continuing to Takayama instead of returning? See [Kanazawa to Takayama](kanazawa-to-takayama.html).
+
 ## FAQ
 
 ### How long is the bus from Kanazawa to Shirakawa-go?
