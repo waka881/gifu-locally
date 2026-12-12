@@ -3,7 +3,7 @@ title: "Magome to Tsumago: Walking the Nakasendo from Nagoya (Luggage, Buses, Ti
 description: "How to walk Magome to Tsumago on the Nakasendo from Nagoya: JR and bus links, luggage forwarding, trail time, bear bells and winter tips."
 summary: The Magome to Tsumago walk on the Nakasendo is about 9 km and takes 2.5 to 3 hours, with the highest point at Magome Pass, 790 m above sea level. From Nagoya, take the Limited Express Shinano to Nakatsugawa in about 50 minutes and a 25-minute bus to Magome, then return from Tsumago by bus to Nagiso Station and take the Shinano back to Nagoya in about 1 hour. Luggage forwarding costs 1,000 yen per bag from March 20 to November 30, 2026, with drop-off from 8:30 to 11:30.
 status: 公開
-facts_checked: 2026-11-08
+facts_checked: 2026-12-13
 cta: https://yesim.tpk.lu/T6xnCd9w|Keep maps and bus times on your phone|Japan eSIM data plans by number of days and GB. See plans and prices on Yesim.|See plans
 image: Looking up the Nakasendō in the central part of the village, Tsumago-juku, Nagiso, 2016.jpg
 image_alt: The Nakasendo road through Tsumago-juku
@@ -72,16 +72,17 @@ The Tsumago site warns that the stone paving (*ishidatami*) gets slippery after 
 
 ## Luggage forwarding between Magome and Tsumago
 
-A luggage transport service runs between Magome, Otsumago and Tsumago. The details below come from the [Tsumago Tourist Association walking page](https://tsumago.jp/walk/) (as of October 2026):
+A luggage transport service runs between Magome, Otsumago and Tsumago. The details below come from the [Tsumago Tourist Association walking page](https://tsumago.jp/walk/) (as of December 2026):
 
-- **Season:** March 20 to November 30, 2026
+- **Season:** March 20 to November 30 each year
 - **Price:** **1,000 yen per bag**
 - **Drop-off:** **8:30–11:30** at the Magome Tourist Information Office or Magome-juku BASE, or at the Tsumago Tourist Information Office or Otsumago inns
 - **Pick-up:** **13:00–17:00** at the same locations
-- **Extra run outside the standard hours:** **4,500 yen per trip** for up to 3 bags, plus 1,000 yen for each additional bag. It operates between 8:30 and 17:00.
+- **Extra run outside the standard hours:** **4,500 yen per trip** for up to 3 bags, plus 1,000 yen for each additional bag; drop-off 11:30–15:00, pick-up by 17:00.
+- **Winter service (December 1 to March 19):** **2,500 yen per bag**; drop-off 8:30–15:00 at Tsumago or 9:00–15:00 at Magome, pick-up by 16:30; no service December 29 to January 3. The association marks this price as revised from December 2026.
 - **Contacts:** Magome Tourist Information Office 0573-69-2336, Magome-juku BASE 0573-64-2750, Tsumago Tourist Information Office 0264-57-3123
 
-The drop-off window closes at 11:30, so if you are walking from Magome to Tsumago with bags, plan to reach Magome in the morning. The service does not run outside the season above.
+The drop-off window closes at 11:30, so if you are walking from Magome to Tsumago with bags, plan to reach Magome in the morning. In winter, use the winter service above or travel light.
 
 If you are not forwarding bags, there is storage at the Tsumago end. Nagiso Town's [luggage storage guide](https://en.nagiso.jp/wordpress/wp-content/uploads/2025/07/luggage-storage_coin-locker.pdf) lists the following (as of October 2026):
 
@@ -90,7 +91,7 @@ If you are not forwarding bags, there is storage at the Tsumago end. Nagiso Town
 
 ## Bears and safety
 
-The Tsumago Tourist Association recommends carrying a bell or something else that makes noise ([tsumago.jp, as of October 2026](https://tsumago.jp/walk/)). You can rent a bell at either tourist information office for **2,100 yen**, and **2,000 yen** is refunded when you return it, so the rental costs 100 yen. You can rent at one end and return at the other. The Tsumago office also sells the same bell for **2,000 yen** (as of October 2026). The Magome hiking page also lists bear bells as recommended gear and says they can be bought or rented at its information center ([Magome hiking page](https://kiso-magome.com/hiking)).
+The Tsumago Tourist Association recommends carrying a bell or something else that makes noise ([tsumago.jp, as of October 2026](https://tsumago.jp/walk/)). You can rent a bell at either tourist information office for **2,100 yen**, and **2,000 yen** is refunded when you return it, so the rental costs 100 yen. From March 20, 2027 this changes to 2,500 yen with 2,300 yen refunded (a 200 yen rental). You can rent at one end and return at the other. The Tsumago office also sells the same bell for **2,000 yen** (as of December 2026). The Magome hiking page also lists bear bells as recommended gear and says they can be bought or rented at its information center ([Magome hiking page](https://kiso-magome.com/hiking)).
 
 Nagiso Town links to a Nagano Prefecture leaflet on preventing bear encounters ([PDF](https://en.nagiso.jp/wordpress/wp-content/uploads/2026/04/kankonagano2026kuma.pdf)). Read it before you set out.
 
@@ -139,7 +140,7 @@ Take the Limited Express Shinano from Nagoya to Nakatsugawa, about 50 minutes ([
 
 ### Can I send my luggage from Magome to Tsumago?
 
-Yes. A luggage transport service runs from March 20 to November 30, 2026, at 1,000 yen per bag, with drop-off from 8:30 to 11:30 and pick-up from 13:00 to 17:00 (as of October 2026, [Tsumago Tourist Association walking page](https://tsumago.jp/walk/)). The service does not run outside that season.
+Yes. From March 20 to November 30 the service costs 1,000 yen per bag, with drop-off from 8:30 to 11:30 and pick-up from 13:00 to 17:00; from December 1 to March 19 a winter service costs 2,500 yen per bag, with drop-off until 15:00 and pick-up by 16:30, closed December 29 to January 3 ([Tsumago Tourist Association walking page](https://tsumago.jp/walk/), as of December 2026).
 
 ### Should I walk from Magome to Tsumago or from Tsumago to Magome?
 
@@ -150,4 +151,4 @@ The climb from Magome to Magome Pass is steep but short, and the climb from Tsum
 The Tsumago Tourist Association recommends carrying a bell or something else that makes noise ([tsumago.jp, as of October 2026](https://tsumago.jp/walk/)). A bell can be rented at either tourist information office for 2,100 yen, with 2,000 yen refunded on return, so the rental costs 100 yen.
 
 ---
-*Prices, hours and schedules change. Check official sources before you go. Facts last checked: 2026-11-08.*
+*Prices, hours and schedules change. Check official sources before you go. Facts last checked: 2026-12-13.*

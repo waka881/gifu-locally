@@ -80,6 +80,8 @@ Summer evenings in Gifu City: see [Gifu ukai](gifu-ukai.html) for the cormorant 
 
 In April, Mino's old town holds its washi flower-palanquin festival; see [Mino Matsuri](mino-matsuri.html).
 
+Interested in samurai history? See our guide to the [Sekigahara battlefield and museum](sekigahara-battlefield.html).
+
 ## FAQ
 
 ### What is Gifu Prefecture best known for?

@@ -145,6 +145,8 @@ From May to October, Gifu City adds [ukai cormorant fishing](gifu-ukai.html) in 
 
 For the mountains, see [Kamikochi from Nagoya](kamikochi-from-nagoya.html).
 
+For samurai history, see [Sekigahara Battlefield](sekigahara-battlefield.html): about 45 minutes from Nagoya on the JR Tokaido Line.
+
 ## FAQ
 
 ### What is a good first day trip from Nagoya to Gifu?

@@ -52,6 +52,8 @@ Walk about 7 minutes south from the south exit of JR Ogaki Station ([Ogaki touri
 
 In spring, the [Usuzumi cherry](usuzumi-cherry-blossom.html), a tree over 1,500 years old and one of Japan's Three Great Cherry Trees, is about an hour north of Ogaki on the Tarumi Railway.
 
+History on the same JR line: the [Sekigahara battlefield](sekigahara-battlefield.html), site of the 1600 battle, has a museum about 10 minutes' walk from Sekigahara Station.
+
 ## FAQ
 
 ### How much is Ogaki Castle?
