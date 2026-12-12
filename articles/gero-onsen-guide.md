@@ -137,6 +137,8 @@ For spring trips, see [Gifu cherry blossom spots](gifu-cherry-blossom-spots.html
 
 For Gero's February flower-hat dance, see the [Ta-no-Kami Festival](gero-dengaku-festival.html).
 
+Travelling from Tokyo? Our [Tokyo to Gero Onsen guide](tokyo-to-gero-onsen.html) covers the Shinkansen and the Limited Express Hida.
+
 ## FAQ
 
 ### How much is the train from Nagoya to Gero Onsen?

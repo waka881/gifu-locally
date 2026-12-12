@@ -65,6 +65,8 @@ Visiting in winter? [Gero Onsen winter fireworks](gero-onsen-winter-fireworks.ht
 
 Visiting in mid-February? See the [Ta-no-Kami (Hanagasa) Festival](gero-dengaku-festival.html).
 
+Getting there from Tokyo: see [Tokyo to Gero Onsen](tokyo-to-gero-onsen.html).
+
 ## FAQ
 
 ### How many ryokan are there in Gero Onsen?

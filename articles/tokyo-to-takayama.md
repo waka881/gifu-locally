@@ -70,6 +70,8 @@ Landing at Narita or Haneda? See [Narita or Haneda Airport to Takayama](narita-h
 
 Going straight to Shirakawa-go instead? See [Tokyo to Shirakawa-go](tokyo-to-shirakawa-go.html).
 
+Stopping at a hot spring on the way? See [Tokyo to Gero Onsen](tokyo-to-gero-onsen.html); Gero is on the Hida line between Nagoya and Takayama.
+
 ## FAQ
 
 ### How long does it take from Tokyo to Takayama?

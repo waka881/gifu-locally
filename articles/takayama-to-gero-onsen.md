@@ -1,9 +1,9 @@
 ---
 title: "Takayama to Gero Onsen: Limited Express Hida Times, Bus Ticket and Day Trip Tips"
 description: "How to get between Takayama and Gero Onsen: the Limited Express Hida takes about 45 minutes (JR Central gives 45–60 minutes by train), with example times, a 2-day bus ticket that covers both towns, and whether to stay a night in Gero."
-summary: The quickest way between Takayama and Gero Onsen is the JR Limited Express Hida, about 45 minutes (for example, Hida 16 leaves Takayama at 15:34 and reaches Gero at 16:17, JR West timetable October 2026; JR Central gives 45–60 minutes by train), and Gero works best as a night on the way to or from Nagoya, Osaka or Kyoto rather than a there-and-back day trip.
+summary: The quickest way between Takayama and Gero Onsen is the JR Limited Express Hida, about 45 minutes (for example, Hida 10 leaves Takayama at 12:35 and reaches Gero at 13:20, JR West timetable for December 15, 2026; JR Central gives 45–60 minutes by train), and Gero works best as a night on the way to or from Nagoya, Osaka or Kyoto rather than a there-and-back day trip.
 status: 公開
-facts_checked: 2026-11-08
+facts_checked: 2026-12-12
 cta: https://www.klook.com/en-US/destination/p60271486-gero-onsen/3-hotel/|Spend a night in Gero Onsen|Ryokan and hotels along the Hida River, a short walk from Gero Station. Compare prices on Klook.|See stays
 image: JRC HC85-D106 Hida-25.jpg
 image_alt: A JR Central Limited Express Hida train on the Takayama Line
@@ -21,16 +21,15 @@ Takayama and Gero Onsen are both on the JR Takayama Line, so the Limited Express
 |---|---|
 | Train | JR Limited Express Hida, JR Takayama Station ↔ JR Gero Station, direct |
 | Journey time | About 45 min on the Hida; JR Central gives 45–60 min by train |
-| Example, Takayama → Gero | Hida 16: Takayama 15:34 → Gero 16:17 |
-| Example, Gero → Takayama | Hida 5: Gero 11:30 → Takayama 12:14 |
+| Example, Takayama → Gero | Hida 10: Takayama 12:35 → Gero 13:20 |
 | Onward from Gero | Same trains continue to Nagoya, and Hida 36 to Kyoto and Osaka |
 | Fare | Check JR for your date |
 
-*Sources: [JR Central](https://global.jr-central.co.jp/en/goldenroute/itineraries/takayama-gero-craftsmanship-onsen/); [JR West timetable, Hida 16/36](https://timetable.jr-odekake.net/train-timetable/77031?date=20261027) and [Hida 5](https://timetable.jr-odekake.net/train-timetable/76841?date=20261027), timetables for October 27, 2026.*
+*Sources: [JR Central](https://global.jr-central.co.jp/en/goldenroute/itineraries/takayama-gero-craftsmanship-onsen/); [JR West timetable, Hida 10](https://timetable.jr-odekake.net/train-timetable/77031?date=20261215), timetable for December 15, 2026.*
 
 ## How long is the train from Takayama to Gero?
 
-About 45 minutes on the Limited Express Hida. JR Central's suggested itinerary gives Takayama to Gero as about 45–60 minutes by train ([JR Central](https://global.jr-central.co.jp/en/goldenroute/itineraries/takayama-gero-craftsmanship-onsen/)). On JR West's timetable, Hida 16 leaves Takayama at 15:34 and arrives in Gero at 16:17, and in the other direction Hida 5 leaves Gero at 11:30 and reaches Takayama at 12:14 ([JR West](https://timetable.jr-odekake.net/train-timetable/77031?date=20261027); [JR West](https://timetable.jr-odekake.net/train-timetable/76841?date=20261027)).
+About 45 minutes on the Limited Express Hida. JR Central's suggested itinerary gives Takayama to Gero as about 45–60 minutes by train ([JR Central](https://global.jr-central.co.jp/en/goldenroute/itineraries/takayama-gero-craftsmanship-onsen/)). On JR West's timetable for December 15, 2026, Hida 10 leaves Takayama at 12:35 and arrives in Gero at 13:20, then reaches Nagoya at 15:04 ([JR West](https://timetable.jr-odekake.net/train-timetable/77031?date=20261215)). Between December 25 and January 5 all ordinary cars on that train are reserved seats (same source), so book ahead over New Year.
 
 Seat reservations change over the New Year: JR West's timetable notes changes from December 25 to January 5 (same source), and the Takayama-Hokuriku pass site says all Hida seats are reserved in that period ([Takayama-Hokuriku Area Tourist Pass](https://touristpass.jp/en/takayama_hokuriku/)). Book a seat before you board then.
 
@@ -40,7 +39,7 @@ Yes, on the same train. Hida 16 continues from Gero to Gifu and Nagoya (arriving
 
 ## Is there a bus between Takayama and Gero?
 
-Klook sells a Hida Takayama–Gero Onsen 2-day bus ticket for unlimited rides between the Takayama Nohi Bus Center and Gero Onsen (in front of Gero Station) over 2 days ([Klook listing](https://www.klook.com/activity/179451-hida-takayama-gero-onsen-2-day-free-ticket/), as of November 2026). Check the bus times and conditions on the listing before you buy.
+Klook sells a Hida Takayama–Gero Onsen 2-day bus ticket for unlimited rides between the Takayama Nohi Bus Center and Gero Onsen (in front of Gero Station) over 2 days ([Klook listing](https://www.klook.com/activity/179451-hida-takayama-gero-onsen-2-day-free-ticket/), from US$12.79 for adults as of late November 2026). Check the bus times and conditions on the listing before you buy.
 
 [[cta|https://www.klook.com/activity/179451-hida-takayama-gero-onsen-2-day-free-ticket/|Takayama–Gero Onsen 2-day bus ticket|Unlimited rides between the Takayama Nohi Bus Center and Gero Onsen for 2 days. Check price and conditions on Klook.|See ticket]]
 
@@ -71,4 +70,4 @@ Yes. Hida 36 leaves Gero at 16:18 (as part of Hida 16) and reaches Kyoto at 19:1
 Klook lists a 2-day bus ticket for unlimited rides between the Takayama Nohi Bus Center and Gero Onsen ([Klook](https://www.klook.com/activity/179451-hida-takayama-gero-onsen-2-day-free-ticket/)).
 
 ---
-*Timetables change. Check JR before you travel. Facts last checked: 2026-11-08.*
+*Timetables change. Check JR before you travel. Facts last checked: 2026-12-12.*

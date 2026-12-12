@@ -90,6 +90,8 @@ Coming from Osaka or Kyoto? One direct Hida a day reaches Gero without a change:
 
 Visiting in winter? [Gero Onsen winter fireworks](gero-onsen-winter-fireworks.html) has the December 2026 show dates and the Saturday fireworks from January to March.
 
+Coming from Tokyo? See [Tokyo to Gero Onsen](tokyo-to-gero-onsen.html) for the Shinkansen connection and the Japan Rail Pass catch.
+
 ## FAQ
 
 ### How long does it take from Nagoya to Gero Onsen?
