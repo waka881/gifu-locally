@@ -60,6 +60,8 @@ At Nagaragawa Onsen, the hot spring area on both banks of the river, where the v
 
 **Before you go:** you'll rely on your phone for the online booking, bus times back from Nagara Bridge and maps at night. Our [Japan eSIM guide](japan-esim-gifu.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Coming from Osaka or Kyoto for the ukai? See [Osaka or Kyoto to Gifu City](osaka-kyoto-to-gifu-city.html).
+
 ## FAQ
 
 ### When is the Gifu cormorant fishing season?

@@ -68,6 +68,8 @@ How hot or cold is it? See [Gifu City weather by month](gifu-weather-by-month.ht
 
 Visiting between May and October? Stay for the [cormorant fishing](gifu-ukai.html) on the Nagara River.
 
+Coming from Kansai? See [Osaka or Kyoto to Gifu City](osaka-kyoto-to-gifu-city.html) for the Shinkansen route and the direct morning train.
+
 ## FAQ
 
 ### How do you get to the Mt. Kinka Ropeway from Gifu Station?

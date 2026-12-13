@@ -62,6 +62,8 @@ Into castles? [Ogaki Castle](ogaki-castle.html), the Western Army's base at Seki
 
 How hot or cold is it? See [Gifu City weather by month](gifu-weather-by-month.html) for the Japan Meteorological Agency's official averages.
 
+Getting here from Kansai: [Osaka or Kyoto to Gifu City](osaka-kyoto-to-gifu-city.html).
+
 ## FAQ
 
 ### When will Gifu Castle reopen?

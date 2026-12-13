@@ -135,6 +135,8 @@ Gifu City is also a base for Mino's April festival; see [Mino Matsuri](mino-mats
 
 Day trip idea from Gifu City: the [Sekigahara battlefield](sekigahara-battlefield.html), with a museum, bicycle rental and an 11.5 km battlefield trail.
 
+Coming from Kansai? See [Osaka or Kyoto to Gifu City](osaka-kyoto-to-gifu-city.html).
+
 ## FAQ
 
 ### Should I stay near Gifu Station or at Nagaragawa Onsen?

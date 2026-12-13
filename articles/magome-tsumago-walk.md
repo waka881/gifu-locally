@@ -109,7 +109,7 @@ From Nagiso, the **Limited Express Shinano** takes about **1 hour** to Nagoya ([
 
 - The Magome Tourist Association notes that snow may lie from about **December to March** ([Magome Q&A, as of October 2026](https://kiso-magome.com/q_a)).
 - The recommended latest start time moves earlier, to **14:00**, in winter ([Magome hiking page](https://kiso-magome.com/hiking)).
-- The luggage forwarding service ends on **November 30** ([tsumago.jp](https://tsumago.jp/walk/)), so in winter you will need to carry your bags or store them.
+- From **December 1 to March 19** only the winter luggage service runs, at **2,500 yen per bag** with pick-up by 16:30 ([tsumago.jp](https://tsumago.jp/walk/), as of December 2026); otherwise carry your bags or store them.
 - The Tsumago Tourist Information Center closes from **December 29 to January 3** ([Nagiso Town luggage guide](https://en.nagiso.jp/wordpress/wp-content/uploads/2025/07/luggage-storage_coin-locker.pdf)).
 
 ## Sample timing for a day trip
