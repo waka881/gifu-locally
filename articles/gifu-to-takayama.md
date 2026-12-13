@@ -3,7 +3,7 @@ title: "Gifu to Takayama: Limited Express Hida vs the Express Bus via Gujo Hachi
 description: "How to get from Gifu City to Takayama: the Limited Express Hida from JR Gifu (about 2 hours) or the reserved Nohi/Gifu Bus express from Meitetsu Gifu (about 2 hours, ¥2,900), with timetables, booking rules and the Gujo Hachiman stop."
 summary: From Gifu City to Takayama, the Limited Express Hida from JR Gifu takes about 2 hours (for example, Gifu 10:12 to Takayama 12:14, JR West timetable October 2026), and the reserved express bus from Meitetsu Gifu also takes about 2 hours for ¥2,900, with six departures a day from 7:40 to 19:10 and a stop at Gujo Hachiman IC on the way.
 status: 公開
-facts_checked: 2026-11-09
+facts_checked: 2026-12-14
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Book your Takayama stay|The Hida and the Gifu bus both arrive by JR Takayama Station. Compare hotels on Klook.|See stays
 image: Gifu Station north entrance.jpg
 image_alt: The north entrance and bus terminal of JR Gifu Station
@@ -56,7 +56,7 @@ Nohi Bus lists a reserved express bus from Meitetsu Gifu (stop No. 6) to the Tak
 | 16:10 | 18:10 |
 | 19:00 | 20:58 |
 
-*Source: [Nohi Bus](https://www.nouhibus.co.jp/highwaybus/gifu_en/), as of November 2026. Fares from Takayama: ¥2,900 to Gifu, ¥2,400 to Gujo Hachiman IC; a 4-ticket book to Gifu costs ¥9,900 (valid 3 months).*
+*Source: [Nohi Bus](https://www.nouhibus.co.jp/highwaybus/gifu_en/), as of December 2026. Fares from Takayama: ¥2,900 to Gifu, ¥2,400 to Gujo Hachiman IC; a 4-ticket book to Gifu costs ¥9,900 (valid 3 months).*
 
 Reservations are required, open one month ahead, and can be made online at highwaybus.com or by phone; round-trip tickets aren't sold on the bus (same source). The bus suits a stop in [Gujo Hachiman](gujo-hachiman-day-trip.html) (see [Takayama to Gujo Hachiman](takayama-to-gujo-hachiman.html)), the castle town known for its [food samples](gujo-hachiman-food-samples.html).
 
@@ -89,7 +89,7 @@ About 2 hours by Limited Express Hida from JR Gifu or by express bus from Meitet
 
 ### How much is the bus from Gifu to Takayama?
 
-¥2,900 one way, with all seats reserved ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/gifu_en/), as of November 2026).
+¥2,900 one way, with all seats reserved ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/gifu_en/), as of December 2026).
 
 ### Where does the Gifu–Takayama bus leave from?
 
@@ -100,4 +100,4 @@ Meitetsu Gifu, stop No. 6. Nohi Bus lists no JR Gifu stop for this bus (same sou
 Yes, at Gujo Hachiman IC, about 45 minutes after leaving Gifu (same source).
 
 ---
-*Timetables and fares change. Check JR and Nohi Bus before you travel. Facts last checked: 2026-11-09.*
+*Timetables and fares change. Check JR and Nohi Bus before you travel. Facts last checked: 2026-12-14.*

@@ -3,7 +3,7 @@ title: "Matsumoto to Takayama by Bus: Timetable, Fare and a Stop at Hirayu Onsen
 description: "How to get from Matsumoto to Takayama: the reserved Nohi/Alpico bus via Hirayu Onsen (about 2.5 hours, ¥4,400), departure times in both directions, stopping at Okuhida, and combining the route with Kamikochi."
 summary: The bus is the direct way from Matsumoto to Takayama: Nohi Bus and Alpico run six reserved-seat buses a day each way (plus a seasonal extra) from the Matsumoto Bus Terminal via Shin-Shimashima Station and Hirayu Onsen to the Takayama Bus Terminal, taking about 2.5 to 2¾ hours for ¥4,400 (adults), and you can stop off at Hirayu Onsen (¥3,000 from Matsumoto) for the Okuhida hot springs or the Kamikochi bus.
 status: 公開
-facts_checked: 2026-11-23
+facts_checked: 2026-12-14
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Book your Takayama stay|The Matsumoto bus arrives at the Takayama Bus Terminal next to JR Takayama Station. Compare hotels nearby on Klook.|See stays
 image: 130608 Matsumoto Castle Matsumoto Nagano pref Japan02bs4.jpg
 image_alt: Matsumoto Castle in Matsumoto, Nagano, the start of the bus route to Takayama
@@ -21,19 +21,19 @@ Matsumoto and Takayama sit on either side of the Northern Alps, and the bus cros
 |---|---|
 | Operators | Nohi Bus and Alpico (jointly) |
 | Route | Matsumoto Bus Terminal → Shin-Shimashima Station → Nakanoyu → Hirayu Onsen → Takayama Bus Terminal |
-| Time | 2 h 20 min listed; 2 h 33 min to 2 h 48 min on the timetable |
+| Time | 2 h 20 min listed; about 2 h 33 min on the timetable |
 | Adult fare | ¥4,400 Matsumoto–Takayama; ¥3,000 Matsumoto–Hirayu Onsen |
 | Buses | 6 a day each way, plus one seasonal bus via the Shinhotaka Ropeway |
 | Reservations | Required (since April 1, 2024); online at highwaybus.com or by phone |
 | Children | Half fare, ages 1–12 |
 
-*Source: [Nohi Bus, Takayama–Matsumoto line](https://www.nouhibus.co.jp/highwaybus/matsumoto_en/), as of November 2026.*
+*Source: [Nohi Bus, Takayama–Matsumoto line](https://www.nouhibus.co.jp/highwaybus/matsumoto_en/), as of December 2026.*
 
 ## What time are the buses from Matsumoto to Takayama?
 
 | Matsumoto Bus Terminal | Shin-Shimashima Station | Hirayu Onsen | Takayama Bus Terminal |
 |---|---|---|---|
-| 7:40 | 8:10 | 9:08 | 10:28 |
+| 7:40 | 8:10 | 9:08 | 10:13 |
 | 9:55 | 10:25 | 11:23 | 12:28 |
 | 10:55 | 11:25 | 12:23 | 13:28 |
 | 11:55 | 12:25 | 13:23 | 14:28 |
@@ -55,7 +55,7 @@ The 14:55 bus from Matsumoto runs only on seasonal dates (August 8–16, 2026 an
 
 On the same seasonal dates, an extra bus leaves the Shinhotaka Ropeway at 11:30 for Matsumoto (13:38).
 
-*Source for both timetables: [Nohi Bus](https://www.nouhibus.co.jp/highwaybus/matsumoto_en/), as of November 2026. Check the page for your travel date.*
+*Source for both timetables: [Nohi Bus](https://www.nouhibus.co.jp/highwaybus/matsumoto_en/), as of December 2026. Check the page for your travel date.*
 
 ## How much is the bus, and where can you stop?
 
@@ -66,7 +66,7 @@ On the same seasonal dates, an extra bus leaves the Shinhotaka Ropeway at 11:30 
 | Tochio Onsen | ¥3,560 |
 | Shinhotaka Ropeway | ¥3,910 |
 
-*Source: [Nohi Bus](https://www.nouhibus.co.jp/highwaybus/matsumoto_en/), as of November 2026. Shin-Shimashima Station to Takayama is ¥4,000.*
+*Source: [Nohi Bus](https://www.nouhibus.co.jp/highwaybus/matsumoto_en/), as of December 2026. Shin-Shimashima Station to Takayama is ¥4,000.*
 
 **Stop at Hirayu Onsen.** Hirayu is a hot spring village on the route, and it is where the shuttle to Kamikochi leaves in season. You could leave Matsumoto in the morning, spend a night in the Okuhida hot springs, and continue to Takayama the next day. See [Gero vs Okuhida](gero-vs-okuhida-onsen.html), [Kamikochi from Takayama](kamikochi-from-takayama.html) and the [Shinhotaka Ropeway guide](shinhotaka-ropeway.html).
 
@@ -89,11 +89,13 @@ The bus arrives at the Takayama Bus Terminal next to JR Takayama Station, so a h
 
 **Before you go:** you'll rely on your phone for bus bookings, timetables and maps on this trip. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Going on to Shirakawa-go? See [Matsumoto to Shirakawa-go](matsumoto-to-shirakawa-go.html) for connections in Takayama.
+
 ## FAQ
 
 ### How long is the bus from Matsumoto to Takayama?
 
-Nohi Bus lists 2 hours 20 minutes; on the timetable, buses take about 2 hours 33 minutes to 2 hours 48 minutes from the Matsumoto Bus Terminal to the Takayama Bus Terminal ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/matsumoto_en/), as of November 2026).
+Nohi Bus lists 2 hours 20 minutes; on the timetable, buses take about 2 hours 33 minutes from the Matsumoto Bus Terminal to the Takayama Bus Terminal ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/matsumoto_en/), as of December 2026).
 
 ### How much is the bus from Matsumoto to Takayama?
 

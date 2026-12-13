@@ -57,6 +57,8 @@ It's possible via Toyama or Kanazawa but makes a very long day: about 4 hours ea
 
 Coming via Toyama or Takaoka? See [Shirakawa-go from Toyama or Takaoka](shirakawa-go-from-toyama-takaoka.html) for every bus time and fare.
 
+Travelling via Matsumoto? See [Matsumoto to Shirakawa-go](matsumoto-to-shirakawa-go.html) for the bus across the Alps.
+
 ## FAQ
 
 ### How long does it take from Tokyo to Shirakawa-go?

@@ -112,6 +112,8 @@ Starting from Kansai? See [Osaka or Kyoto to Shirakawa-go](osaka-kyoto-to-shirak
 
 Before you go: [Shirakawa-go practical tips](shirakawa-go-practical-tips.html) covers coin lockers, entry fees, the observatory shuttle and money exchange.
 
+Coming from Matsumoto or the Japanese Alps? See [Matsumoto to Shirakawa-go](matsumoto-to-shirakawa-go.html).
+
 ## FAQ
 
 ### How many hours do you need in Shirakawa-go?

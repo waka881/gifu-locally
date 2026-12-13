@@ -40,6 +40,7 @@ Departures from the Takayama Nohi Bus Center, from the Nohi Bus timetable ([Nohi
 | 8:10 | 9:00 | R |
 | 8:50 | 9:40 | Not reserved |
 | 9:35 | 10:25 | R |
+| 9:50 | 10:40 | R |
 | 10:50 | 11:40 | Not reserved |
 | 11:20 | 12:10 | R |
 | 11:50 | 12:57 | Not reserved |
@@ -51,7 +52,7 @@ Departures from the Takayama Nohi Bus Center, from the Nohi Bus timetable ([Nohi
 | 14:30 | 15:20 | R |
 | 14:50 | 15:57 | Not reserved |
 
-Later buses leave at 16:20, 16:30 and 17:50 (plus 19:00 on weekdays), too late for a day trip. Several companies run these services together under the same timetable. Timetables change, so check the current one for your date. Prefer a guide? Compare the bus with a [guided tour from Takayama](shirakawa-go-tour-from-takayama.html). From December 1, 2026, Nohi Bus's revised timetable adds reserved departures at 9:10 and 9:50 from Takayama, and the return times change, so check the new table if you travel from December ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), checked November 8, 2026).
+Later buses leave at 16:20, 16:30 and 17:50 (plus 19:00 on weekdays), too late for a day trip. Several companies run these services together under the same timetable. Timetables change, so check the current one for your date. Prefer a guide? Compare the bus with a [guided tour from Takayama](shirakawa-go-tour-from-takayama.html). A reserved 9:10 bus from Takayama also runs through Shirakawa-go to Kanazawa (arriving 11:10); check its Shirakawa-go time on the [Nohi Bus timetable](https://www.nouhibus.co.jp/route_bus/shirakawago_en/) (checked December 2026).
 
 ## What time is the last bus back to Takayama?
 
@@ -112,6 +113,8 @@ A guided tour from Takayama saves you from booking buses and can add Gokayama, a
 Still choosing a base? See [where to stay for Shirakawa-go](where-to-stay-for-shirakawa-go.html), which compares Takayama, Kanazawa and the village.
 
 Before you go: [Shirakawa-go practical tips](shirakawa-go-practical-tips.html) covers coin lockers, entry fees, the observatory shuttle and money exchange.
+
+Coming from Matsumoto? See [Matsumoto to Shirakawa-go](matsumoto-to-shirakawa-go.html).
 
 ## FAQ
 
