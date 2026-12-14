@@ -65,6 +65,8 @@ In February, the bus also takes you to the [Hirayu Otaki ice festival](hirayu-ot
 
 Just going to Hirayu? See [Takayama to Hirayu Onsen](takayama-to-hirayu-onsen.html).
 
+Travelling from Nagoya? See [Nagoya to Okuhida Onsen](nagoya-to-okuhida-onsen.html) for the leg to Takayama.
+
 ## FAQ
 
 ### How much is the Okuhida Marugoto Value Ticket?

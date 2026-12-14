@@ -3,7 +3,7 @@ title: "Mino Day Trip: Washi Paper, the Udatsu Townscape and How to Get There"
 description: "Plan a Mino, Gifu day trip: highway bus from Nagoya, routes from Gifu City, the udatsu-wall old town and hands-on Mino washi papermaking."
 summary: The Gifu Bus Nagoya–Seki–Mino highway bus runs from the Meitetsu Bus Center to the Chuno Chosha stop in Mino in about 1 hour 34 minutes, for ¥1,400 one way for adults, and reservations aren't taken. From Gifu City, the train via Mino-Ota and the Nagaragawa Railway to Mino-shi Station takes about 1 hour 10 minutes. The udatsu old town is free to walk around, and a basic papermaking session at Mino Washi no Sato Kaikan costs ¥500 on top of admission and needs booking.
 status: 公開
-facts_checked: 2026-11-09
+facts_checked: 2026-12-15
 cta: https://yesim.tpk.lu/T6xnCd9w|Navigate rural Gifu trains with live data|Japan eSIM data plans by number of days and GB. See plans and prices on Yesim.|See plans
 image: Mino Oishi House ac.jpg
 image_alt: Oishi House, a merchant house with udatsu firewalls in Mino
@@ -22,14 +22,14 @@ This guide covers how to get to Mino from Nagoya or Gifu City, what to see in th
 The simplest public transport option is the Gifu Bus **Nagoya–Seki–Mino highway bus** (名古屋関美濃線) from the **Meitetsu Bus Center** in central Nagoya (Sakae is also a stop).
 
 - **Get off at:** Chuno Chosha (中濃庁舎), the Mino stop on this line
-- **Fare:** ¥1,400 one way for adults from Meitetsu Bus Center or Sakae to Chuno Chosha; children pay half ([Gifu Bus](https://www.gifubus.co.jp/highway/sekimino.html), as of October 2026)
-- **Travel time:** about 1 hour 34 minutes, according to Gifu Bus ([Gifu Bus](https://www.gifubus.co.jp/highway/sekimino.html), as of October 2026). Gifu Prefecture's tourism site gives a range of 1 hour 30 minutes to 1 hour 50 minutes ([Gifu tourism](https://www.kankou-gifu.jp/article/detail_310.html), as of October 2026)
-- **Booking:** reservations aren't taken. Seats are limited to the seating capacity, so if the bus is full you can't board ([Gifu Bus](https://www.gifubus.co.jp/highway/sekimino.html), as of October 2026)
-- **Payment:** pay on board. Transit IC cards are accepted (Gifu Bus's own ayuca card is due to be discontinued at the end of December 2026) ([Gifu Bus](https://www.gifubus.co.jp/highway/sekimino.html), as of October 2026)
+- **Fare:** ¥1,400 one way for adults from Meitetsu Bus Center or Sakae to Chuno Chosha; children pay half ([Gifu Bus](https://www.gifubus.co.jp/highway/sekimino.html), as of December 2026)
+- **Travel time:** about 1 hour 34 minutes, according to Gifu Bus ([Gifu Bus](https://www.gifubus.co.jp/highway/sekimino.html), as of December 2026). Gifu Prefecture's tourism site gives a range of 1 hour 30 minutes to 1 hour 50 minutes ([Gifu tourism](https://www.kankou-gifu.jp/article/detail_310.html), as of October 2026)
+- **Booking:** reservations aren't taken. Seats are limited to the seating capacity, so if the bus is full you can't board ([Gifu Bus](https://www.gifubus.co.jp/highway/sekimino.html), as of December 2026)
+- **Payment:** pay on board. Transit IC cards are accepted (Gifu Bus's own ayuca card is due to be discontinued at the end of December 2026) ([Gifu Bus](https://www.gifubus.co.jp/highway/sekimino.html), as of December 2026)
 
 Not every bus stops at every stop. Departure times are in the timetable PDF on the [Gifu Bus route page](https://www.gifubus.co.jp/highway/sekimino.html), so check it, and plan your bus back, before you leave Nagoya. Allow time to get from the Chuno Chosha stop to the old town too.
 
-The same line stops at **Seki City Terminal** (¥1,200 from Nagoya, as of October 2026, per [Gifu Bus](https://www.gifubus.co.jp/highway/sekimino.html)). That makes it easy to visit Seki and Mino on the same trip. More on that below.
+The same line stops at **Seki City Terminal** (¥1,200 from Nagoya, as of December 2026, per [Gifu Bus](https://www.gifubus.co.jp/highway/sekimino.html)). That makes it easy to visit Seki and Mino on the same trip. More on that below.
 
 ## Getting to Mino from Gifu City
 
@@ -118,7 +118,7 @@ For the town's spring festival, with palanquins covered in pink washi, see [Mino
 
 ### How do I get to Mino from Nagoya?
 
-Take the Gifu Bus Nagoya–Seki–Mino highway bus from the Meitetsu Bus Center or Sakae to Chuno Chosha, which costs ¥1,400 one way for adults and takes about 1 hour 34 minutes ([Gifu Bus](https://www.gifubus.co.jp/highway/sekimino.html), as of October 2026). Reservations aren't taken, and you pay on board.
+Take the Gifu Bus Nagoya–Seki–Mino highway bus from the Meitetsu Bus Center or Sakae to Chuno Chosha, which costs ¥1,400 one way for adults and takes about 1 hour 34 minutes ([Gifu Bus](https://www.gifubus.co.jp/highway/sekimino.html), as of December 2026). Reservations aren't taken, and you pay on board.
 
 ### How do I get to Mino from Gifu Station?
 
@@ -137,4 +137,4 @@ The 33rd exhibition runs from October 11 to October 23 and from October 24 to No
 Avoid Tuesdays: the washi museum and the Akari Art Gallery close every Tuesday, and so does the Imai Residence in winter. All three also close the day after a national holiday.
 
 ---
-*Prices, hours and schedules change. Check official sources before you go. Facts last checked: 2026-11-09.*
+*Prices, hours and schedules change. Check official sources before you go. Facts last checked: 2026-12-15.*

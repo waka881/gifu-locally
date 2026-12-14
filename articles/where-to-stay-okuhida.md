@@ -63,6 +63,8 @@ Going on to Kamikochi? See [where to stay for Kamikochi](where-to-stay-for-kamik
 
 Bus times and fares are in [Takayama to Hirayu Onsen](takayama-to-hirayu-onsen.html).
 
+Getting there from Nagoya: see [Nagoya to Okuhida Onsen and the Shinhotaka Ropeway](nagoya-to-okuhida-onsen.html).
+
 ## FAQ
 
 ### What are the five Okuhida hot spring villages?

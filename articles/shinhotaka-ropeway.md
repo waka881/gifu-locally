@@ -90,6 +90,8 @@ Going in snow? See [Okuhida in winter](okuhida-in-winter.html) for the ice illum
 
 In early February, the village of Nakao below the ropeway holds a snow-hut festival; see the [Nakao Kamakura Festival](nakao-kamakura-festival.html).
 
+Coming from Nagoya? See [Nagoya to Okuhida Onsen and the Shinhotaka Ropeway](nagoya-to-okuhida-onsen.html).
+
 ## FAQ
 
 ### How much is the Shinhotaka Ropeway?
