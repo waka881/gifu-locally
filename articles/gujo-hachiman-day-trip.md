@@ -76,6 +76,8 @@ Planning a summer night? See [Gujo Odori](gujo-odori.html) for the dance festiva
 
 Staying the night? See [where to stay in Gujo Hachiman](where-to-stay-gujo-hachiman.html).
 
+Going on to Shirakawa-go? See [Gujo Hachiman to Shirakawa-go](gujo-hachiman-to-shirakawa-go.html) for the direct highway bus.
+
 ## FAQ
 
 ### How do I get from Nagoya to Gujo Hachiman?

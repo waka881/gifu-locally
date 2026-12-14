@@ -3,7 +3,7 @@ title: "Takayama to Gujo Hachiman: Express Bus Times, Fares and the Shared Taxi 
 description: "How to get from Takayama to Gujo Hachiman: reserved express buses to the Gujo Hachiman IC stop (about 1 hour 5 minutes on the Gifu line, ¥2,400), timetables both ways, the ¥350 shared taxi into town, and how to continue to Gifu or Nagoya."
 summary: The way from Takayama to Gujo Hachiman is the reserved express bus to the Gujo Hachiman IC stop, about 1 hour 5 minutes on the Gifu line (six buses a day, ¥2,400) or on the Nagoya line, then the reservation-only shared taxi into town for ¥350 per person; you can also stop there on the way from Takayama to Gifu or Nagoya by taking a later bus onward.
 status: 公開
-facts_checked: 2026-11-09
+facts_checked: 2026-12-14
 cta: https://www.klook.com/destination/p50051351-gujo-hachiman-castle/3-hotel/|Stay a night in Gujo Hachiman|Wake up in the castle town before the day-trippers arrive. Compare stays on Klook.|See stays
 image: Gujo-Hachiman Yoshida River 2019-08 ac.jpg
 image_alt: The Yoshida River flowing through Gujo Hachiman
@@ -25,7 +25,7 @@ Gujo Hachiman, the castle town of water channels and food samples, sits on the e
 | Adult fare | ¥2,400 one way (Nagoya line ¥2,100 with web booking) |
 | Into town | Shared taxi, ¥350 per person, reservation only |
 
-*Sources: [Nohi Bus, Gifu–Takayama](https://www.nouhibus.co.jp/highwaybus/gifu_en/); [Nohi Bus, Nagoya–Takayama](https://www.nouhibus.co.jp/highwaybus/nagoya_en/); [Gujo Hachiman Tourism Association](https://www.gujohachiman.com/kanko/), as of November 2026.*
+*Sources: [Nohi Bus, Gifu–Takayama](https://www.nouhibus.co.jp/highwaybus/gifu_en/); [Nohi Bus, Nagoya–Takayama](https://www.nouhibus.co.jp/highwaybus/nagoya_en/); [Gujo Hachiman Tourism Association](https://www.gujohachiman.com/kanko/), as of December 2026.*
 
 ## When are the buses from Takayama to Gujo Hachiman?
 
@@ -40,13 +40,13 @@ On the Gifu line, the bus to Gifu lets passengers off at Gujo Hachiman IC ([Nohi
 | 16:10 | 17:15 |
 | 19:00 | 20:05 |
 
-*Source: [Nohi Bus](https://www.nouhibus.co.jp/highwaybus/gifu_en/), as of November 2026. ¥2,400 Takayama–Gujo Hachiman IC.*
+*Source: [Nohi Bus](https://www.nouhibus.co.jp/highwaybus/gifu_en/), as of December 2026. ¥2,400 Takayama–Gujo Hachiman IC.*
 
-Some Nagoya-line buses also stop at Gujo Hachiman IC, at 7:51, 9:51, 13:21, 16:21, 18:21 and 20:21; the fare is ¥2,400, or ¥2,100 when booked online through a Japanese-language site ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/nagoya_en/), as of November 2026). All seats on both lines are reserved, and bookings open one month ahead.
+Some Nagoya-line buses also stop at Gujo Hachiman IC, at 7:51, 9:51, 13:21, 16:21, 18:21 and 20:21; the fare is ¥2,400, or ¥2,100 when booked online through a Japanese-language site ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/nagoya_en/), as of December 2026). All seats on both lines are reserved, and bookings open one month ahead.
 
 ## How do you get from Gujo Hachiman IC into town?
 
-The IC stop is on the expressway, not in the old town. The Gujo Hachiman Tourism Association lists a shared taxi into the center for ¥350 per person, by reservation only, so book it before you set off ([Gujo Hachiman Tourism Association](https://www.gujohachiman.com/kanko/)). For the castle, the water channels and the food-sample workshops, see our [Gujo Hachiman day trip guide](gujo-hachiman-day-trip.html) and [Gujo Hachiman food samples](gujo-hachiman-food-samples.html).
+The IC stop is on the expressway, not in the old town. The Gujo Hachiman Tourism Association lists a shared taxi into the center for ¥350 per person, by reservation only through Gujo Taxi (0120-053155, 9:00–17:00), so book it before you set off ([Gujo Hachiman Tourism Association](https://www.gujohachiman.com/kanko/)). For the castle, the water channels and the food-sample workshops, see our [Gujo Hachiman day trip guide](gujo-hachiman-day-trip.html) and [Gujo Hachiman food samples](gujo-hachiman-food-samples.html).
 
 ## How do you get back to Takayama, or on to Gifu and Nagoya?
 
@@ -62,17 +62,19 @@ A night lets you see the town early and in the evening, without planning around 
 
 Short on time? A [guided day tour from Nagoya](https://www.klook.com/activity/197419-shirakawa-go-takayama-and-gujo-hachiman-day-tour-from-nagoya/) on Klook combines Gujo Hachiman with Takayama and Shirakawa-go.
 
-**Before you go:** you'll rely on your phone for bus reservations and booking the shared taxi. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
+**Before you go:** you'll rely on your phone for bus reservations and booking the shared taxi. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of December 2026).
 
 Going for the summer dance festival? See [Gujo Odori](gujo-odori.html): the dancing starts after the last bus back.
 
 Thinking of a night there? See [where to stay in Gujo Hachiman](where-to-stay-gujo-hachiman.html).
 
+Heading straight to Shirakawa-go instead? See [Gujo Hachiman to Shirakawa-go](gujo-hachiman-to-shirakawa-go.html).
+
 ## FAQ
 
 ### How long is the bus from Takayama to Gujo Hachiman?
 
-About 1 hour 5 minutes on the Gifu-line bus to Gujo Hachiman IC, for ¥2,400 ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/gifu_en/), as of November 2026).
+About 1 hour 5 minutes on the Gifu-line bus to Gujo Hachiman IC, for ¥2,400 ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/gifu_en/), as of December 2026).
 
 ### Do I need to reserve the bus?
 
@@ -87,4 +89,4 @@ By the shared taxi, ¥350 per person, which runs by reservation only ([Gujo Hach
 Yes. Get off at Gujo Hachiman IC, then take a later Gifu-line or Nagoya-line bus onward; book both legs (sources above).
 
 ---
-*Timetables and fares change. Check Nohi Bus before you travel. Facts last checked: 2026-11-09.*
+*Timetables and fares change. Check Nohi Bus before you travel. Facts last checked: 2026-12-14.*

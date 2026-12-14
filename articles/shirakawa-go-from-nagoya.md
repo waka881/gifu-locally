@@ -147,6 +147,8 @@ Coming from Osaka or Kyoto? See [Osaka or Kyoto to Shirakawa-go](osaka-kyoto-to-
 
 Want door-to-door transport? See the [Shirakawa-go private tour from Nagoya](shirakawa-go-private-tour-from-nagoya.html).
 
+Want to stop in Gujo Hachiman on the way? See [Gujo Hachiman to Shirakawa-go](gujo-hachiman-to-shirakawa-go.html).
+
 ## FAQ
 
 ### How long does it take to get from Nagoya to Shirakawa-go?

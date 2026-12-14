@@ -43,6 +43,8 @@ Outside the dance season, when a day is enough for the castle, the canals and a 
 
 **Before you go:** you'll rely on your phone for bus times, the dance venue and maps late at night. Our [Japan eSIM guide](japan-esim-gifu.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Continuing north? See [Gujo Hachiman to Shirakawa-go](gujo-hachiman-to-shirakawa-go.html).
+
 ## FAQ
 
 ### Are there hotels in Gujo Hachiman?
