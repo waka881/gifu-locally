@@ -65,6 +65,8 @@ For another historic street in eastern Gifu, see the [Magome to Tsumago walk](ma
 
 Would rather not plan the buses? Compare [Magome and Tsumago day tours from Nagoya](magome-tsumago-tour-from-nagoya.html) with going on your own.
 
+Also near Ena: the [Ena Gorge cruise](ena-gorge-cruise.html), a 30-minute jet-boat ride through the gorge.
+
 ## FAQ
 
 ### How do I get to Iwamura by train?

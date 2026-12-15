@@ -147,6 +147,8 @@ For the mountains, see [Kamikochi from Nagoya](kamikochi-from-nagoya.html).
 
 For samurai history, see [Sekigahara Battlefield](sekigahara-battlefield.html): about 45 minutes from Nagoya on the JR Tokaido Line.
 
+Scenery from the water: the [Ena Gorge cruise](ena-gorge-cruise.html) runs year-round, with a Tuesday closure in winter.
+
 ## FAQ
 
 ### What is a good first day trip from Nagoya to Gifu?

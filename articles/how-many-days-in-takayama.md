@@ -3,7 +3,7 @@ title: "How Many Days in Takayama? 1, 2 or 3 Days Compared"
 description: "How many days you need in Takayama: what fits in one day, two days with Shirakawa-go, and three days with Okuhida, Kamikochi or Gero Onsen, with travel times and opening hours from official sources."
 summary: Two days is the best fit for most first visits to Takayama: one day for Sanmachi old town, Takayama Jinya and Hida Folk Village, and a second for a morning market and Shirakawa-go, about 50 minutes away by bus. One day works as a long trip from Nagoya (about 2 hours 20 minutes each way by train) if you skip Shirakawa-go, and a third day lets you add Okuhida's hot springs and the Shinhotaka Ropeway, Kamikochi (mid-April to mid-November) or Gero Onsen.
 status: 公開
-facts_checked: 2026-11-09
+facts_checked: 2026-12-15
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Book your nights in Takayama|Staying near JR Takayama Station puts you next to the buses for Shirakawa-go, Okuhida and Kamikochi. Compare hotels on Klook.|See stays
 image: Takayamacity center Old town No,2.JPG
 image_alt: Old merchant houses in central Takayama
@@ -32,10 +32,10 @@ From Nagoya, the Limited Express Hida reaches Takayama in about 2 hours 20 minut
 | Sight | Getting there | Hours | Adult price |
 |---|---|---|---|
 | Sanmachi old town | About 12 min on foot from JR Takayama Station | Streets always open | Free |
-| Takayama Jinya | About 10 min on foot from the station | 8:45–17:00 (to 16:30 Nov–Mar) | ¥500 |
+| Takayama Jinya | About 10 min on foot from the station | 8:45–17:00 (to 16:30 Nov–Mar); closed Dec 29–Jan 3 | ¥500; 18 and under free |
 | Hida Folk Village | About 10 min by bus | 8:30–17:00 | ¥700 |
 
-*Sources: [Hida Takayama Tourism](https://www.hida.jp/english/touristattractions/takayamacity/historyandculture/4000153.html); [Takayama Jinya](https://jinya.gifu.jp/en/guide/info/); [Hida Folk Village](https://www.hidanosato-tpo.jp/english12.htm), as of October 2026.*
+*Sources: [Hida Takayama Tourism](https://www.hida.jp/english/touristattractions/takayamacity/historyandculture/4000153.html); [Takayama Jinya](https://jinya.gifu.jp/en/guide/info/); [Hida Folk Village](https://www.hida.jp/english/touristattractions/takayamacity/historyandculture/4000165.html), as of December 2026.*
 
 The morning markets close at noon, so a day trip from Nagoya usually misses them. See [Nagoya to Takayama](takayama-from-nagoya.html) for trains, buses and advance discounts.
 
@@ -99,4 +99,4 @@ Add a day trip to Okuhida and the Shinhotaka Ropeway, to Kamikochi between mid-A
 Yes, but it is rushed. A guided tour from Nagoya is the simplest way; on your own, you need an early train or bus and reserved seats on the Shirakawa-go buses.
 
 ---
-*Prices, hours and timetables change. Check official sources before you go. Facts last checked: 2026-11-09.*
+*Prices, hours and timetables change. Check official sources before you go. Facts last checked: 2026-12-15.*

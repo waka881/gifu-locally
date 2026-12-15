@@ -128,6 +128,8 @@ Another old town in eastern Gifu: [Iwamura castle town](iwamura-castle-town.html
 
 Would rather not plan the buses? Compare [Magome and Tsumago day tours from Nagoya](magome-tsumago-tour-from-nagoya.html) with going on your own.
 
+Combining the walk with a boat ride? See the [Ena Gorge cruise](ena-gorge-cruise.html).
+
 ## FAQ
 
 ### How long is the walk from Magome to Tsumago?

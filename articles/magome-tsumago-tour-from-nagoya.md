@@ -48,12 +48,14 @@ Take the JR Limited Express Shinano from Nagoya to Nakatsugawa, about 50 minutes
 
 ## Which should you choose?
 
-- **Choose a tour** if you want both towns and Ena Gorge without planning train and bus connections, or if you are travelling in winter: the Magome Tourist Association says snow may lie from about December to March, and the luggage forwarding service for walkers ends on November 30 ([Magome Tourist Association](https://kiso-magome.com/q_a); [Tsumago Tourist Association](https://tsumago.jp/walk/)).
+- **Choose a tour** if you want both towns and Ena Gorge without planning train and bus connections, or if you are travelling in winter: the Magome Tourist Association says snow may lie from about December to March, and from December 1 to March 19 only a pricier winter luggage service runs for walkers (2,500 yen per bag, as of December 2026) ([Magome Tourist Association](https://kiso-magome.com/q_a); [Tsumago Tourist Association](https://tsumago.jp/walk/)).
 - **Go on your own** if the walk over Magome Pass is the point of the trip, or if you want more than 1–2 hours in each town.
 
 For other trips from Nagoya, see [Gifu day trips from Nagoya](nagoya-day-trips.html); for another old castle town nearby, see [Iwamura](iwamura-castle-town.html).
 
 **Before you go:** you'll rely on your phone for the meeting point, bus times and maps. Our [Japan eSIM guide](japan-esim-gifu.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
+
+Want more time at Ena Gorge? See our [Ena Gorge cruise guide](ena-gorge-cruise.html) for fares and winter times.
 
 ## FAQ
 
