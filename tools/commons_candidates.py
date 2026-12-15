@@ -4,7 +4,7 @@ Q = {
     "nakao-kamakura-festival": "かまくら 中尾 OR Nakao Okuhida OR 新穂高温泉 冬 OR kamakura Gifu",
     "hirayu-otaki-ice-festival": "Hirayu Otaki OR 平湯大滝 OR Hirayu falls OR 平湯温泉",
     "mino-matsuri": "美濃まつり OR Mino Matsuri OR 花みこし 美濃 OR Mino udatsu",
-    "ena-gorge-cruise": "Enakyo OR 恵那峡 OR Ena Gorge OR 恵那峡遊覧船",
+    "ena-gorge-cruise": "Enakyo",
     "sekigahara-battlefield": "Sekigahara battlefield OR 関ケ原古戦場 OR 関ヶ原 決戦地 OR Sekigahara Battlefield Memorial Museum",
     "gifu-ukai": "長良川鵜飼 OR Ukai Nagara River OR cormorant fishing Gifu",
     "shirakawa-go-in-autumn": "Shirakawa-go autumn OR 白川郷 紅葉 OR Ogimachi autumn",
