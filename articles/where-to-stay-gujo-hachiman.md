@@ -45,6 +45,8 @@ Outside the dance season, when a day is enough for the castle, the canals and a 
 
 Continuing north? See [Gujo Hachiman to Shirakawa-go](gujo-hachiman-to-shirakawa-go.html).
 
+Not sure it's worth a night? See [Is Gujo Hachiman worth visiting?](is-gujo-hachiman-worth-visiting.html).
+
 ## FAQ
 
 ### Are there hotels in Gujo Hachiman?

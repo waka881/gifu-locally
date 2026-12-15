@@ -78,6 +78,8 @@ Staying the night? See [where to stay in Gujo Hachiman](where-to-stay-gujo-hachi
 
 Going on to Shirakawa-go? See [Gujo Hachiman to Shirakawa-go](gujo-hachiman-to-shirakawa-go.html) for the direct highway bus.
 
+Still deciding? See [Is Gujo Hachiman worth visiting?](is-gujo-hachiman-worth-visiting.html).
+
 ## FAQ
 
 ### How do I get from Nagoya to Gujo Hachiman?

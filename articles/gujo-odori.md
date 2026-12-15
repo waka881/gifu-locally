@@ -64,6 +64,8 @@ Make a day of it before the dancing starts: the castle, the water channels and a
 
 Rooms in town are few; see [where to stay in Gujo Hachiman](where-to-stay-gujo-hachiman.html).
 
+Visiting outside the festival? See [Is Gujo Hachiman worth visiting?](is-gujo-hachiman-worth-visiting.html).
+
 ## FAQ
 
 ### When is Gujo Odori in 2027?

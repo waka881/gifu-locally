@@ -59,6 +59,8 @@ At least one, because the morning markets close at noon and a night in town lets
 
 Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-takayama.html) for a month-by-month table of weather and festivals.
 
+Looking for a smaller castle town too? See [Is Gujo Hachiman worth visiting?](is-gujo-hachiman-worth-visiting.html).
+
 ## FAQ
 
 ### Is Takayama worth visiting?

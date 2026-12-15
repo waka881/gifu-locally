@@ -1,9 +1,9 @@
 ---
 title: "Shirakawa-go Tour from Takayama or the Bus on Your Own: Which Is Better?"
-description: "Should you book a Shirakawa-go day tour from Takayama or take the Nohi Bus yourself? Compare the guided Takayama & Shirakawa-go tour on Klook (about 9–9.5 hours, English guide, from about US$150–172) with the 50-minute bus (¥2,900)."
-summary: Take the Nohi Bus on your own if you want the cheapest trip and can book reserved seats (about 50 minutes, ¥2,900 one way); book the guided Takayama & Shirakawa-go One Day Tour from Takayama on Klook (about 9 hours 10–40 minutes, English-speaking guide, from US$171.95, minimum 2 people, as listed on November 11, 2026) if you want Takayama Jinya, the old town and Shirakawa-go in one guided day without planning buses.
+description: "Should you book a Shirakawa-go day tour from Takayama or take the Nohi Bus yourself? Compare the guided Takayama & Shirakawa-go tour on Klook (about 9–9.5 hours, English guide, from about US$148–172) with the 50-minute bus (¥2,900)."
+summary: Take the Nohi Bus on your own if you want the cheapest trip and can book reserved seats (about 50 minutes, ¥2,900 one way); book the guided Takayama & Shirakawa-go One Day Tour from Takayama on Klook (about 9 hours 10–40 minutes, English-speaking guide, from about US$148–172 depending on the date, minimum 2 people, as listed in November–December 2026) if you want Takayama Jinya, the old town and Shirakawa-go in one guided day without planning buses.
 status: 公開
-facts_checked: 2026-11-10
+facts_checked: 2026-12-16
 cta: https://www.klook.com/activity/91141-takayama-shirakawa-go-one-day-bus-tour-takayama/|Takayama & Shirakawa-go guided day tour|English-speaking guide, Takayama Jinya, the old town and Shirakawa-go in one day. Check dates and price on Klook.|See tour
 image: Ogimachi Village-01.jpg
 image_alt: Ogimachi village in Shirakawa-go seen from the Shiroyama viewpoint
@@ -19,21 +19,21 @@ Shirakawa-go is only about 50 minutes from Takayama by bus, so many travellers g
 
 | | Nohi Bus on your own | Guided day tour from Takayama (Klook) |
 |---|---|---|
-| Price | ¥2,900 each way | From US$171.95 per person; minimum 2 travellers |
+| Price | ¥2,900 each way | From about US$148 per person (price varies); minimum 2 travellers |
 | Time | About 50 min each way; your own pace | About 9 h 10–40 min in total |
 | What you see | Shirakawa-go (add Takayama sights yourself) | Takayama Jinya, Takayama old town, Miyagawa Morning Market, lunch break, Shirakawa-go lookout and gassho-zukuri houses |
 | Guide | None | English-speaking guide |
 | Booking | Reserve seats on buses marked "R" | Pick a date on Klook |
 
-*Sources: [Nohi Bus, Shirakawa-go line](https://www.nouhibus.co.jp/route_bus/shirakawago_en/); [Klook listing](https://www.klook.com/activity/91141-takayama-shirakawa-go-one-day-bus-tour-takayama/), as of November 2026. Tour price and inclusions can change; check the listing.*
+*Sources: [Nohi Bus, Shirakawa-go line](https://www.nouhibus.co.jp/route_bus/shirakawago_en/); [Klook listing](https://www.klook.com/activity/91141-takayama-shirakawa-go-one-day-bus-tour-takayama/), as of December 2026. Tour price and inclusions can change; check the listing.*
 
 ## How much does it cost to go to Shirakawa-go on your own?
 
-Nohi Bus lists ¥2,900 one way between the Takayama Bus Terminal and Shirakawa-go from December 1, 2026, so a round trip is ¥5,800 ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)). Most departures need a reserved seat. The Shirakawa-go Tourist Association suggests about 2–3 hours in the village ([Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/)). Our [Takayama to Shirakawa-go guide](takayama-to-shirakawa-go.html) has the full timetable and a sample day.
+Nohi Bus lists ¥2,900 one way between the Takayama Bus Terminal and Shirakawa-go (as of December 2026), so a round trip is ¥5,800 ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)). Most departures need a reserved seat. The Shirakawa-go Tourist Association suggests about 2–3 hours in the village ([Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/)). Our [Takayama to Shirakawa-go guide](takayama-to-shirakawa-go.html) has the full timetable and a sample day.
 
 ## What does the guided tour from Takayama include?
 
-The Klook listing for the Takayama & Shirakawa-go One Day Tour from Takayama gives a duration of about 9 hours 10–40 minutes, an English-speaking guide, and an itinerary of Takayama Jinya, Takayama old town and the Miyagawa Morning Market, a lunch break, then Shirakawa-go's lookout and gassho-zukuri houses ([Klook](https://www.klook.com/activity/91141-takayama-shirakawa-go-one-day-bus-tour-takayama/), as of November 2026). Prices started from US$171.95 when we checked on November 11, 2026 (US$149.40 a day earlier, so the price varies), and the Takayama Station package needs at least 2 travellers. The listing doesn't say whether lunch is included, so check before you book.
+The Klook listing for the Takayama & Shirakawa-go One Day Tour from Takayama gives a duration of about 9 hours 10–40 minutes, an English-speaking guide, and an itinerary of Takayama Jinya, Takayama old town and the Miyagawa Morning Market, a lunch break, then Shirakawa-go's lookout and gassho-zukuri houses ([Klook](https://www.klook.com/activity/91141-takayama-shirakawa-go-one-day-bus-tour-takayama/), as of November 2026). Prices have ranged from US$148.19 (listing as of December 1, 2026) to US$171.95 (November 11, 2026), so check on your date; the package joins and ends at Takayama Station and needs at least 2 travellers. The listing is rated 4.9 from 27 reviews (as of December 1, 2026). The listing doesn't say whether lunch is included, so check before you book.
 
 [[cta|https://www.klook.com/activity/91141-takayama-shirakawa-go-one-day-bus-tour-takayama/|Book the Takayama & Shirakawa-go tour|Guided day from Takayama with Takayama Jinya and Shirakawa-go. Check dates and price on Klook.|See tour]]
 
@@ -62,7 +62,7 @@ It suits travellers who want a guide and Takayama's sights in the same day; the 
 
 ### How long is the Shirakawa-go tour from Takayama?
 
-About 9 hours 10–40 minutes, according to the Klook listing (as of November 2026).
+About 9 hours 10–40 minutes, according to the Klook listing (as of December 2026).
 
 ### Can I visit Shirakawa-go from Takayama without a tour?
 
@@ -73,4 +73,4 @@ Yes. The Nohi Bus takes about 50 minutes; book reserved seats on buses marked "R
 About 2–3 hours, according to the Shirakawa-go Tourist Association ([FAQ](https://shirakawa-go.gr.jp/en/faq/5/)).
 
 ---
-*Prices, tours and timetables change. Check Klook and Nohi Bus before you book. Facts last checked: 2026-11-10.*
+*Prices, tours and timetables change. Check Klook and Nohi Bus before you book. Facts last checked: 2026-12-16.*
