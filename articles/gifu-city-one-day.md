@@ -70,6 +70,8 @@ Visiting between May and October? Stay for the [cormorant fishing](gifu-ukai.htm
 
 Coming from Kansai? See [Osaka or Kyoto to Gifu City](osaka-kyoto-to-gifu-city.html) for the Shinkansen route and the direct morning train.
 
+To end the day in a hot-spring bath by the river, see our [Nagaragawa Onsen guide](nagaragawa-onsen.html).
+
 ## FAQ
 
 ### How do you get to the Mt. Kinka Ropeway from Gifu Station?

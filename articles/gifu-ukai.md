@@ -62,6 +62,8 @@ At Nagaragawa Onsen, the hot spring area on both banks of the river, where the v
 
 Coming from Osaka or Kyoto for the ukai? See [Osaka or Kyoto to Gifu City](osaka-kyoto-to-gifu-city.html).
 
+For the onsen itself, the water and the inns' ukai packs, see our [Nagaragawa Onsen guide](nagaragawa-onsen.html).
+
 ## FAQ
 
 ### When is the Gifu cormorant fishing season?

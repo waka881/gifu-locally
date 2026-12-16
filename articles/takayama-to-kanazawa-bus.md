@@ -1,9 +1,9 @@
 ---
 title: "Takayama to Kanazawa by Bus: Timetable, Fares and Stopping at Shirakawa-go"
-description: "How to get from Takayama to Kanazawa by Nohi Bus and Hokuriku Tetsudo: the four through buses a day, the ¥4,400 fare, about 2 h 15 min, reservations on Japan Bus Online, and how to stop off in Shirakawa-go on the way."
-summary: Four reserved buses a day run from the Takayama Nohi Bus Center to Kanazawa Station via Shirakawa-go (7:50, 11:20, 12:50 and 16:30), taking about 2 hours 15 minutes for ¥4,400 one way (from December 1, 2026, when a 9:10 departure was added); to see Shirakawa-go on the way, buy two tickets (Takayama–Shirakawa-go ¥2,900 and Shirakawa-go–Kanazawa ¥2,900), leave your luggage in a coin locker at the bus terminal and catch a later bus to Kanazawa. Book every leg on Japan Bus Online, and in winter allow for delays of two hours or more.
+description: "How to get from Takayama to Kanazawa by Nohi Bus and Hokuriku Tetsudo: the five through buses a day, the ¥4,400 fare, about 2 h 15 min, reservations on Japan Bus Online, and how to stop off in Shirakawa-go on the way."
+summary: Five reserved buses a day run from the Takayama Nohi Bus Center to Kanazawa Station via Shirakawa-go (7:50, 9:10, 11:20, 12:50 and 16:30 in the December 2026 timetable), taking about 2–2.25 hours for ¥4,400 one way; to see Shirakawa-go on the way, buy two tickets (Takayama–Shirakawa-go ¥2,900 and Shirakawa-go–Kanazawa ¥2,900), leave your luggage in a coin locker at the bus terminal and catch a later bus to Kanazawa. Book every leg on Japan Bus Online, and in winter allow for delays of two hours or more.
 status: 公開
-facts_checked: 2026-11-10
+facts_checked: 2026-12-16
 cta: https://www.klook.com/en-US/destination/c445-kanazawa/3-hotel/|Book your night in Kanazawa|The buses from Takayama and Shirakawa-go arrive at Kanazawa Station. Compare hotels in Kanazawa on Klook.|See stays
 image: Tsuzumimon Gate in front of Kanazawa Station at dusk 20150120.JPG
 image_alt: The Tsuzumi-mon gate at Kanazawa Station's east exit at dusk
@@ -21,23 +21,24 @@ The bus is the direct way from Takayama to Kanazawa, and it passes through Shira
 |---|---|---|
 | From | Takayama Nohi Bus Center (next to JR Takayama Station) | Same |
 | To | Kanazawa Station | Same |
-| Buses | 4 a day | Takayama–Shirakawa-go many a day; Shirakawa-go–Kanazawa several a day |
+| Buses | 5 a day | Takayama–Shirakawa-go many a day; Shirakawa-go–Kanazawa several a day |
 | Time on the bus | About 2 h 15 min | About 50 min + about 1 h 15 min |
 | Adult fare (one way) | ¥4,400 | ¥2,900 + ¥2,900 = ¥5,800 |
 | Reservations | Required | Required on most buses |
 
-*Source: [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), checked October 24, 2026. Timetables change; check the current one for your date.*
+*Source: [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), timetable as of December 2026. Timetables change; check the current one for your date.*
 
 ## What time are the buses from Takayama to Kanazawa?
 
 | Leave Takayama | Leave Shirakawa-go | Arrive Kanazawa | Operator |
 |---|---|---|---|
 | 7:50 | 8:50 | 10:05 | Nohi Bus |
+| 9:10 | Passes through | 11:10 | Nohi Bus |
 | 11:20 | 12:20 | 13:35 | Hokuriku Tetsudo |
 | 12:50 | 13:50 | 15:05 | Nohi Bus |
 | 16:30 | 17:30 | 18:45 | Hokuriku Tetsudo |
 
-All four need a reservation ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), checked October 2026). **From December 1, 2026**, Nohi Bus's revised timetable adds a 9:10 departure from Takayama arriving in Kanazawa at 11:10, and the fare rises to ¥4,400 (¥2,900 for each leg via Shirakawa-go); check the new table for other changes (Nohi Bus, checked November 10, 2026). Want a guide instead? See [Shirakawa-go tour from Takayama](shirakawa-go-tour-from-takayama.html). The two companies run the line together on one timetable.
+All five need a reservation; the 9:10 runs through Shirakawa-go without a listed stop time there ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), timetable as of December 2026). The fare is ¥4,400 through, or ¥2,900 for each leg via Shirakawa-go (same source). Want a guide instead? See [Shirakawa-go tour from Takayama](shirakawa-go-tour-from-takayama.html). The two companies run the line together on one timetable.
 
 ## What time are the buses from Kanazawa to Takayama?
 
@@ -46,9 +47,10 @@ All four need a reservation ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shi
 | 8:10 | 9:25 | 10:25 | Hokuriku Tetsudo |
 | 11:10 | 12:25 | 13:25 | Nohi Bus |
 | 13:20 | 14:35 | 15:35 | Hokuriku Tetsudo |
+| 15:00 | — | 17:00 | — |
 | 16:00 | 17:15 | 18:15 | Nohi Bus |
 
-*Same source. All reservation required.*
+*Same source, as of December 2026. Some services are reserved-only; check when you book.*
 
 ## How do you stop in Shirakawa-go on the way?
 
@@ -59,7 +61,7 @@ Buy two separate tickets and pick a later bus for the second leg. The Shirakawa-
 | Morning in the village | 8:10 → 9:00 | 11:25 → 12:50 or 12:20 → 13:35 |
 | Late morning start | 9:35 → 10:25 | 13:50 → 15:05 or 15:10 → 16:35 |
 
-*Times from the [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/) timetable, checked October 2026. Other departures from Shirakawa-go to Kanazawa include 10:25, 10:55, 15:55 and 17:30.*
+*Times from the [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/) timetable, as of December 2026. Other departures from Shirakawa-go to Kanazawa include 10:25, 10:55, 15:55 and 17:30.*
 
 **Luggage:** coin lockers at the Shirakawago Bus Terminal cost ¥500 or ¥1,000 per use and are available 8:00–17:00 ([Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of October 2026). Nohi Bus warns that very large items may not fit in the bus trunk, and asks you to keep mobile batteries with you, not in the trunk ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)).
 
@@ -92,11 +94,11 @@ Going the other way? See [Kanazawa to Takayama](kanazawa-to-takayama.html).
 
 ### How long is the bus from Takayama to Kanazawa?
 
-About 2 hours 15 minutes on the through buses, which stop at Shirakawa-go on the way ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of October 2026).
+About 2 hours 15 minutes on the through buses, which stop at Shirakawa-go on the way (the 9:10 takes 2 hours) ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of December 2026).
 
 ### How much is the bus from Takayama to Kanazawa?
 
-¥4,400 one way for adults from the Takayama bus terminal to Kanazawa Station, since December 1, 2026 (same source).
+¥4,400 one way for adults from the Takayama bus terminal to Kanazawa Station, as of December 2026 (same source).
 
 ### Can I stop at Shirakawa-go between Takayama and Kanazawa?
 
@@ -104,7 +106,7 @@ Yes. Buy a Takayama–Shirakawa-go ticket (¥2,900) and a Shirakawa-go–Kanazaw
 
 ### Do I need to reserve the Takayama to Kanazawa bus?
 
-Yes. All four through buses are reservation only; book on Japan Bus Online or by phone ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)).
+Yes. All five through buses are reservation only; book on Japan Bus Online or by phone ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)).
 
 ---
-*Timetables and fares change. Check official sources before you go. Facts last checked: 2026-11-10.*
+*Timetables and fares change. Check official sources before you go. Facts last checked: 2026-12-16.*

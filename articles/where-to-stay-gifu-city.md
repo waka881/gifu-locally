@@ -137,6 +137,8 @@ Day trip idea from Gifu City: the [Sekigahara battlefield](sekigahara-battlefiel
 
 Coming from Kansai? See [Osaka or Kyoto to Gifu City](osaka-kyoto-to-gifu-city.html).
 
+For more on the water, the bus to the Ukaiya stop and the inns' ukai packs, see our [Nagaragawa Onsen guide](nagaragawa-onsen.html).
+
 ## FAQ
 
 ### Should I stay near Gifu Station or at Nagaragawa Onsen?
