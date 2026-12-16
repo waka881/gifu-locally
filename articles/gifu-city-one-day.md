@@ -72,6 +72,8 @@ Coming from Kansai? See [Osaka or Kyoto to Gifu City](osaka-kyoto-to-gifu-city.h
 
 To end the day in a hot-spring bath by the river, see our [Nagaragawa Onsen guide](nagaragawa-onsen.html).
 
+With a second day, Gujo Hachiman is about 67 minutes away on a direct bus; see [Gifu City to Gujo Hachiman](gifu-city-to-gujo-hachiman.html).
+
 ## FAQ
 
 ### How do you get to the Mt. Kinka Ropeway from Gifu Station?

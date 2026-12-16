@@ -3,7 +3,7 @@ title: "Is Takayama Worth Visiting? Who It Suits, How Long to Stay and What to S
 description: "Is Takayama worth it? Yes for most first-time visitors to central Japan who want an old merchant town, morning markets, sake and Hida beef, plus easy buses to Shirakawa-go and the Okuhida hot springs. Who it suits, who might skip it, how to get there and how many nights to stay."
 summary: Yes, Takayama is worth visiting for most travellers who want a compact old merchant town (Sanmachi, about 12 minutes on foot from JR Takayama Station), two morning markets, seven historic sake breweries, Takayama Jinya (¥500) and Hida beef, with Shirakawa-go about 50 minutes away by bus; it is about 2 hours 20 minutes from Nagoya by Limited Express Hida, so plan at least one night, ideally two.
 status: 公開
-facts_checked: 2026-11-10
+facts_checked: 2026-12-17
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Book a night in Takayama|The morning markets close at noon, so staying the night is the easiest way to see them. Compare hotels near JR Takayama Station on Klook.|See stays
 image: Takayama Old Town (Sanmachi Suji) (35819349621).jpg
 image_alt: Wooden merchant houses on a street in Takayama's Sanmachi old town
@@ -23,7 +23,7 @@ Takayama, in the mountains of northern Gifu, is a regular stop on central Japan 
 | Main sights | Sanmachi old town (free), Takayama Jinya (¥500), Hida Folk Village (¥700), morning markets (free) |
 | From Nagoya | About 2 h 20 min by Limited Express Hida |
 | From Tokyo | About 4 h by train via Nagoya or Toyama, or about 5 h 30 min by bus from Shinjuku |
-| Shirakawa-go | About 50 min by bus, ¥2,900 |
+| Shirakawa-go | About 50 min by bus, ¥2,900 (rechecked December 2026) |
 | How long | 1 night minimum; 2 nights to add Shirakawa-go |
 
 *Sources: [Hida Takayama Tourism](https://www.hida.jp/english/touristattractions/takayamacity/historyandculture/4000153.html); [Takayama Jinya](https://jinya.gifu.jp/en/guide/info/); [Hida Folk Village](https://www.hidanosato-tpo.jp/english12.htm); [JR Central](https://global.jr-central.co.jp/en/goldenroute/area/hida-takayama/); [Hida Takayama Tourism, access](https://www.hida.jp/english/traveltips/practicalguide/4000220.html); [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026.*
@@ -31,7 +31,7 @@ Takayama, in the mountains of northern Gifu, is a regular stop on central Japan 
 ## Why is Takayama worth visiting?
 
 - **A walkable old town.** The Sanmachi merchant quarter is about 12 minutes on foot from JR Takayama Station ([Hida Takayama Tourism](https://www.hida.jp/english/touristattractions/takayamacity/historyandculture/4000153.html)).
-- **Takayama Jinya.** A former government office of the Edo period, ¥500 for adults and free for those 18 and under ([Takayama Jinya](https://jinya.gifu.jp/en/guide/info/)). See our [Takayama Jinya guide](takayama-jinya.html).
+- **Takayama Jinya.** A former government office of the Edo period, ¥500 for adults and free for those 18 and under, closed December 29 to January 3 ([Takayama Jinya](https://jinya.gifu.jp/en/guide/info/), rechecked December 2026). See our [Takayama Jinya guide](takayama-jinya.html).
 - **Morning markets and sake.** Two morning markets close at noon, and JNTO says the town has seven sake breweries, all over 100 years old ([JNTO](https://www.japan.travel/en/spot/153/)). See [Takayama morning markets](takayama-morning-market.html) and [sake breweries](takayama-sake-breweries.html).
 - **Hida beef.** Eaten as street food or sit-down meals; see [Hida beef in Takayama](hida-beef-takayama.html).
 - **A base for day trips.** Shirakawa-go is about 50 minutes by bus, and the Okuhida hot springs and Kamikochi (in season) are reached from the same bus center. See [things to do in Takayama](things-to-do-in-takayama.html).

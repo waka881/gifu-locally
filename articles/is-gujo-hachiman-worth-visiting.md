@@ -75,6 +75,8 @@ For a night in town, see [where to stay in Gujo Hachiman](where-to-stay-gujo-hac
 
 **Before you go:** you'll rely on your phone to book the bus and the shared taxi. Our [Japan eSIM guide](japan-esim-gifu.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Starting from Gifu City? Our [Gifu City to Gujo Hachiman bus guide](gifu-city-to-gujo-hachiman.html) has the timetable both ways.
+
 ## FAQ
 
 ### Is Gujo Hachiman worth a day trip from Nagoya?

@@ -47,6 +47,8 @@ Continuing north? See [Gujo Hachiman to Shirakawa-go](gujo-hachiman-to-shirakawa
 
 Not sure it's worth a night? See [Is Gujo Hachiman worth visiting?](is-gujo-hachiman-worth-visiting.html).
 
+Arriving from Gifu City? See [Gifu City to Gujo Hachiman by bus](gifu-city-to-gujo-hachiman.html).
+
 ## FAQ
 
 ### Are there hotels in Gujo Hachiman?

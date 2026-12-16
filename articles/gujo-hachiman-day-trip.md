@@ -80,6 +80,8 @@ Going on to Shirakawa-go? See [Gujo Hachiman to Shirakawa-go](gujo-hachiman-to-s
 
 Still deciding? See [Is Gujo Hachiman worth visiting?](is-gujo-hachiman-worth-visiting.html).
 
+Coming from Gifu City instead? See [Gifu City to Gujo Hachiman by bus](gifu-city-to-gujo-hachiman.html) for the direct Gifu Bus timetable and fares.
+
 ## FAQ
 
 ### How do I get from Nagoya to Gujo Hachiman?
