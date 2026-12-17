@@ -93,6 +93,8 @@ If you are based in Gifu City, see [where to stay in Gifu City](where-to-stay-gi
 
 [[cta|https://www.klook.com/activity/197419-shirakawa-go-takayama-and-gujo-hachiman-day-tour-from-nagoya/|Gujo Hachiman, Takayama and Shirakawa-go in one day|Prefer a guided tour from Nagoya? Check dates and price on Klook.|See tour]]
 
+Coming straight from the airport? See [Centrair Airport to Gujo Hachiman](centrair-airport-to-gujo-hachiman.html) for the combo ticket that covers the train to Gifu and this bus.
+
 ## FAQ
 
 ### How long is the bus from Gifu to Gujo Hachiman?

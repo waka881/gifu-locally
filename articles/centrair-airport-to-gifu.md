@@ -100,6 +100,8 @@ Compare vehicles and prices for [private transfers from Chubu Centrair Airport o
 - **Book bus seats in advance.** The Gifu–Takayama and Nagoya–Shirakawa-go buses are reserved-seat services.
 - **Allow for delays.** Immigration and baggage times vary, so avoid tight connections to the last bus of the day.
 
+Going straight to Gujo Hachiman? See [Centrair Airport to Gujo Hachiman](centrair-airport-to-gujo-hachiman.html) for the ¥3,060 train-and-bus combo ticket.
+
 ## FAQ
 
 ### How long does it take from Centrair Airport to Nagoya Station?

@@ -49,6 +49,8 @@ Not sure it's worth a night? See [Is Gujo Hachiman worth visiting?](is-gujo-hach
 
 Arriving from Gifu City? See [Gifu City to Gujo Hachiman by bus](gifu-city-to-gujo-hachiman.html).
 
+Flying in? See [Centrair Airport to Gujo Hachiman](centrair-airport-to-gujo-hachiman.html) for the train-and-bus combo ticket.
+
 ## FAQ
 
 ### Are there hotels in Gujo Hachiman?
