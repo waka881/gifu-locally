@@ -51,6 +51,8 @@ If you have time, yes: a night lets you have an evening bath and a ryokan dinner
 
 **Before you go:** you'll rely on your phone for train times and finding your inn. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Heading the other way, from Gero to the thatched village? See [Gero Onsen to Shirakawa-go](gero-onsen-to-shirakawa-go.html).
+
 ## FAQ
 
 ### How far is Gero Onsen from Takayama?

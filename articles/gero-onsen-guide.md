@@ -139,6 +139,8 @@ For Gero's February flower-hat dance, see the [Ta-no-Kami Festival](gero-dengaku
 
 Travelling from Tokyo? Our [Tokyo to Gero Onsen guide](tokyo-to-gero-onsen.html) covers the Shinkansen and the Limited Express Hida.
 
+Going on to Shirakawa-go? See [Gero Onsen to Shirakawa-go](gero-onsen-to-shirakawa-go.html) for the train-and-bus connection via Takayama.
+
 ## FAQ
 
 ### How much is the train from Nagoya to Gero Onsen?

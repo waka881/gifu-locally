@@ -67,6 +67,8 @@ Visiting in mid-February? See the [Ta-no-Kami (Hanagasa) Festival](gero-dengaku-
 
 Getting there from Tokyo: see [Tokyo to Gero Onsen](tokyo-to-gero-onsen.html).
 
+Planning Shirakawa-go after Gero? See [Gero Onsen to Shirakawa-go](gero-onsen-to-shirakawa-go.html).
+
 ## FAQ
 
 ### How many ryokan are there in Gero Onsen?

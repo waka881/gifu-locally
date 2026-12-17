@@ -63,14 +63,14 @@ Later buses leave at 16:20, 16:30 and 17:50 (plus 19:00 on weekdays), too late f
 | 13:30 | 14:20 | R |
 | 14:00 | 14:50 | R |
 | 14:45 | 15:35 | R |
-| 15:15 | 16:05 | Not reserved |
+| 15:15 | 16:05 | R |
 | 15:45 | 16:35 | R |
 | 16:15 | 17:20 | Not reserved |
 | 16:35 | 17:25 | R |
 | 17:25 | 18:15 | R |
 | 17:30 | 18:35 | Not reserved |
 
-*Source: [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), afternoon departures shown, checked October 2026.*
+*Source: [Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), afternoon departures shown, checked December 2026.*
 
 The last bus back leaves at **17:30**. Earlier departures run from 6:43 in the morning for anyone staying overnight in the village.
 
@@ -115,6 +115,8 @@ Still choosing a base? See [where to stay for Shirakawa-go](where-to-stay-for-sh
 Before you go: [Shirakawa-go practical tips](shirakawa-go-practical-tips.html) covers coin lockers, entry fees, the observatory shuttle and money exchange.
 
 Coming from Matsumoto? See [Matsumoto to Shirakawa-go](matsumoto-to-shirakawa-go.html).
+
+Starting from Gero Onsen? See [Gero Onsen to Shirakawa-go](gero-onsen-to-shirakawa-go.html).
 
 ## FAQ
 
