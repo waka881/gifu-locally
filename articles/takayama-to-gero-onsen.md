@@ -53,6 +53,8 @@ If you have time, yes: a night lets you have an evening bath and a ryokan dinner
 
 Heading the other way, from Gero to the thatched village? See [Gero Onsen to Shirakawa-go](gero-onsen-to-shirakawa-go.html).
 
+Coming from Kanazawa? See [Kanazawa to Gero Onsen](kanazawa-to-gero-onsen.html).
+
 ## FAQ
 
 ### How far is Gero Onsen from Takayama?

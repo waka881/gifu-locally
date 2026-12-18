@@ -71,6 +71,8 @@ If both are on your list, a common order is Gero first for an onsen night, then 
 
 **Before you go:** you'll rely on your phone for bus reservations, the change in Takayama and maps in the village. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Doing the trip the other way, from Kanazawa? See [Kanazawa to Gero Onsen](kanazawa-to-gero-onsen.html).
+
 ## FAQ
 
 ### Is there a direct bus from Gero Onsen to Shirakawa-go?

@@ -68,12 +68,12 @@ Go up to the viewpoint early: the shuttle's last run is 14:40. More on each sigh
 
 | | Express bus | Guided day tour from Kanazawa |
 |---|---|---|
-| Cost | ¥2,900 each way | From US$202.09 |
+| Cost | ¥2,900 each way | From US$171.69 |
 | Places | Shirakawa-go (add Takayama yourself) | Shirakawa-go and Takayama's old town; English-speaking licensed guide |
 | Time | Your own pace within your bus times | 8–10 hours, fixed schedule |
 | Booking | Reserve two bus seats | One booking |
 
-*Tour details from the [Klook listing](https://www.klook.com/activity/101875-shirakawago-takayama-join-one-day-bus-tour-kanazawa/), as of November 29, 2026; rated 4.7 from 15 reviews.*
+*Tour details from the [Klook listing](https://www.klook.com/activity/101875-shirakawago-takayama-join-one-day-bus-tour-kanazawa/), as of December 18, 2026; rated 4.7 from 16 reviews.*
 
 **Choose the bus** if you only want Shirakawa-go and are happy to book seats. **Choose a tour** if you want Takayama too and don't want to plan two bus legs. Compare the time in each place before booking.
 

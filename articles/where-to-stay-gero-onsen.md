@@ -69,6 +69,8 @@ Getting there from Tokyo: see [Tokyo to Gero Onsen](tokyo-to-gero-onsen.html).
 
 Planning Shirakawa-go after Gero? See [Gero Onsen to Shirakawa-go](gero-onsen-to-shirakawa-go.html).
 
+Arriving from Kanazawa? See [Kanazawa to Gero Onsen](kanazawa-to-gero-onsen.html).
+
 ## FAQ
 
 ### How many ryokan are there in Gero Onsen?

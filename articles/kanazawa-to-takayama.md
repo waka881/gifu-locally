@@ -61,6 +61,8 @@ Near JR Takayama Station, where the bus from Kanazawa arrives at the bus center.
 
 **Before you go:** you'll rely on your phone for bus bookings, delays and maps. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Going on to the hot springs? See [Kanazawa to Gero Onsen](kanazawa-to-gero-onsen.html) for the bus-and-train connection.
+
 ## FAQ
 
 ### How much is the bus from Kanazawa to Takayama?
