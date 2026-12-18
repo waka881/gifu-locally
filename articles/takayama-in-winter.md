@@ -108,6 +108,8 @@ Heading into the mountains? See [Okuhida in winter](okuhida-in-winter.html) for 
 
 For Hida Furukawa's candlelit pilgrimage on January 15, see [Sanmairi](sanmairi-hida-furukawa.html).
 
+See also [What's closed in Gifu in winter](whats-closed-in-gifu-in-winter.html) for castle, ropeway and New Year dates.
+
 ## FAQ
 
 ### Is Takayama worth visiting in winter?

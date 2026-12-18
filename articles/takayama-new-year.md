@@ -68,6 +68,8 @@ Travelling in January? See [Takayama in January](takayama-in-january.html) for t
 
 Travelling in December? See [Takayama in December](takayama-in-december.html) for the weather, the illumination and the year-end closures.
 
+For other winter closures around Gifu, see [What's closed in Gifu in winter](whats-closed-in-gifu-in-winter.html).
+
 ## FAQ
 
 ### Is Takayama Jinya open on New Year's Day?

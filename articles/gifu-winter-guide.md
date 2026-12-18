@@ -115,6 +115,8 @@ Not skiing? See [snow day trips from Nagoya for non-skiers](snow-day-trip-from-n
 
 How cold or wet will it be? See [Takayama weather by month](takayama-weather-by-month.html) for the official averages.
 
+Checking what's closed before you go? See [What's closed in Gifu in winter](whats-closed-in-gifu-in-winter.html).
+
 ## FAQ
 
 ### When is the Shirakawa-go light-up in 2027?

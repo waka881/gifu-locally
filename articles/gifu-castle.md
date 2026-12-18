@@ -64,6 +64,8 @@ How hot or cold is it? See [Gifu City weather by month](gifu-weather-by-month.ht
 
 Getting here from Kansai: [Osaka or Kyoto to Gifu City](osaka-kyoto-to-gifu-city.html).
 
+For other winter closures across the prefecture, see [What's closed in Gifu in winter](whats-closed-in-gifu-in-winter.html).
+
 ## FAQ
 
 ### When will Gifu Castle reopen?

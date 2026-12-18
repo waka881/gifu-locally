@@ -3,7 +3,7 @@ title: "Nagaragawa Onsen Guide: Gifu City's Riverside Hot Spring, Ukai Packages 
 description: "Nagaragawa Onsen in Gifu City: an iron-rich spring whose water turns copper-colored, riverside inns by the cormorant fishing boats, ukai stay packages (May 11 – October 15), and the bus from JR Gifu to the Ukaiya stop."
 summary: Nagaragawa Onsen is Gifu City's hot-spring area on the Nagara River, about 20 minutes by bus from JR Gifu Station to the Ukaiya stop and then a 3-minute walk; its iron-rich water turns a cloudy copper color in the air, its riverside inns sit next to the cormorant fishing boats, and from May 11 to October 15 many of them sell "ukai packs" that combine a night's stay and meals with a viewing-boat ticket.
 status: 公開
-facts_checked: 2026-12-16
+facts_checked: 2026-12-19
 cta: https://www.klook.com/en-US/destination/c6370-gifu/3-hotel/|Stay at Nagaragawa Onsen|Riverside onsen inns and hotels by the Nagara River. Compare Gifu stays for your dates on Klook.|See stays
 image: Nagara River and Mount Ibuki from Gifu Castle.jpg
 image_alt: The Nagara River winding through Gifu City, seen from Gifu Castle
@@ -81,6 +81,20 @@ The Gifu Prefecture tourism site lists these properties around the onsen ([kanko
 
 The cooperative describes its members as ranging from traditional ryokan with mostly tatami rooms to larger hotels with Western-style twin rooms ([nagaragawa.org](https://nagaragawa.org/en/stay), as of December 2026). Ryokan rates often include dinner and breakfast, so compare them with room-only hotels on a per-person basis. For a side-by-side look at the station area and the onsen, see [where to stay in Gifu City](where-to-stay-gifu-city.html).
 
+## Can you bathe at Nagaragawa Onsen without staying?
+
+Yes, at set hours. The Gifu Convention & Visitors Bureau lists day-use bathing at five inns ([Gifu CVB](https://www.gifucvb.or.jp/sightseeing/detail_kankou.php?eid=00059), as of December 2026):
+
+| Inn | Day-use hours | Time limit |
+|---|---|---|
+| Gifu Grand Hotel | 6:00–10:00 and 13:30–17:00 | Not stated |
+| Juhachiro | 14:00–20:00 | 90 minutes |
+| Hotel Park | 13:00–20:00 | 1 hour |
+| Ukai no Ie Sugiyama | 11:30–14:30 | 1 hour |
+| Ishikin | 12:00–14:30 | 1 hour |
+
+Fees are on each inn's own website, and day-use bathing can be unavailable on closed days or busy days (same source), so check before you go.
+
 ## Is it worth staying outside the ukai season?
 
 Yes, if you want a quiet onsen night close to the sights. From the onsen area you can walk to the Kawaramachi old merchant district and take the ropeway up Mt. Kinka from Gifu Park, which fills a day in [Gifu City in one day](gifu-city-one-day.html). The Gifu Castle keep itself is closed for renovation until a planned reopening in November 2027 ([Gifu CVB](https://www.gifucvb.or.jp/sightseeing/gifu-castle.php), as of December 2026), so check our [Gifu Castle guide](gifu-castle.html) before planning around it. In winter, the inns' food (ayu and local herbal cooking are both named on the prefecture page) and the bath are the main draw rather than the river.
@@ -110,4 +124,4 @@ Yes. The viewing boats leave from beside Nagara Bridge in the middle of the onse
 
 ### Can I use the baths without staying overnight?
 
-Some inns offer day-use bathing to non-guests at set hours, according to the Gifu Convention & Visitors Bureau. Hours and prices differ by inn, so check with the inn before you go.
+Yes. The Gifu Convention & Visitors Bureau lists day-use bathing at five inns, including Juhachiro (14:00–20:00, 90 minutes) and Hotel Park (13:00–20:00, 1 hour). Fees are on each inn's website, and it can be unavailable on busy days.
