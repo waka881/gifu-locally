@@ -65,6 +65,8 @@ Bus times and fares are in [Takayama to Hirayu Onsen](takayama-to-hirayu-onsen.h
 
 Getting there from Nagoya: see [Nagoya to Okuhida Onsen and the Shinhotaka Ropeway](nagoya-to-okuhida-onsen.html).
 
+Okuhida is in Takayama City, so its accommodation tax applies; see [Takayama accommodation tax](takayama-accommodation-tax.html).
+
 ## FAQ
 
 ### What are the five Okuhida hot spring villages?

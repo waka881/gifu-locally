@@ -122,6 +122,8 @@ Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-ta
 
 Planning Kamikochi too? See [where to stay for Kamikochi](where-to-stay-for-kamikochi.html).
 
+Budgeting? See [Takayama accommodation tax](takayama-accommodation-tax.html) for the ¥100–¥300 per night charge.
+
 ## FAQ
 
 ### Is it better to stay near Takayama Station or in the old town?

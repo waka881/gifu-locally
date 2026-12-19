@@ -80,6 +80,8 @@ Travelling in January? See [Takayama in January](takayama-in-january.html) for t
 
 Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-takayama.html) for a month-by-month table of weather and festivals.
 
+Budgeting your nights? See [Takayama accommodation tax](takayama-accommodation-tax.html).
+
 ## FAQ
 
 ### Is one day enough for Takayama?
