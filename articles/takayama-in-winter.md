@@ -110,6 +110,8 @@ For Hida Furukawa's candlelit pilgrimage on January 15, see [Sanmairi](sanmairi-
 
 See also [What's closed in Gifu in winter](whats-closed-in-gifu-in-winter.html) for castle, ropeway and New Year dates.
 
+For indoor options on a snowy day, see [Takayama on a rainy or snowy day](takayama-rainy-day.html).
+
 ## FAQ
 
 ### Is Takayama worth visiting in winter?

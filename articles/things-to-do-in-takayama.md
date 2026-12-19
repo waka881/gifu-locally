@@ -97,6 +97,8 @@ Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-ta
 
 Want to book ahead? See [Takayama tours and tickets](takayama-tours-and-tickets.html) for guided tours and bus passes compared.
 
+Rain or snow in the forecast? See [Takayama on a rainy day](takayama-rainy-day.html) for indoor sights and hours.
+
 ## FAQ
 
 ### What is Takayama best known for?

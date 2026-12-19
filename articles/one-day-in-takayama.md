@@ -63,6 +63,8 @@ Time for one more museum? The [Kusakabe Folk Museum](kusakabe-folk-museum.html) 
 
 Prefer a guide? [Takayama tours and tickets](takayama-tours-and-tickets.html) compares the walking tours and day tours.
 
+If it rains, swap in the indoor sights from [Takayama on a rainy day](takayama-rainy-day.html).
+
 ## FAQ
 
 ### Is one day enough for Takayama?
