@@ -3,7 +3,7 @@ title: "Shirakawa-go Light-Up 2027: Dates, Reservations and How to Get There"
 description: "Shirakawa-go winter light-up 2027 runs Jan 11, 17, 24 and 31. Reservation rules, Nohi Bus tours from Takayama, and routes from Nagoya."
 summary: The 41st Shirakawa-go Light-Up takes place on January 11, 17, 24 and 31, 2027, lit 5:30–7:30 pm, and you must reserve in advance. You can book a Nohi Bus light-up tour from Takayama (from 13,000 yen), a lottery-allocated inn stay, or a parking slot, and the observation deck needs a pre-booked ticket.
 status: 公開
-facts_checked: 2026-11-15
+facts_checked: 2026-12-21
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Stay in Takayama for the light-up|The Nohi Bus light-up tours leave from the Takayama Nohi Bus Center next to JR Takayama Station. Compare hotels nearby on Klook.|See stays
 image: Shirakawa Go (198622037).jpeg
 image_alt: Lit-up gassho-style houses in Shirakawa-go on a snowy night
@@ -36,7 +36,7 @@ For the 2027 (41st) event, Gifu Prefecture's tourism site confirms the same rule
 
 For the 2026 (40th) event, the organisers said the light-up was "strictly reservation-based (entry ticket required)." Arriving the same day without a reservation was not allowed, whether by route bus, private car, rental car, taxi or chartered bus ([2026 notice, published July 1, 2025](https://shirakawa-go.gr.jp/datas/files/2025/06/27/1dde4eb133e0d6ab4d776ad54ec807c1961b7b14.pdf)). The village also described the 2026 event as run on a "complete advance reservation system" with tickets ([Shirakawa village, last updated July 3, 2025](https://www.vill.shirakawa.lg.jp/2768.htm)).
 
-Expect the same approach in 2027, but check the [2027 overview](https://shirakawa-go.gr.jp/en/events/142/) to confirm the exact wording.
+The 2027 event follows the same rule: it is fully advance-reservation only, with no same-day entry ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_1287.html), as of December 2026). Details are on the [2027 overview](https://shirakawa-go.gr.jp/en/events/142/).
 
 ## Four ways to get a spot in 2027
 
@@ -159,7 +159,7 @@ It takes place on January 11 (a national holiday), 17, 24 and 31, 2027, with lig
 
 ### Can I go to the light-up without a reservation?
 
-Probably not. For 2026, the organisers didn't allow same-day entry without a reservation by any form of transport ([2026 notice](https://shirakawa-go.gr.jp/datas/files/2025/06/27/1dde4eb133e0d6ab4d776ad54ec807c1961b7b14.pdf)). Check the [2027 overview](https://shirakawa-go.gr.jp/en/events/142/) for this year's rules.
+No. The 2027 event is fully advance-reservation only, with no same-day entry ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_1287.html), as of December 2026). In 2026, the organisers didn't allow same-day entry without a reservation by any form of transport ([2026 notice](https://shirakawa-go.gr.jp/datas/files/2025/06/27/1dde4eb133e0d6ab4d776ad54ec807c1961b7b14.pdf)). Book through the [2027 overview](https://shirakawa-go.gr.jp/en/events/142/).
 
 ### How do I get an observation deck ticket?
 

@@ -125,4 +125,4 @@ January 11, 17, 24 and 31, 2027 ([Shirakawa-go Tourist Association](https://shir
 Only on light-up evenings or if you stay overnight. On other nights, day visitors are not admitted to the village after dark ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/events/106/)).
 
 ---
-*Dates, prices and bus schedules change. Check official sources before you go. Facts last checked: 2026-11-13.*
+*Dates, prices and bus schedules change. Check official sources before you go. Facts last checked: 2026-12-21.*
