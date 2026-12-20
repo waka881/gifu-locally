@@ -95,6 +95,8 @@ Coming from Toyama or Takaoka instead? See [Shirakawa-go from Toyama or Takaoka]
 
 Continuing to Takayama instead of returning? See [Kanazawa to Takayama](kanazawa-to-takayama.html).
 
+Weighing the Kanazawa tour against others? See [Shirakawa-go tours compared](shirakawa-go-tours-compared.html).
+
 ## FAQ
 
 ### How long is the bus from Kanazawa to Shirakawa-go?

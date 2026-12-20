@@ -54,6 +54,8 @@ Both the bus and the tour start near JR Takayama Station, so a hotel near the st
 
 For other tours and passes from Takayama, see [Takayama tours and tickets](takayama-tours-and-tickets.html).
 
+See every tour side by side, from Nagoya, Takayama and Kanazawa: [Shirakawa-go tours compared](shirakawa-go-tours-compared.html).
+
 ## FAQ
 
 ### Is a Shirakawa-go tour from Takayama worth it?

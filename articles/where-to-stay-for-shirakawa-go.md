@@ -3,7 +3,7 @@ title: "Where to Stay for Shirakawa-go: Takayama, Kanazawa or a Night in the Vil
 description: "Choosing a base for Shirakawa-go? Compare Takayama (about 50 minutes by bus, first bus 7:20), Kanazawa (about 1 hour 15 minutes, first bus 8:10) and staying in the village itself (41 places listed by the Tourist Association), with bus fares, times and who each suits."
 summary: For most travellers the best base for Shirakawa-go is Takayama, about 50 minutes away by bus (¥2,900 one way) with the first bus at 7:20, arriving 8:10; choose Kanazawa if you want a bigger city or are coming on the Hokuriku Shinkansen (about 1 hour 15 minutes by bus, first bus 8:10 arriving 9:25), and stay in the village itself (41 places listed by the Shirakawa-go Tourist Association) if you want to see it early and in the evening.
 status: 公開
-facts_checked: 2026-11-12
+facts_checked: 2026-12-20
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Base yourself in Takayama|The Shirakawa-go buses leave from the bus center next to JR Takayama Station. Compare hotels nearby on Klook.|See stays
 image: View of houses near Ogimachi Bus Stop from Deaibashi Bridge.JPG
 image_alt: Gassho-zukuri houses near the Ogimachi bus stop in Shirakawa-go, seen from Deai Bridge
@@ -26,17 +26,17 @@ Shirakawa-go is a small village, so most visitors sleep in Takayama or Kanazawa 
 | Places to stay | Hotels near the station, ryokan | City hotels | 41 listed, including gassho farmhouse inns |
 | Best for | Pairing with Takayama's old town and morning markets | A bigger city, Kenrokuen garden | Early mornings and evenings in the village |
 
-*Sources: [Nohi Bus, Shirakawa-go line](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), timetable valid through November 30, 2026; [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/stay/); [JR Central](https://global.jr-central.co.jp/en/goldenroute/area/hida-takayama/); [JR West](https://www.westjr.co.jp/global/en/shinkansen/hokuriku-shinkansen/), as of November 2026.*
+*Sources: [Nohi Bus, Shirakawa-go line](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), December 2026 timetable; [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/stay/); [JR Central](https://global.jr-central.co.jp/en/goldenroute/area/hida-takayama/); [JR West](https://www.westjr.co.jp/global/en/shinkansen/hokuriku-shinkansen/), as of November 2026.*
 
 ## Why is Takayama the easiest base?
 
-It is the closest town with plenty of hotels. Buses from the Takayama Bus Terminal, next to JR Takayama Station, reach Shirakawa-go in about 50 minutes, starting at 7:20 and arriving at 8:10, and the last bus back from Shirakawa-go leaves at 17:30 ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026). Most departures need a reserved seat. Staying in Takayama also lets you see its morning markets, which close at noon. See [Takayama to Shirakawa-go](takayama-to-shirakawa-go.html) for every bus and [where to stay in Takayama](where-to-stay-takayama.html) for areas.
+It is the closest town with plenty of hotels. Buses from the Takayama Bus Terminal, next to JR Takayama Station, reach Shirakawa-go in about 50 minutes, starting at 7:20 and arriving at 8:10, and the last bus back from Shirakawa-go leaves at 17:30 ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of December 2026). Most departures need a reserved seat. Staying in Takayama also lets you see its morning markets, which close at noon. See [Takayama to Shirakawa-go](takayama-to-shirakawa-go.html) for every bus and [where to stay in Takayama](where-to-stay-takayama.html) for areas.
 
 [[cta|https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Hotels near JR Takayama Station|A short walk to the Shirakawa-go buses. Compare prices on Klook.|See stays]]
 
 ## When is Kanazawa the better base?
 
-When you arrive from Tokyo on the Hokuriku Shinkansen or want a bigger city. The first bus from Kanazawa Station leaves at 8:10 and reaches Shirakawa-go at 9:25, and the last bus back leaves the village at 17:30, arriving in Kanazawa at 18:45. Nohi Bus lists nine buses a day from Kanazawa Station, five of which end at Shirakawa-go ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026). See [Shirakawa-go from Kanazawa](shirakawa-go-from-kanazawa.html) and [Takayama or Kanazawa](takayama-or-kanazawa.html).
+When you arrive from Tokyo on the Hokuriku Shinkansen or want a bigger city. The first bus from Kanazawa Station leaves at 8:10 and reaches Shirakawa-go at 9:25, and the last bus back leaves the village at 17:30, arriving in Kanazawa at 18:45. Nohi Bus lists nine buses a day from Kanazawa Station, five of which end at Shirakawa-go ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of December 2026). See [Shirakawa-go from Kanazawa](shirakawa-go-from-kanazawa.html) and [Takayama or Kanazawa](takayama-or-kanazawa.html).
 
 [[cta|https://www.klook.com/en-US/destination/c445-kanazawa/3-hotel/|Hotels in Kanazawa|The Shirakawa-go buses leave from Kanazawa Station. Compare prices on Klook.|See stays]]
 
@@ -56,7 +56,7 @@ Yes, and many people do. The same bus line runs Takayama–Shirakawa-go–Kanaza
 
 ### Is it better to stay in Takayama or Kanazawa for Shirakawa-go?
 
-Takayama is closer (about 50 minutes by bus, versus about 1 hour 15 minutes from Kanazawa) and its first bus arrives earlier, at 8:10 ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026). Kanazawa suits travellers arriving by Hokuriku Shinkansen.
+Takayama is closer (about 50 minutes by bus, versus about 1 hour 15 minutes from Kanazawa) and its first bus arrives earlier, at 8:10 ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of December 2026). Kanazawa suits travellers arriving by Hokuriku Shinkansen.
 
 ### Can you stay overnight in Shirakawa-go?
 
@@ -64,7 +64,7 @@ Yes. The Shirakawa-go Tourist Association lists 41 places to stay, including gas
 
 ### What time is the last bus from Shirakawa-go?
 
-17:30 to both Takayama (arriving 18:35) and Kanazawa (arriving 18:45), on the timetable valid through November 30, 2026 ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)). Check the new timetable from December 1.
+17:30 to both Takayama (arriving 18:35) and Kanazawa (arriving 18:45), on the December 2026 timetable ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/)). Check the new timetable from December 1.
 
 ### How much is the bus to Shirakawa-go?
 
