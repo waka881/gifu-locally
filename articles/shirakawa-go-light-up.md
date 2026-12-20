@@ -32,6 +32,8 @@ The association published the schedule on July 1, 2026, and an event overview on
 
 ## The key rule: reservation-only, no walk-ins
 
+For the 2027 (41st) event, Gifu Prefecture's tourism site confirms the same rule: the light-up is fully advance-reservation only, and you can't take part by turning up on the day ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_1287.html), as of December 2026).
+
 For the 2026 (40th) event, the organisers said the light-up was "strictly reservation-based (entry ticket required)." Arriving the same day without a reservation was not allowed, whether by route bus, private car, rental car, taxi or chartered bus ([2026 notice, published July 1, 2025](https://shirakawa-go.gr.jp/datas/files/2025/06/27/1dde4eb133e0d6ab4d776ad54ec807c1961b7b14.pdf)). The village also described the 2026 event as run on a "complete advance reservation system" with tickets ([Shirakawa village, last updated July 3, 2025](https://www.vill.shirakawa.lg.jp/2768.htm)).
 
 Expect the same approach in 2027, but check the [2027 overview](https://shirakawa-go.gr.jp/en/events/142/) to confirm the exact wording.

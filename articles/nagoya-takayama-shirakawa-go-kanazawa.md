@@ -62,7 +62,7 @@ Travelling light makes every bus leg easier. If you are starting in Nagoya, you 
 
 Yes, but plan for delays. Nohi Bus warns that in winter, delays of two hours or more can occur, because of traffic waiting for parking at Shirakawa-go, heavy snow or expressway closures ([Nohi Bus](https://www.nouhibus.co.jp/route_bus/shirakawago_en/), as of November 2026). Don't book a tight onward train or flight from Kanazawa on the same day.
 
-The Shirakawa-go light-up on January 11, 17, 24 and 31, 2027 is the busiest time, and the 2026 event was reservation-only. See our [light-up guide](shirakawa-go-light-up.html) and [best time to visit Shirakawa-go](best-time-to-visit-shirakawa-go.html).
+The Shirakawa-go light-up on January 11, 17, 24 and 31, 2027 is the busiest time, and it is fully advance-reservation only, with no same-day entry ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_1287.html), as of December 2026). See our [light-up guide](shirakawa-go-light-up.html) and [best time to visit Shirakawa-go](best-time-to-visit-shirakawa-go.html).
 
 ## A sample 2–3 day plan
 
