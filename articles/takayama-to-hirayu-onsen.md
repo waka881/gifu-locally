@@ -49,6 +49,8 @@ Either, but the last bus back is early. With the last departure from Hirayu at 1
 
 Starting in Nagoya? See [Nagoya to Okuhida Onsen](nagoya-to-okuhida-onsen.html) for the whole trip.
 
+Coming from Nagano or Matsumoto? See [Nagano to Takayama](nagano-to-takayama.html); the bus stops at Hirayu Onsen on the way.
+
 ## FAQ
 
 ### How much is the bus from Takayama to Hirayu Onsen?

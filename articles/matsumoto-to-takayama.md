@@ -91,6 +91,8 @@ The bus arrives at the Takayama Bus Terminal next to JR Takayama Station, so a h
 
 Going on to Shirakawa-go? See [Matsumoto to Shirakawa-go](matsumoto-to-shirakawa-go.html) for connections in Takayama.
 
+Starting from Nagano? See [Nagano to Takayama](nagano-to-takayama.html) for the train to Matsumoto and the Toyama alternative.
+
 ## FAQ
 
 ### How long is the bus from Matsumoto to Takayama?

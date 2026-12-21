@@ -72,6 +72,8 @@ Going straight to Shirakawa-go instead? See [Tokyo to Shirakawa-go](tokyo-to-shi
 
 Stopping at a hot spring on the way? See [Tokyo to Gero Onsen](tokyo-to-gero-onsen.html); Gero is on the Hida line between Nagoya and Takayama.
 
+Stopping in Nagano on the way? See [Nagano to Takayama](nagano-to-takayama.html) for the routes via Matsumoto and Toyama.
+
 ## FAQ
 
 ### How long does it take from Tokyo to Takayama?

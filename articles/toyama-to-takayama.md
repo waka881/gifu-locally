@@ -74,6 +74,8 @@ Going on into the mountains? The [Tateyama Kurobe Alpine Route](tateyama-kurobe-
 
 Want to stop at Shirakawa-go on the way? See [Shirakawa-go from Toyama or Takaoka](shirakawa-go-from-toyama-takaoka.html).
 
+Coming from Nagano? See [Nagano to Takayama](nagano-to-takayama.html) to compare this route with the bus via Matsumoto.
+
 ## FAQ
 
 ### How long does it take from Toyama to Takayama?

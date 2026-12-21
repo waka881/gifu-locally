@@ -3,7 +3,7 @@ title: "Gero Onsen Gassho Village: Tickets, Hours, Getting There and Is It Worth
 description: "Gero Onsen Gassho Village (Gassho-mura) is an open-air museum of 10 thatched gassho-style farmhouses, several moved from Shirakawa-go, about 20 minutes on foot or 6 minutes by bus from JR Gero Station. Admission ¥800, hours 8:30–17:00, what's inside and how it compares with Shirakawa-go."
 summary: Gero Onsen Gassho Village is an open-air museum of 10 thatched gassho-style farmhouses moved from Shirakawa-go and other areas, open every day 8:30–17:00 (last entry 16:30) for ¥800 per adult and ¥400 for elementary and junior high students; it is about 20 minutes on foot or 6 minutes by Nohi Bus from JR Gero Station, so it fits into a Gero Onsen stay if you won't reach Shirakawa-go itself.
 status: 公開
-facts_checked: 2026-11-13
+facts_checked: 2026-12-21
 cta: https://www.klook.com/en-US/destination/p60271486-gero-onsen/3-hotel/|Stay a night in Gero Onsen|Pair the Gassho Village with an onsen ryokan by the Hida River. Compare prices on Klook.|See stays
 image: Gero Onsen Gassho-mura 1.jpg
 image_alt: Thatched gassho-style farmhouses at Gero Onsen Gassho Village
@@ -27,11 +27,11 @@ Gero Onsen is best known for its hot springs, but on the hill above town is a sm
 | From JR Gero Station | About 20 min on foot, or about 6 min by Nohi Bus to "Gassho-mura" |
 | Parking | 200 spaces, free |
 
-*Sources: [Gero Onsen Gassho Village](https://www.gero-gassho.jp/lg_en/); [Gero Onsen Tourism Association](https://www.gero-spa.com/spot/detail_12.html), as of November 2026.*
+*Sources: [Gero Onsen Gassho Village](https://www.gero-gassho.jp/lg_en/); [Gero Onsen Tourism Association](https://www.gero-spa.com/spot/detail_12.html), as of December 2026.*
 
 ## What can you see at the Gassho Village?
 
-Ten gassho-zukuri farmhouses moved from places such as Shirakawa-go. The highlight is the Former Oto Family House, a nationally designated Important Tangible Folk Cultural Property, where you can see how people used to live. The site also has the Iwasaki House folk museum, craft workshops such as ceramics and patterned washi paper, a restaurant serving Hida cuisine, and a hilltop forest of cherry and maple trees ([Gero Onsen Gassho Village](https://www.gero-gassho.jp/lg_en/); [Gero Onsen Tourism Association](https://www.gero-spa.com/spot/detail_12.html), as of November 2026).
+Ten gassho-zukuri farmhouses moved from places such as Shirakawa-go. The highlight is the Former Oto Family House, a nationally designated Important Tangible Folk Cultural Property, where you can see how people used to live. The site also has the Iwasaki House folk museum, craft workshops such as ceramics and patterned washi paper, a restaurant serving Hida cuisine, and a hilltop forest of cherry and maple trees ([Gero Onsen Gassho Village](https://www.gero-gassho.jp/lg_en/); [Gero Onsen Tourism Association](https://www.gero-spa.com/spot/detail_12.html), as of December 2026).
 
 ## How do you get there from Gero Station?
 
@@ -55,7 +55,7 @@ The village is also listed as a venue of the February [Ta-no-Kami Festival](gero
 
 ### How much is Gero Onsen Gassho Village?
 
-¥800 for adults and ¥400 for elementary and junior high students ([Gero Onsen Gassho Village](https://www.gero-gassho.jp/lg_en/), as of November 2026).
+¥800 for adults and ¥400 for elementary and junior high students ([Gero Onsen Gassho Village](https://www.gero-gassho.jp/lg_en/), as of December 2026).
 
 ### What are the opening hours?
 
