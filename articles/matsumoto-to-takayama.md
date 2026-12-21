@@ -93,6 +93,8 @@ Going on to Shirakawa-go? See [Matsumoto to Shirakawa-go](matsumoto-to-shirakawa
 
 Starting from Nagano? See [Nagano to Takayama](nagano-to-takayama.html) for the train to Matsumoto and the Toyama alternative.
 
+Coming from Hakuba? See [Hakuba to Takayama](hakuba-to-takayama.html) for getting to Matsumoto first.
+
 ## FAQ
 
 ### How long is the bus from Matsumoto to Takayama?

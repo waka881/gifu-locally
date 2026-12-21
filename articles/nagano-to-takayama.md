@@ -76,6 +76,8 @@ Both routes end by JR Takayama Station: the Matsumoto bus at the Takayama Bus Te
 
 **Before you go:** you'll rely on your phone for bus bookings, timetables and maps on this trip. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Coming from a ski trip in Hakuba? See [Hakuba to Takayama](hakuba-to-takayama.html) for the Oito Line and Nagano connections.
+
 ## FAQ
 
 ### Is there a direct bus or train from Nagano to Takayama?

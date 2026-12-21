@@ -81,6 +81,8 @@ For the snow huts lit up at Hakusan Shrine every February 1–10, see the [Nakao
 
 For winter bus times, see [Takayama to Hirayu Onsen](takayama-to-hirayu-onsen.html).
 
+Coming from Hakuba? See [Hakuba to Takayama](hakuba-to-takayama.html); the Matsumoto bus stops at Hirayu Onsen.
+
 ## FAQ
 
 ### When are the Okuhida ice illuminations in 2026–27?

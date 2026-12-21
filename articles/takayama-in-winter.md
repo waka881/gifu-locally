@@ -112,6 +112,8 @@ See also [What's closed in Gifu in winter](whats-closed-in-gifu-in-winter.html) 
 
 For indoor options on a snowy day, see [Takayama on a rainy or snowy day](takayama-rainy-day.html).
 
+Skiing in Hakuba first? See [Hakuba to Takayama](hakuba-to-takayama.html) for the route over the Alps.
+
 ## FAQ
 
 ### Is Takayama worth visiting in winter?

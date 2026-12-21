@@ -3,7 +3,7 @@ title: "Kusakabe Folk Museum in Takayama: Tickets, Hours and What to See"
 description: "The Kusakabe Folk Museum (Kusakabe Mingeikan) is a merchant house in Takayama rebuilt in 1879 and designated a National Important Cultural Property in 1966. Admission ¥1,000, opening hours (its English and Japanese pages differ), closed days and what to look for inside."
 summary: The Kusakabe Folk Museum is a Takayama merchant house rebuilt in 1879 after the great fire of 1875 and designated a National Important Cultural Property in 1966, about five minutes on foot from the old town; admission is ¥1,000 for adults, ¥500 for high school students and ¥300 for elementary and junior high students, and because the museum's Japanese page lists 10:00–16:00 with Tuesdays closed while its English page lists longer hours, plan to visit between 10:00 and 16:00 on a day other than Tuesday.
 status: 公開
-facts_checked: 2026-11-14
+facts_checked: 2026-12-22
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Stay in Takayama|Give yourself time for the old town's museums, sake breweries and a morning market. Compare hotels near JR Takayama Station on Klook.|See stays
 image: 260123 Kusakabe House Takayama Gifu pref Japan10s3.jpg
 image_alt: The Kusakabe House, a merchant house in Takayama
@@ -37,7 +37,7 @@ The current building was rebuilt in 1879, after the house burned in the great fi
 
 ## When is it open?
 
-The museum's two pages disagree. The Japanese page lists 10:00–16:00, closed every Tuesday (the next day if Tuesday is a public holiday); the English page lists 9:00–16:30 from March to November and 9:00–16:00 from December to February, closed on Tuesdays only in winter (same sources, as of November 2026). To be safe, go between 10:00 and 16:00 and avoid Tuesdays.
+The museum's two pages disagree. The Japanese page lists 10:00–16:00, closed every Tuesday (the next day if Tuesday is a public holiday); the English page lists 9:00–16:30 from March to November and 9:00–16:00 from December to February, closed on Tuesdays only in winter (same sources, as of November 2026). The English page also says the museum is open over the year-end and New Year holidays ([Kusakabe Folk Museum](https://kusakabe-mingeikan.com/eng_tour.html), rechecked December 2026). To be safe, go between 10:00 and 16:00 and avoid Tuesdays.
 
 ## How does it fit into a day in Takayama?
 
