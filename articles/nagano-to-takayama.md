@@ -78,6 +78,8 @@ Both routes end by JR Takayama Station: the Matsumoto bus at the Takayama Bus Te
 
 Coming from a ski trip in Hakuba? See [Hakuba to Takayama](hakuba-to-takayama.html) for the Oito Line and Nagano connections.
 
+Travelling between April and November? You can also cross via Kamikochi: see [Kamikochi from Matsumoto](kamikochi-from-matsumoto.html).
+
 ## FAQ
 
 ### Is there a direct bus or train from Nagano to Takayama?

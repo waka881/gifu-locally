@@ -51,6 +51,8 @@ For other summer trips from Takayama, see [Takayama in summer](takayama-in-summe
 
 Coming from Nagoya? See [Kamikochi from Nagoya](kamikochi-from-nagoya.html).
 
+Arriving from Matsumoto? See [Kamikochi from Matsumoto](kamikochi-from-matsumoto.html) for the reserved Alpico buses.
+
 ## FAQ
 
 ### Is it better to stay in Kamikochi or Takayama?

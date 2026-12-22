@@ -111,6 +111,8 @@ Thinking of staying closer? Compare the valley, Hirayu Onsen and Takayama in [wh
 
 Starting in Nagoya? See [Kamikochi from Nagoya](kamikochi-from-nagoya.html) for the day tour and train routes.
 
+Starting on the Nagano side? See [Kamikochi from Matsumoto](kamikochi-from-matsumoto.html) for the Alpico train and bus, and the crossing to Takayama.
+
 ## FAQ
 
 ### How long does it take from Takayama to Kamikochi?

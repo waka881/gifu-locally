@@ -95,6 +95,8 @@ Starting from Nagano? See [Nagano to Takayama](nagano-to-takayama.html) for the 
 
 Coming from Hakuba? See [Hakuba to Takayama](hakuba-to-takayama.html) for getting to Matsumoto first.
 
+Want to see Kamikochi on the way? See [Kamikochi from Matsumoto](kamikochi-from-matsumoto.html) for crossing via Kamikochi in season.
+
 ## FAQ
 
 ### How long is the bus from Matsumoto to Takayama?
