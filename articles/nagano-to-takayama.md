@@ -80,6 +80,8 @@ Coming from a ski trip in Hakuba? See [Hakuba to Takayama](hakuba-to-takayama.ht
 
 Travelling between April and November? You can also cross via Kamikochi: see [Kamikochi from Matsumoto](kamikochi-from-matsumoto.html).
 
+Heading straight for the thatched village? See [Nagano to Shirakawa-go](nagano-to-shirakawa-go.html) for the Toyama and Kanazawa buses.
+
 ## FAQ
 
 ### Is there a direct bus or train from Nagano to Takayama?

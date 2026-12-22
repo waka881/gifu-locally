@@ -70,6 +70,8 @@ From Shirakawa-go, buses continue to Kanazawa for ¥2,900 and to Toyama for ¥2,
 
 **Before you go:** you'll rely on your phone for two bus bookings and the change in Takayama. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Starting in Nagano? See [Nagano to Shirakawa-go](nagano-to-shirakawa-go.html); the Shinkansen via Toyama is often quicker.
+
 ## FAQ
 
 ### Is there a direct bus from Matsumoto to Shirakawa-go?

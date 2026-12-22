@@ -59,6 +59,8 @@ Coming via Toyama or Takaoka? See [Shirakawa-go from Toyama or Takaoka](shirakaw
 
 Travelling via Matsumoto? See [Matsumoto to Shirakawa-go](matsumoto-to-shirakawa-go.html) for the bus across the Alps.
 
+Stopping in Nagano on the way? See [Nagano to Shirakawa-go](nagano-to-shirakawa-go.html).
+
 ## FAQ
 
 ### How long does it take from Tokyo to Shirakawa-go?
