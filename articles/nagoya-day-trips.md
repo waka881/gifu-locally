@@ -149,6 +149,8 @@ For samurai history, see [Sekigahara Battlefield](sekigahara-battlefield.html): 
 
 Scenery from the water: the [Ena Gorge cruise](ena-gorge-cruise.html) runs year-round, with a Tuesday closure in winter.
 
+Considering Gifu City? See [Is Gifu City worth visiting?](is-gifu-city-worth-visiting.html) for the best season and what's closed.
+
 ## FAQ
 
 ### What is a good first day trip from Nagoya to Gifu?

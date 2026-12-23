@@ -48,7 +48,7 @@ The Okuhida tourism association gives about 3 hours 30 minutes from Nagoya by tr
 
 ## Is a bus pass worth it?
 
-If you plan to ride the Shinhotaka Ropeway, the Okuhida Marugoto Value Ticket bundles unlimited Nohi buses between Takayama and the ropeway with a ropeway ticket for ¥7,700 (2 days) or ¥8,200 (3 days), sold until March 31, 2027 ([Nohi Bus](https://www.nouhibus.co.jp/other/kamikochi-shinhotaka-en/)). See the [Okuhida bus pass guide](okuhida-bus-pass.html) to check whether it saves money for your plan.
+If you plan to ride the Shinhotaka Ropeway, the Okuhida Marugoto Value Ticket bundles unlimited Nohi buses between Takayama and the ropeway with a ropeway ticket for ¥7,700 (2 days) or ¥8,200 (3 days), sold until March 31, 2027 ([Nohi Bus](https://www.nouhibus.co.jp/marugoto_value_ticket_en/), as of December 2026). See the [Okuhida bus pass guide](okuhida-bus-pass.html) to check whether it saves money for your plan.
 
 [[cta|https://www.klook.com/en-US/activity/21617-okuhida-kamikochi-bus-tickets-shinhotaka-ropeway-nagoya/|Okuhida bus + ropeway pass on Klook|2- or 3-day Nohi Bus pass from Takayama with a Shinhotaka Ropeway ticket. Check price and conditions.|See pass]]
 

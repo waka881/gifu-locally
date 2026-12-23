@@ -66,6 +66,8 @@ Getting here from Kansai: [Osaka or Kyoto to Gifu City](osaka-kyoto-to-gifu-city
 
 For other winter closures across the prefecture, see [What's closed in Gifu in winter](whats-closed-in-gifu-in-winter.html).
 
+Weighing up a Gifu City trip? See [Is Gifu City worth visiting?](is-gifu-city-worth-visiting.html).
+
 ## FAQ
 
 ### When will Gifu Castle reopen?

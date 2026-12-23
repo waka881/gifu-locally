@@ -139,6 +139,8 @@ Coming from Kansai? See [Osaka or Kyoto to Gifu City](osaka-kyoto-to-gifu-city.h
 
 For more on the water, the bus to the Ukaiya stop and the inns' ukai packs, see our [Nagaragawa Onsen guide](nagaragawa-onsen.html).
 
+Not sure Gifu City fits your trip? See [Is Gifu City worth visiting?](is-gifu-city-worth-visiting.html).
+
 ## FAQ
 
 ### Should I stay near Gifu Station or at Nagaragawa Onsen?

@@ -3,7 +3,7 @@ title: "Okuhida Marugoto Value Ticket: Is the Takayama–Shinhotaka Bus Pass Wor
 description: "Nohi Bus passes for Okuhida and the Shinhotaka Ropeway compared: the Okuhida Marugoto Value Ticket (¥7,700, 2 days), the Kamikochi version, the Takayama & Shin-Hotaka 2-Day Open Ticket, and what the same trip costs on single tickets."
 summary: If you are riding the Shinhotaka Ropeway from Takayama, the Okuhida Marugoto Value Ticket (¥7,700 for 2 days or ¥8,200 for 3 days, sold until March 31, 2027) bundles unlimited Nohi buses between Takayama and the Shinhotaka Ropeway with a ropeway ticket (confirm it is a round trip), against ¥8,200 for a bus round trip (¥2,200 each way) and a ropeway round trip (¥3,800) bought separately, and it lets you stop at the Okuhida hot springs on the way. The Kamikochi version, which adds the Hirayu–Kamikochi bus, was only sold in the Kamikochi season (April 17–November 15, 2026), so from November 16 only the Okuhida ticket is on sale.
 status: 公開
-facts_checked: 2026-11-15
+facts_checked: 2026-12-24
 cta: https://www.klook.com/en-US/activity/21617-okuhida-kamikochi-bus-tickets-shinhotaka-ropeway-nagoya/|Buy the Okuhida bus + ropeway pass online|2- or 3-day Nohi Bus pass from Takayama with a Shinhotaka Ropeway ticket, as a mobile ticket. Check price and conditions on Klook.|See pass
 image: Shinhotaka Ropeway 003.jpg
 image_alt: View of the Northern Alps from the Shinhotaka Ropeway
@@ -23,7 +23,7 @@ Nohi Bus, which runs the buses from Takayama into the Okuhida hot spring area, s
 | Kamikochi・Okuhida Marugoto Value Ticket | ¥10,500 (2 days) / ¥11,000 (3 days) from Takayama; ¥8,200 (2 days) from Hirayu Onsen | 2 or 3 days | The above + Hirayu–Kamikochi round-trip bus; ropeway round trip | April 17–November 15, 2026 |
 | Takayama & Shin-Hotaka Two-Day Open Ticket | ¥4,400 | 2 consecutive days | Unlimited rides JR Takayama Station–Shin-Hotaka (bus only) | Not stated |
 
-*Sources: [Nohi Bus economical tickets](https://www.nouhibus.co.jp/english/ticket/); [Okuhida Marugoto Value Ticket](https://www.nouhibus.co.jp/marugoto_value_ticket_en/); [Kamikochi・Okuhida Marugoto Value Ticket](https://www.nouhibus.co.jp/other/kamikochi-shinhotaka-en/), as of November 2026. Children 6–12 pay half.*
+*Sources: [Nohi Bus economical tickets](https://www.nouhibus.co.jp/english/ticket/); [Okuhida Marugoto Value Ticket](https://www.nouhibus.co.jp/marugoto_value_ticket_en/); [Kamikochi・Okuhida Marugoto Value Ticket](https://www.nouhibus.co.jp/other/kamikochi-shinhotaka-en/), as of December 2026. Children 6–12 pay half.*
 
 ## What does the same trip cost on single tickets?
 
@@ -71,7 +71,7 @@ Travelling from Nagoya? See [Nagoya to Okuhida Onsen](nagoya-to-okuhida-onsen.ht
 
 ### How much is the Okuhida Marugoto Value Ticket?
 
-¥7,700 for 2 days or ¥8,200 for 3 days from Takayama, and ¥5,400 for 2 days from Hirayu Onsen, for adults; children 6–12 pay half ([Nohi Bus](https://www.nouhibus.co.jp/marugoto_value_ticket_en/), as of November 2026).
+¥7,700 for 2 days or ¥8,200 for 3 days from Takayama, and ¥5,400 for 2 days from Hirayu Onsen, for adults; children 6–12 pay half ([Nohi Bus](https://www.nouhibus.co.jp/marugoto_value_ticket_en/), as of December 2026).
 
 ### Is the Okuhida pass worth it?
 
