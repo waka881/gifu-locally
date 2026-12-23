@@ -67,6 +67,8 @@ Getting there from Nagoya: see [Nagoya to Okuhida Onsen and the Shinhotaka Ropew
 
 Okuhida is in Takayama City, so its accommodation tax applies; see [Takayama accommodation tax](takayama-accommodation-tax.html).
 
+Not sure Okuhida is for you? See [Is Okuhida worth visiting?](is-okuhida-worth-visiting.html).
+
 ## FAQ
 
 ### What are the five Okuhida hot spring villages?

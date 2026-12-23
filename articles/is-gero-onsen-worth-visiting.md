@@ -71,6 +71,8 @@ Visiting the thatched farmhouse museum on the hill? See [Gero Onsen Gassho Villa
 
 Visiting in winter? [Gero Onsen winter fireworks](gero-onsen-winter-fireworks.html) has the December 2026 show dates and the Saturday fireworks from January to March.
 
+Weighing the mountain alternative? See [Is Okuhida worth visiting?](is-okuhida-worth-visiting.html).
+
 ## FAQ
 
 ### Is Gero Onsen worth a day trip from Nagoya?

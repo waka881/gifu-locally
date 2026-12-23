@@ -95,6 +95,8 @@ Choosing where to sleep, Takayama included? See [Takayama, Gero or Okuhida](taka
 
 Going between December and February? See [Okuhida in winter](okuhida-in-winter.html).
 
+Still deciding on Okuhida? See [Is Okuhida worth visiting?](is-okuhida-worth-visiting.html) for who it suits and how long to stay.
+
 ## FAQ
 
 ### Is Gero or Okuhida better for a day trip from Nagoya?

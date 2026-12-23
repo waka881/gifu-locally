@@ -83,6 +83,8 @@ For winter bus times, see [Takayama to Hirayu Onsen](takayama-to-hirayu-onsen.ht
 
 Coming from Hakuba? See [Hakuba to Takayama](hakuba-to-takayama.html); the Matsumoto bus stops at Hirayu Onsen.
 
+For a year-round view, see [Is Okuhida worth visiting?](is-okuhida-worth-visiting.html).
+
 ## FAQ
 
 ### When are the Okuhida ice illuminations in 2026–27?

@@ -1,9 +1,9 @@
 ---
 title: "Gero Onsen Winter Fireworks 2026–2027: December Shows, Saturday Fireworks and Where to Stay"
 description: "Gero Onsen has fireworks over the Hida River in winter: a fireworks musical on December 5, 12, 19 and 24, 2026 (20:00), then the free 'Hanabi Monogatari' on Saturday nights from January to March (20:30, about 10 minutes). Dates, times, where they are launched, and how to plan a night in Gero."
-summary: Gero Onsen's winter fireworks start with the Fireworks Musical on December 5, 12 and 19, 2026 (20:00–20:15) and a Christmas show on December 24 (20:00–20:30), launched near Shirasagi Ryokuchi Park about 5 minutes on foot from JR Gero Station, followed by the free "Hanabi Monogatari" on Saturday nights from January to March (20:30, about 10 minutes, Jan 10–Mar 28 in 2026; the 2027 dates had not been posted in mid-November), so a Saturday night in a Gero ryokan lets you see them after dinner.
+summary: Gero Onsen's winter fireworks start with the Fireworks Musical on December 5, 12 and 19, 2026 (20:00–20:15) and a Christmas show on December 24 (20:00–20:30), launched near Shirasagi Ryokuchi Park about 5 minutes on foot from JR Gero Station, followed by the free "Hanabi Monogatari" on Saturday nights from January to March (20:30, about 10 minutes, Jan 10–Mar 28 in 2026; the 2027 dates had not been posted as of December 23, 2026), so a Saturday night in a Gero ryokan lets you see them after dinner.
 status: 公開
-facts_checked: 2026-11-16
+facts_checked: 2026-12-23
 cta: https://www.klook.com/en-US/destination/p60271486-gero-onsen/3-hotel/|Stay in Gero Onsen on a fireworks night|The shows start at 20:00 or 20:30, so staying the night is easiest. Compare ryokan and hotels on Klook.|See stays
 image: Gero Hot Springs and Hida River ac.jpg
 image_alt: Gero Onsen hot-spring town along the Hida River
@@ -25,11 +25,11 @@ Gero Onsen holds short fireworks shows over the Hida River through the winter, s
 | Cost to watch | Not listed for 2026; paid riverside seats were sold in 2023 | Free |
 | Weather | Postponed in storms or high water (past years) | Cancelled in storms or high water |
 
-*Sources: [Gifu Prefecture tourism, Fireworks Musical winter shows](https://www.kankou-gifu.jp/event/detail_1279.html); [Gifu Prefecture tourism, Hanabi Monogatari](https://www.kankou-gifu.jp/event/detail_3279.html); [Gero fireworks site](https://gero-hanabi.com/), as of November 2026.*
+*Sources: [Gifu Prefecture tourism, Fireworks Musical winter shows](https://www.kankou-gifu.jp/event/detail_1279.html); [Gifu Prefecture tourism, Hanabi Monogatari](https://www.kankou-gifu.jp/event/detail_3279.html); [Gero fireworks site](https://gero-hanabi.com/), as of December 2026.*
 
 ## When are the December 2026 fireworks?
 
-The Gifu Prefecture tourism site lists the winter run of the Gero Onsen Fireworks Musical on Saturdays December 5, 12 and 19, 2026, from 20:00 to 20:15, plus a Christmas special on Thursday, December 24, from 20:00 to 20:30. They are launched upstream of Gero Bridge, at Shirasagi Ryokuchi Park, about 5 minutes on foot from JR Gero Station ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_1279.html), as of November 2026).
+The Gifu Prefecture tourism site lists the winter run of the Gero Onsen Fireworks Musical on Saturdays December 5, 12 and 19, 2026, from 20:00 to 20:15, plus a Christmas special on Thursday, December 24, from 20:00 to 20:30. They are launched upstream of Gero Bridge, at Shirasagi Ryokuchi Park, about 5 minutes on foot from JR Gero Station ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_1279.html), as of December 2026).
 
 The prefecture's listing doesn't give a price. The Gero fireworks site, which still shows the 2023 shows, sold 55 riverside seats per show (¥5,000, or ¥10,000 for the Christmas show), with about 7,000 fireworks at a regular show and about 11,000 at the special ([Gero fireworks site](https://gero-hanabi.com/)). Treat those as last published figures, not 2026 prices.
 
@@ -57,11 +57,11 @@ On February 13–14, a shrine in Gero holds its flower-hat harvest dance; see th
 
 ### When are the Gero Onsen fireworks in December 2026?
 
-December 5, 12 and 19 from 20:00 to 20:15, and a Christmas show on December 24 from 20:00 to 20:30 ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_1279.html), as of November 2026).
+December 5, 12 and 19 from 20:00 to 20:15, and a Christmas show on December 24 from 20:00 to 20:30 ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_1279.html), as of December 2026).
 
 ### Are there fireworks in Gero in January and February?
 
-Yes, in past years: the Hanabi Monogatari ran every Saturday from January 10 to March 28, 2026, at 20:30 for about 10 minutes ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_3279.html)). The 2027 dates had not been posted in mid-November 2026.
+Yes, in past years: the Hanabi Monogatari ran every Saturday from January 10 to March 28, 2026, at 20:30 for about 10 minutes ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_3279.html)). The 2027 dates had not been posted as of December 23, 2026 2026.
 
 ### Do you have to pay to watch?
 
