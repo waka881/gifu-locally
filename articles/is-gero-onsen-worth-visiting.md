@@ -3,7 +3,7 @@ title: "Is Gero Onsen Worth Visiting? Costs, Time Needed and What to Expect"
 description: "Is Gero Onsen worth it? What a visit costs (public baths from ¥470, the ¥2,500 Yumeguri Tegata pass, Gassho Village ¥800), how long you need, getting there from Nagoya and Takayama, and who will enjoy it most."
 summary: Gero Onsen is worth visiting if you want an easy, walkable hot spring town on the way between Nagoya (about 1 h 30–40 min by Limited Express Hida) and Takayama (about 45–60 min): you can bathe for ¥470 at a public bath, try three ryokan baths with the ¥2,500 Yumeguri Tegata pass, and soak your feet for free, but it is less worth it if you want mountain scenery from the bath (choose Okuhida) or have only one day in the region. A half day is enough to sample it, and a ryokan night gives the full experience.
 status: 公開
-facts_checked: 2026-11-16
+facts_checked: 2026-12-24
 cta: https://www.klook.com/en-US/destination/p60271486-gero-onsen/3-hotel/|Stay the night in Gero Onsen|Hot spring inns along the Hida River, a direct train ride from Nagoya. Compare prices and availability on Klook.|See stays
 image: 260125 Gero Onsen Gero Gifu pref Japan01s3.jpg
 image_alt: The hot spring town of Gero Onsen in Gifu Prefecture

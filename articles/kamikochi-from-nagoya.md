@@ -49,6 +49,8 @@ From Matsumoto, the Kamikochi official site lists the Matsumoto Dentetsu train t
 
 More day trips are in [Nagoya day trips](nagoya-day-trips.html).
 
+Still deciding? See [Is Kamikochi worth visiting?](is-kamikochi-worth-visiting.html) for the season and walks.
+
 ## FAQ
 
 ### Can you do Kamikochi as a day trip from Nagoya?

@@ -113,6 +113,8 @@ Starting in Nagoya? See [Kamikochi from Nagoya](kamikochi-from-nagoya.html) for 
 
 Starting on the Nagano side? See [Kamikochi from Matsumoto](kamikochi-from-matsumoto.html) for the Alpico train and bus, and the crossing to Takayama.
 
+Not sure it's worth the trip? See [Is Kamikochi worth visiting?](is-kamikochi-worth-visiting.html).
+
 ## FAQ
 
 ### How long does it take from Takayama to Kamikochi?

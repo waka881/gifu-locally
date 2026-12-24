@@ -53,6 +53,8 @@ Coming from Nagoya? See [Kamikochi from Nagoya](kamikochi-from-nagoya.html).
 
 Arriving from Matsumoto? See [Kamikochi from Matsumoto](kamikochi-from-matsumoto.html) for the reserved Alpico buses.
 
+Planning whether to go at all? See [Is Kamikochi worth visiting?](is-kamikochi-worth-visiting.html).
+
 ## FAQ
 
 ### Is it better to stay in Kamikochi or Takayama?
