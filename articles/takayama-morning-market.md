@@ -3,7 +3,7 @@ title: "Takayama Morning Markets: Hours, Miyagawa vs Jinya-mae and When to Go"
 description: "Takayama's two morning markets explained: Miyagawa and Jinya-mae, opening hours (7:00–12:00 April to November, 8:00–12:00 December to March), what each sells, how to get there and why you need to stay the night."
 summary: Takayama has two morning markets, Miyagawa along the river (about 60 stalls, about 15 minutes on foot from JR Takayama Station) and Jinya-mae in front of Takayama Jinya (farmers only), both open every day from 7:00 to 12:00 from April to November and 8:00 to 12:00 from December to March, with free entry. Day-trippers from Nagoya usually miss them, so stay a night in Takayama and go early.
 status: 公開
-facts_checked: 2026-11-17
+facts_checked: 2026-12-25
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Stay the night to catch the morning markets|The markets open at 7:00 (8:00 in winter) and close at noon. Compare hotels near JR Takayama Station on Klook.|See stays
 image: Miyagawa Morning market , 宮川朝市 - panoramio (1).jpg
 image_alt: Stalls of the Miyagawa Morning Market along the river in Takayama

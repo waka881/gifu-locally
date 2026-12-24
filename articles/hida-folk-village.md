@@ -72,6 +72,8 @@ The village is open all year, and lists illuminations in autumn, at Christmas an
 
 Can't get a Shirakawa-go light-up booking? The [Hida Folk Village winter illumination](hida-folk-village-winter-illumination.html) in Takayama runs every evening from January 9 to February 28, 2027.
 
+Travelling with children? See [Takayama with kids](takayama-with-kids.html) for child prices and family tips.
+
 ## FAQ
 
 ### How much is Hida Folk Village?

@@ -82,6 +82,8 @@ Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-ta
 
 Budgeting your nights? See [Takayama accommodation tax](takayama-accommodation-tax.html).
 
+Travelling with children? See [Takayama with kids](takayama-with-kids.html) for child prices and family tips.
+
 ## FAQ
 
 ### Is one day enough for Takayama?

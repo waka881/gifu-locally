@@ -124,6 +124,8 @@ Planning Kamikochi too? See [where to stay for Kamikochi](where-to-stay-for-kami
 
 Budgeting? See [Takayama accommodation tax](takayama-accommodation-tax.html) for the ¥100–¥300 per night charge.
 
+Travelling with children? See [Takayama with kids](takayama-with-kids.html) for child prices and family tips.
+
 ## FAQ
 
 ### Is it better to stay near Takayama Station or in the old town?
