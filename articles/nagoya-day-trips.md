@@ -151,6 +151,8 @@ Scenery from the water: the [Ena Gorge cruise](ena-gorge-cruise.html) runs year-
 
 Considering Gifu City? See [Is Gifu City worth visiting?](is-gifu-city-worth-visiting.html) for the best season and what's closed.
 
+Still deciding? See [Is Magome and Tsumago worth visiting?](is-magome-tsumago-worth-visiting.html) for who it suits, walk or tour, and winter caveats.
+
 ## FAQ
 
 ### What is a good first day trip from Nagoya to Gifu?

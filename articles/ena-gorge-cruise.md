@@ -66,6 +66,8 @@ Ena is also the base for [Iwamura castle town](iwamura-castle-town.html), and th
 
 **Before you go:** you'll want your phone for the bus at Ena Station and the boat's daily operating notice. Our [Japan eSIM guide](japan-esim-gifu.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Still deciding? See [Is Magome and Tsumago worth visiting?](is-magome-tsumago-worth-visiting.html) for who it suits, walk or tour, and winter caveats.
+
 ## FAQ
 
 ### How much is the Ena Gorge boat?

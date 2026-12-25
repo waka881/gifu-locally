@@ -130,6 +130,8 @@ Would rather not plan the buses? Compare [Magome and Tsumago day tours from Nago
 
 Combining the walk with a boat ride? See the [Ena Gorge cruise](ena-gorge-cruise.html).
 
+Still deciding? See [Is Magome and Tsumago worth visiting?](is-magome-tsumago-worth-visiting.html) for who it suits, walk or tour, and winter caveats.
+
 ## FAQ
 
 ### How long is the walk from Magome to Tsumago?

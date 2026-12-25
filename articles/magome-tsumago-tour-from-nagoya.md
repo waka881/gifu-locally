@@ -57,6 +57,8 @@ For other trips from Nagoya, see [Gifu day trips from Nagoya](nagoya-day-trips.h
 
 Want more time at Ena Gorge? See our [Ena Gorge cruise guide](ena-gorge-cruise.html) for fares and winter times.
 
+Still deciding? See [Is Magome and Tsumago worth visiting?](is-magome-tsumago-worth-visiting.html) for who it suits, walk or tour, and winter caveats.
+
 ## FAQ
 
 ### Is there a day tour from Nagoya to Magome and Tsumago?

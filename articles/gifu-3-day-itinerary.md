@@ -3,7 +3,7 @@ title: "Gifu 3-Day Itinerary: Gero Onsen, Takayama and Shirakawa-go from Nagoya"
 description: "A 3-day Gifu itinerary from Nagoya: a ryokan night in Gero Onsen, a day in Takayama's old town, and a morning market plus Shirakawa-go on day 3, with train and bus times, fares and where to stay, from official sources."
 summary: For three days in Gifu from Nagoya, take the Limited Express Hida to Gero Onsen (about 1 h 30–40 min) for a ryokan night on day 1, continue to Takayama (about 45–60 min) for the old town and Takayama Jinya on day 2, and on day 3 visit a morning market and Shirakawa-go (about 50 min by bus, ¥2,900) before returning to Nagoya or going on to Kanazawa. Book the Shirakawa-go buses in advance, and note that Takayama adds an accommodation tax of ¥100–¥300 per person per night.
 status: 公開
-facts_checked: 2026-11-13
+facts_checked: 2026-12-26
 cta: https://www.klook.com/en-US/destination/p60271486-gero-onsen/3-hotel/|Book your Gero Onsen ryokan night|Hot spring inns along the Hida River, a direct train ride from Nagoya. Compare prices and availability on Klook.|See stays
 image: Hida River and Gero Onsen from Mutsumi Bridge.jpg
 image_alt: Gero Onsen and the Hida River seen from Mutsumi Bridge
