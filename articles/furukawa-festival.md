@@ -59,6 +59,8 @@ Staying in Takayama puts you about 15 minutes from Hida-Furukawa and close to th
 
 In winter, the town's other big night is the January 15 candlelit pilgrimage; see [Sanmairi](sanmairi-hida-furukawa.html).
 
+Still deciding? See [Is Hida Furukawa worth visiting?](is-hida-furukawa-worth-visiting.html) for who it suits, costs and the best dates.
+
 ## FAQ
 
 ### When is the Furukawa Festival?

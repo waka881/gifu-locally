@@ -61,6 +61,8 @@ In April, Hida-Furukawa's [Furukawa Festival](furukawa-festival.html) (April 19â
 
 On January 15, Furukawa's streets are lit by candles for a three-temple pilgrimage; see [Sanmairi](sanmairi-hida-furukawa.html).
 
+Still deciding? See [Is Hida Furukawa worth visiting?](is-hida-furukawa-worth-visiting.html) for who it suits, costs and the best dates.
+
 ## FAQ
 
 ### Is Hida Furukawa worth visiting?

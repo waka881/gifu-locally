@@ -3,7 +3,7 @@ title: "Nagoya or Gifu City: Where to Stay for Day Trips to Takayama, Gujo and S
 description: "Should you base yourself in Nagoya or Gifu City for trips around Gifu? Gifu is about 20 minutes from Nagoya by JR, the Limited Express Hida stops at both, and the main highway buses start in Nagoya or at Meitetsu Gifu. A comparison of trains, buses, evenings and hotels."
 summary: Stay in Nagoya if you are arriving or leaving by Shinkansen or want the Nagoya–Shirakawa-go and Nagoya–Gujo Hachiman highway buses, which start there; stay in Gifu City if you want a smaller base about 20 minutes from Nagoya by JR, with the same Limited Express Hida to Takayama (for example Gifu 10:12 to Takayama 12:14), a direct express bus to Takayama via Gujo Hachiman from Meitetsu Gifu (¥2,900), and a hot-spring night at Nagaragawa Onsen.
 status: 公開
-facts_checked: 2026-11-13
+facts_checked: 2026-12-25
 cta: https://www.klook.com/en-US/destination/c6370-gifu/3-hotel/|Compare hotels in Gifu|Stay near JR Gifu Station or at Nagaragawa Onsen. Check prices for your dates on Klook.|See stays
 image: Mount Kinka from Gifu City Tower 43.JPG
 image_alt: Mount Kinka above Gifu City, seen from Gifu City Tower 43 near JR Gifu Station
@@ -67,7 +67,7 @@ Yes. For example, a Hida leaves Gifu at 10:12 and reaches Takayama at 12:14 ([JR
 
 ### Is there a bus from Gifu City to Takayama?
 
-Yes, a reserved express bus from Meitetsu Gifu (stop No. 6), about 2 hours for ¥2,900, via Gujo Hachiman IC ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/gifu_en/), as of November 2026).
+Yes, a reserved express bus from Meitetsu Gifu (stop No. 6), about 2 hours for ¥2,900, via Gujo Hachiman IC ([Nohi Bus](https://www.nouhibus.co.jp/highwaybus/gifu_en/), as of December 2026).
 
 ### Where does the Shirakawa-go bus from Nagoya leave from?
 

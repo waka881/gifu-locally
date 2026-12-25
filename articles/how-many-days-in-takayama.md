@@ -84,6 +84,8 @@ Budgeting your nights? See [Takayama accommodation tax](takayama-accommodation-t
 
 Travelling with children? See [Takayama with kids](takayama-with-kids.html) for child prices and family tips.
 
+Still deciding? See [Is Hida Furukawa worth visiting?](is-hida-furukawa-worth-visiting.html) for who it suits, costs and the best dates.
+
 ## FAQ
 
 ### Is one day enough for Takayama?
