@@ -116,6 +116,8 @@ Coming from Matsumoto or the Japanese Alps? See [Matsumoto to Shirakawa-go](mats
 
 Deciding how to get there? See [Shirakawa-go tours compared](shirakawa-go-tours-compared.html) for prices and ratings.
 
+Travelling with children? See [Shirakawa-go with kids](shirakawa-go-with-kids.html) for child prices and bus rules.
+
 ## FAQ
 
 ### How many hours do you need in Shirakawa-go?

@@ -58,6 +58,8 @@ A guided tour includes the transport, so you don't need to plan bus times. Klook
 
 How much snow, and how cold? See [Shirakawa-go weather by month](shirakawa-go-weather-by-month.html) for the Japan Meteorological Agency's official averages.
 
+Travelling with children? See [Shirakawa-go with kids](shirakawa-go-with-kids.html) for child prices and bus rules.
+
 ## FAQ
 
 ### Are there coin lockers in Shirakawa-go?

@@ -3,7 +3,7 @@ title: "Gifu-Kakamigahara Air and Space Museum: Tickets, Hours and How to Get Th
 description: "The Gifu-Kakamigahara Air and Space Museum (Sorahaku) has aviation and space halls plus outdoor aircraft. Admission ¥900 for adults, free for junior high students and younger; open 10:00–17:00 on weekdays and 10:00–18:00 at weekends; closed the first Tuesday of each month. Getting there by Meitetsu or JR plus a community bus."
 summary: The Gifu-Kakamigahara Air and Space Museum (Sorahaku) costs ¥900 for adults, ¥600 for high school students and over-60s, and is free for junior high students and younger; it opens 10:00–17:00 on weekdays and 10:00–18:00 at weekends and holidays, closes on the first Tuesday of each month and December 28–January 2, and is reached by Kakamigahara community bus from Meitetsu Kakamigahara Line stations or JR Naka Station, or by taxi in about 15–20 minutes.
 status: 公開
-facts_checked: 2026-11-16
+facts_checked: 2026-12-27
 cta: https://www.klook.com/en-US/destination/c6370-gifu/3-hotel/|Stay in Gifu City|Kakamigahara is east of Gifu City, along the Meitetsu and JR lines. Compare hotels near JR Gifu Station on Klook.|See stays
 image: Aircrafts in the Kakamigahara Aerospace Science Museum 01.jpg
 image_alt: Aircraft on display at the Gifu-Kakamigahara Air and Space Museum
@@ -46,7 +46,7 @@ The museum's site lists an aviation area, a space area, outdoor exhibits and sim
 
 ## How do you get there?
 
-By train and community bus. From the Meitetsu Kakamigahara Line, get off at Shin-Naka, Kakamigahara-Shiyakusho-mae or Mikakino and change to a Kakamigahara "Fureai" bus; from Shin-Naka the Kawashima line takes about 12 minutes. From the JR Takayama Line, get off at Naka and take the Inaba-nishi line from the stop north of the station rotary. All routes stop at "Koku Uchu Hakubutsukan" (Air and Space Museum). The buses don't run December 29–January 2. A taxi takes about 15 minutes from Kakamigahara-Shiyakusho-mae or about 20 minutes from JR Naka ([Sorahaku](https://www.sorahaku.net/guide/access/), as of November 2026).
+By train and community bus. From the Meitetsu Kakamigahara Line, get off at Shin-Naka, Kakamigahara-Shiyakusho-mae or Mikakino and change to a Kakamigahara "Fureai" bus; from Kakamigahara-Shiyakusho-mae the Kawashima line takes about 12 minutes. From the JR Takayama Line, get off at Naka and take the Inaba-nishi line from the stop north of the station rotary. All routes stop at "Koku Uchu Hakubutsukan" (Air and Space Museum). The buses don't run December 29–January 2. A taxi takes about 15 minutes from Kakamigahara-Shiyakusho-mae or about 20 minutes from JR Naka ([Sorahaku](https://www.sorahaku.net/guide/access/), as of December 2026).
 
 JR Naka is on the JR Takayama Line from Gifu, so it is easy to combine with a stay in Gifu City; see [Nagoya or Gifu City as a base](nagoya-or-gifu-city-base.html) and [things to do in Gifu](things-to-do-in-gifu.html).
 

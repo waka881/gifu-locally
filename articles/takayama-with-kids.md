@@ -58,6 +58,8 @@ Near JR Takayama Station: the Nohi Bus Center is next to it, and the old town an
 
 Heading to Gero Onsen too? See [Gero Onsen with kids](gero-onsen-with-kids.html) for child bath prices.
 
+Travelling with children? See [Shirakawa-go with kids](shirakawa-go-with-kids.html) for child prices and bus rules.
+
 ## FAQ
 
 ### Is Takayama good for kids?

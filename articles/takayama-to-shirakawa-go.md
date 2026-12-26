@@ -118,6 +118,8 @@ Coming from Matsumoto? See [Matsumoto to Shirakawa-go](matsumoto-to-shirakawa-go
 
 Starting from Gero Onsen? See [Gero Onsen to Shirakawa-go](gero-onsen-to-shirakawa-go.html).
 
+Travelling with children? See [Shirakawa-go with kids](shirakawa-go-with-kids.html) for child prices and bus rules.
+
 ## FAQ
 
 ### How long is the bus from Takayama to Shirakawa-go?
