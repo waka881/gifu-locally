@@ -71,6 +71,8 @@ Planning Shirakawa-go after Gero? See [Gero Onsen to Shirakawa-go](gero-onsen-to
 
 Arriving from Kanazawa? See [Kanazawa to Gero Onsen](kanazawa-to-gero-onsen.html).
 
+Travelling with children? See [Gero Onsen with kids](gero-onsen-with-kids.html) for child bath prices and a family plan.
+
 ## FAQ
 
 ### How many ryokan are there in Gero Onsen?

@@ -51,6 +51,8 @@ Public baths, free foot baths and the Yumeguri Tegata bath pass; see the [Gero O
 
 The village is also listed as a venue of the February [Ta-no-Kami Festival](gero-dengaku-festival.html).
 
+Travelling with children? See [Gero Onsen with kids](gero-onsen-with-kids.html) for child bath prices and a family plan.
+
 ## FAQ
 
 ### How much is Gero Onsen Gassho Village?

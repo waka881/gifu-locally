@@ -3,7 +3,7 @@ title: "Hida Folk Village Winter Illumination 2027: Dates, Hours, Tickets and Ho
 description: "Hida Folk Village (Hida no Sato) in Takayama lights up its thatched farmhouses every evening from January 9 to February 28, 2027, 17:30–20:30, with evening admission of ¥300 for adults. Dates, prices, getting there from Takayama Station, a tour from Nagoya, and how it compares with the Shirakawa-go light-up."
 summary: Hida Folk Village in Takayama lights up its gassho-style farmhouses every evening from January 9 to February 28, 2027, from 17:30 to 20:30, with evening admission of ¥300 for adults and ¥100 for children, about 10 minutes by bus from Takayama Bus Center; unlike the Shirakawa-go light-up, which is held on only four January evenings in 2027 and needs a reservation, it runs nightly for seven weeks.
 status: 公開
-facts_checked: 2026-11-15
+facts_checked: 2026-12-26
 cta: https://www.klook.com/activity/193435-shirakawa-go-hida-folk-village-winter-illumination-tour/|Shirakawa-go + Hida Folk Village illumination|A day tour from Nagoya: Shirakawa-go and Takayama by day, then the Hida Folk Village winter illumination. Check dates on Klook.|Check dates
 image: Hida Folk Village - HidaFolkVillage6459.jpg
 image_alt: Thatched farmhouses at Hida Folk Village in Takayama
@@ -30,7 +30,7 @@ In winter, Hida Folk Village (Hida no Sato), the open-air museum of old farmhous
 
 ## When is the 2027 winter illumination?
 
-The Gifu Prefecture tourism site lists January 9 (Saturday) to February 28 (Sunday), 2027, lit from 17:30 to 20:30, with an evening admission of ¥300 for adults and ¥100 for children. It describes snow-covered gassho-style houses lit up after dark ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_3323.html), as of November 2026).
+The Gifu Prefecture tourism site lists January 9 (Saturday) to February 28 (Sunday), 2027, lit from 17:30 to 20:30, with an evening admission of ¥300 for adults and ¥100 for children. It describes snow-covered gassho-style houses lit up after dark ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_3323.html), as of December 2026).
 
 The village's own page for the previous season (January 10 – February 28, 2026) had the same hours and prices, and said that it ran every day, that four of the old houses were open inside during the illumination, that amazake and shiitake tea were served free, and that parking was free in the evening ([Hida Folk Village](https://hidanosato.com/event/winter_illumination2026/)). Those details are from 2026; the 2027 details had not been posted on the village's page when we checked.
 
@@ -73,7 +73,7 @@ Travelling in February? See [Takayama in February](takayama-in-february.html) fo
 
 ### When is the Hida Folk Village winter illumination in 2027?
 
-January 9 to February 28, 2027, from 17:30 to 20:30 ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_3323.html), as of November 2026).
+January 9 to February 28, 2027, from 17:30 to 20:30 ([Gifu Prefecture tourism](https://www.kankou-gifu.jp/event/detail_3323.html), as of December 2026).
 
 ### How much does it cost?
 

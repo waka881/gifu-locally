@@ -73,6 +73,8 @@ Visiting in winter? [Gero Onsen winter fireworks](gero-onsen-winter-fireworks.ht
 
 Weighing the mountain alternative? See [Is Okuhida worth visiting?](is-okuhida-worth-visiting.html).
 
+Travelling with children? See [Gero Onsen with kids](gero-onsen-with-kids.html) for child bath prices and a family plan.
+
 ## FAQ
 
 ### Is Gero Onsen worth a day trip from Nagoya?
