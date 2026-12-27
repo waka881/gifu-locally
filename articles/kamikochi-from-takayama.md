@@ -115,6 +115,8 @@ Starting on the Nagano side? See [Kamikochi from Matsumoto](kamikochi-from-matsu
 
 Not sure it's worth the trip? See [Is Kamikochi worth visiting?](is-kamikochi-worth-visiting.html).
 
+Travelling with children? See [Kamikochi with kids](kamikochi-with-kids.html) for easy walks and child bus fares.
+
 ## FAQ
 
 ### How long does it take from Takayama to Kamikochi?

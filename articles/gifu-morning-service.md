@@ -3,7 +3,7 @@ description: "Gifu City is one of Japan's biggest coffee-shop spenders. Here is 
 summary: Morning service is a Gifu coffee shop custom: order a drink in the morning and toast, a boiled egg or a small salad comes with it at no extra charge. It is served only in the morning, each shop sets its own cut-off time, and many small shops are cash only. Gifu City ranked first in Japan for household coffee-shop spending for four years in a row up to the 2023 survey; in the latest 2023–2025 figures, neighbouring Nagoya is first.
 title: "Gifu's Morning Service: Order a Coffee, Get Breakfast"
 status: 公開
-facts_checked: 2026-11-17
+facts_checked: 2026-12-28
 cta: https://yesim.tpk.lu/T6xnCd9w|Get mobile data before you land|Japan eSIM data plans by number of days and GB. See plans and prices on Yesim.|See plans
 image: Blend Coffee and Morning Sets 20231123 02.jpg
 image_alt: Coffee with a free morning set at a cafe in Kakamigahara, Gifu
@@ -54,7 +54,7 @@ Staying near JR Gifu Station puts you within walking distance of downtown coffee
 
 ## Make a day of it
 
-Pair a slow morning with a ride up the Mt. Kinka Ropeway (Gifu Castle's keep is closed for renovation from May 19, 2026 until around late October 2027, according to the [Gifu Prefecture tourism site](https://www.kankou-gifu.jp/spot/detail_912.html), as of October 2026), or head to the old Kawaramachi district along the Nagara River.
+Pair a slow morning with a ride up the Mt. Kinka Ropeway (Gifu Castle's keep is closed for renovation from May 19, 2026 until around late October 2027, according to the [Gifu Prefecture tourism site](https://www.kankou-gifu.jp/spot/detail_912.html), as of December 2026), or head to the old Kawaramachi district along the Nagara River.
 
 
 ## FAQ

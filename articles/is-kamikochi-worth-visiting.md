@@ -68,6 +68,8 @@ A day trip works from Takayama or Matsumoto, but an early start and an evening b
 
 **Before you go:** you'll rely on your phone for bus times and maps. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Travelling with children? See [Kamikochi with kids](kamikochi-with-kids.html) for easy walks and child bus fares.
+
 ## FAQ
 
 ### When is Kamikochi open in 2027?

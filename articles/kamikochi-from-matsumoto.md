@@ -69,6 +69,8 @@ Coming from Nagoya and want it all arranged? The [Kamikochi day tour from Nagoya
 
 Deciding whether to go? See [Is Kamikochi worth visiting?](is-kamikochi-worth-visiting.html).
 
+Travelling with children? See [Kamikochi with kids](kamikochi-with-kids.html) for easy walks and child bus fares.
+
 ## FAQ
 
 ### How much is the bus from Matsumoto to Kamikochi?
