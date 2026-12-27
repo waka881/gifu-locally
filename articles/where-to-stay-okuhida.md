@@ -69,6 +69,8 @@ Okuhida is in Takayama City, so its accommodation tax applies; see [Takayama acc
 
 Not sure Okuhida is for you? See [Is Okuhida worth visiting?](is-okuhida-worth-visiting.html).
 
+Travelling with children? See [Okuhida with kids](okuhida-with-kids.html) for child ropeway and bus prices.
+
 ## FAQ
 
 ### What are the five Okuhida hot spring villages?

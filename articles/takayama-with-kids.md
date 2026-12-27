@@ -60,6 +60,8 @@ Heading to Gero Onsen too? See [Gero Onsen with kids](gero-onsen-with-kids.html)
 
 Travelling with children? See [Shirakawa-go with kids](shirakawa-go-with-kids.html) for child prices and bus rules.
 
+Travelling with children? See [Okuhida with kids](okuhida-with-kids.html) for child ropeway and bus prices.
+
 ## FAQ
 
 ### Is Takayama good for kids?

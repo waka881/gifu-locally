@@ -92,6 +92,8 @@ In early February, the village of Nakao below the ropeway holds a snow-hut festi
 
 Coming from Nagoya? See [Nagoya to Okuhida Onsen and the Shinhotaka Ropeway](nagoya-to-okuhida-onsen.html).
 
+Travelling with children? See [Okuhida with kids](okuhida-with-kids.html) for child ropeway and bus prices.
+
 ## FAQ
 
 ### How much is the Shinhotaka Ropeway?
