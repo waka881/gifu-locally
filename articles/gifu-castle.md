@@ -68,6 +68,8 @@ For other winter closures across the prefecture, see [What's closed in Gifu in w
 
 Weighing up a Gifu City trip? See [Is Gifu City worth visiting?](is-gifu-city-worth-visiting.html).
 
+Travelling with children? See [Gifu City with kids](gifu-city-with-kids.html) for child prices on the ropeway, ukai and museums.
+
 ## FAQ
 
 ### When will Gifu Castle reopen?

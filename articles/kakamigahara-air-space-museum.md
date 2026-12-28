@@ -56,6 +56,8 @@ JR Naka is on the JR Takayama Line from Gifu, so it is easy to combine with a st
 
 Looking for something unusual? The [Site of Reversible Destiny](yoro-park-site-of-reversible-destiny.html) in Yoro Park is a walk-through art park, about 10 minutes on foot from Yoro Station.
 
+Travelling with children? See [Gifu City with kids](gifu-city-with-kids.html) for child prices on the ropeway, ukai and museums.
+
 ## FAQ
 
 ### How much is the Gifu-Kakamigahara Air and Space Museum?

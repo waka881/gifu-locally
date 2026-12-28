@@ -58,6 +58,8 @@ In summer, yes: the ukai boats leave in the evening, and a night at Nagaragawa O
 
 **Before you go:** you'll rely on your phone for bus times and maps around the city. Our [Japan eSIM guide](japan-esim-gifu.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of November 2026).
 
+Travelling with children? See [Gifu City with kids](gifu-city-with-kids.html) for child prices on the ropeway, ukai and museums.
+
 ## FAQ
 
 ### Is Gifu City worth visiting in winter?

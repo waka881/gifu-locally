@@ -3,7 +3,7 @@ title: "Ogaki Castle: Tickets, Hours and Its Role in the Battle of Sekigahara"
 description: "Ogaki Castle, 7 minutes on foot from JR Ogaki Station, was the Western Army's base before the Battle of Sekigahara in 1600; its four-storey keep was rebuilt in 1959. Admission ¥200 for adults (with the local history museum), free under 18, 9:00–17:00, and the closed days (its two official listings differ)."
 summary: Ogaki Castle, about 7 minutes on foot south of JR Ogaki Station, was the base of Ishida Mitsunari's Western Army in the Battle of Sekigahara in 1600 and has a rare four-storey keep rebuilt in 1959; admission is ¥200 for adults (a combined ticket with the Ogaki City Local History Museum) and free for high school students and younger, it is open 9:00–17:00 with last entry at 16:30, and because Ogaki's tourism site lists Tuesday closures while the prefecture lists only the New Year break, avoid Tuesdays to be safe.
 status: 公開
-facts_checked: 2026-11-17
+facts_checked: 2026-12-28
 cta: https://www.klook.com/en-US/destination/c6370-gifu/3-hotel/|Stay in Gifu|Base yourself in Gifu City for day trips around the prefecture. Compare hotels near JR Gifu Station on Klook.|See stays
 image: Ogaki Castle - 3.jpg
 image_alt: The white keep of Ogaki Castle in Gifu Prefecture
@@ -28,7 +28,7 @@ Ogaki Castle stands in the middle of Ogaki, a short walk from the station, and i
 | Closed (Gifu Prefecture tourism) | New Year only |
 | From JR Ogaki Station | About 7 minutes on foot from the south exit |
 
-*Sources: [Ogaki tourism, Ogaki Castle](http://www.ogakikanko.jp/spot/ogakijyo/); [Gifu Prefecture tourism, Ogaki Castle](https://www.kankou-gifu.jp/spot/detail_894.html), as of November 2026.*
+*Sources: [Ogaki tourism, Ogaki Castle](http://www.ogakikanko.jp/spot/ogakijyo/); [Gifu Prefecture tourism, Ogaki Castle](https://www.kankou-gifu.jp/spot/detail_894.html), as of December 2026.*
 
 ## What is Ogaki Castle's history?
 
@@ -36,7 +36,7 @@ The Gifu Prefecture tourism site says that in the Battle of Sekigahara in 1600, 
 
 ## How much is it and when is it open?
 
-Adult admission is ¥200, a combined ticket with the Ogaki City Local History Museum next door; high school students and younger are free, and groups of 20 or more get a discount. A four-venue combined ticket costs ¥600. It is open 9:00–17:00, with last entry at 16:30 ([Ogaki tourism](http://www.ogakikanko.jp/spot/ogakijyo/), as of November 2026). Some hands-on displays, including the experience corner and audio-visual guide corner, are suspended for now (same source).
+Adult admission is ¥200, a combined ticket with the Ogaki City Local History Museum next door; high school students and younger are free, and groups of 20 or more get a discount. A four-venue combined ticket costs ¥600. It is open 9:00–17:00, with last entry at 16:30 ([Ogaki tourism](http://www.ogakikanko.jp/spot/ogakijyo/), as of December 2026). Some hands-on displays, including the experience corner and audio-visual guide corner, are suspended for now (same source).
 
 ## Is it open on Tuesdays?
 
@@ -58,7 +58,7 @@ History on the same JR line: the [Sekigahara battlefield](sekigahara-battlefield
 
 ### How much is Ogaki Castle?
 
-¥200 for adults, a combined ticket with the Local History Museum; high school students and younger are free ([Ogaki tourism](http://www.ogakikanko.jp/spot/ogakijyo/), as of November 2026).
+¥200 for adults, a combined ticket with the Local History Museum; high school students and younger are free ([Ogaki tourism](http://www.ogakikanko.jp/spot/ogakijyo/), as of December 2026).
 
 ### What are the opening hours?
 

@@ -76,6 +76,8 @@ With a second day, Gujo Hachiman is about 67 minutes away on a direct bus; see [
 
 Still deciding whether to go? See [Is Gifu City worth visiting?](is-gifu-city-worth-visiting.html) for what's open in 2026–27.
 
+Travelling with children? See [Gifu City with kids](gifu-city-with-kids.html) for child prices on the ropeway, ukai and museums.
+
 ## FAQ
 
 ### How do you get to the Mt. Kinka Ropeway from Gifu Station?
