@@ -86,6 +86,8 @@ Travelling with children? See [Takayama with kids](takayama-with-kids.html) for 
 
 Still deciding? See [Is Hida Furukawa worth visiting?](is-hida-furukawa-worth-visiting.html) for who it suits, costs and the best dates.
 
+Leaving for Nagoya? See [Takayama to Nagoya](takayama-to-nagoya.html) for bus and train times.
+
 ## FAQ
 
 ### Is one day enough for Takayama?

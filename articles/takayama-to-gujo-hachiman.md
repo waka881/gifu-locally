@@ -70,6 +70,8 @@ Thinking of a night there? See [where to stay in Gujo Hachiman](where-to-stay-gu
 
 Heading straight to Shirakawa-go instead? See [Gujo Hachiman to Shirakawa-go](gujo-hachiman-to-shirakawa-go.html).
 
+Going all the way to Nagoya? See [Takayama to Nagoya](takayama-to-nagoya.html) for the full bus timetable.
+
 ## FAQ
 
 ### How long is the bus from Takayama to Gujo Hachiman?

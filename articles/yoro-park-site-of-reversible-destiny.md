@@ -3,7 +3,7 @@ title: "Site of Reversible Destiny (Yoro Park): Tickets, Hours and How to Get Th
 description: "The Site of Reversible Destiny in Yoro Park, Gifu, is an art park by Shusaku Arakawa and Madeline Gins, opened in 1995. Admission ¥850 for adults, open 9:00–17:00 (last entry 16:30), closed on Tuesdays, about 10 minutes on foot from Yoro Station on the Yoro Railway."
 summary: The Site of Reversible Destiny (Yoro Tenmei Hantenchi), an 18,000 m² art park in Yoro Park by Shusaku Arakawa and Madeline Gins, opened in 1995, costs ¥850 for adults, ¥550 for high school students and ¥350 for elementary and junior high students, is open 9:00–17:00 with last entry at 16:30, closes on Tuesdays (the next day if Tuesday is a holiday) and December 29–January 3, and is about 10 minutes on foot from Yoro Station on the Yoro Railway, which you reach from JR Ogaki.
 status: 公開
-facts_checked: 2026-11-17
+facts_checked: 2026-12-29
 cta: https://www.klook.com/en-US/destination/c6370-gifu/3-hotel/|Stay in Gifu|Base yourself in Gifu City for day trips around the prefecture. Compare hotels on Klook.|See stays
 image: 養老天命反転地01.jpg
 image_alt: The sloping, uneven landscape of the Site of Reversible Destiny in Yoro Park
@@ -38,7 +38,7 @@ The ground is uneven on purpose. The park asks visitors to watch out for hollows
 
 ## How much is it and when is it open?
 
-¥850 for adults, ¥550 for high school students and ¥350 for elementary and junior high students; children under school age are free. It is open 9:00–17:00 with last entry at 16:30, and closed on Tuesdays (the next day if Tuesday is a holiday) and from December 29 to January 3; it may also close in bad weather ([Yoro Park](https://www.yoro-park.com/guide/information/), as of November 2026).
+¥850 for adults, ¥550 for high school students and ¥350 for elementary and junior high students; children under school age are free. It is open 9:00–17:00 with last entry at 16:30, and closed on Tuesdays (the next day if Tuesday is a holiday) and from December 29 to January 3; it may also close in bad weather ([Yoro Park](https://www.yoro-park.com/guide/information/), as of December 2026).
 
 ## How do you get there?
 
@@ -58,7 +58,7 @@ In spring, the [Usuzumi cherry](usuzumi-cherry-blossom.html), a tree over 1,500 
 
 ### How much is the Site of Reversible Destiny?
 
-¥850 for adults, ¥550 for high school students and ¥350 for elementary and junior high students; children under school age are free ([Yoro Park](https://www.yoro-park.com/guide/information/), as of November 2026).
+¥850 for adults, ¥550 for high school students and ¥350 for elementary and junior high students; children under school age are free ([Yoro Park](https://www.yoro-park.com/guide/information/), as of December 2026).
 
 ### What are the opening hours?
 

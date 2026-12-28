@@ -131,6 +131,8 @@ Visiting between December and March? See [Takayama in winter](takayama-in-winter
 
 Going on to the Alps? See [Kamikochi from Nagoya](kamikochi-from-nagoya.html).
 
+Heading back? See [Takayama to Nagoya](takayama-to-nagoya.html) for every bus time in the other direction.
+
 ## FAQ
 
 ### How long does it take to get from Nagoya to Takayama?

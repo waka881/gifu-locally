@@ -55,6 +55,8 @@ Heading the other way, from Gero to the thatched village? See [Gero Onsen to Shi
 
 Coming from Kanazawa? See [Kanazawa to Gero Onsen](kanazawa-to-gero-onsen.html).
 
+Continuing to Nagoya? See [Takayama to Nagoya](takayama-to-nagoya.html) for bus and train times.
+
 ## FAQ
 
 ### How far is Gero Onsen from Takayama?
