@@ -3,7 +3,7 @@ title: "Iwamura Castle Town: How to Get There, What to See and the Castle Ruins 
 description: "Iwamura in Ena, Gifu, is an Edo-period castle town and a national Important Preservation District, with the stone walls of Iwamura Castle (one of Japan's 100 Fine Castles) above it. About 30 minutes on the Akechi Railway from JR Ena, then on foot: a timed walking route, what's free and what to wear."
 summary: Iwamura is an Edo-period castle town in Ena City and a national Important Preservation District for Groups of Traditional Buildings, about 30 minutes on the Akechi Railway from JR Ena Station; the Gifu Prefecture tourism site's walking route from Iwamura Station through the old houses to the stone walls of Iwamura Castle (713 m, one of Japan's 100 Fine Castles) and back takes about 6 hours, the castle-ruins park at the foot of the hill is free and open at all times, and the climb has many stone steps, so wear good shoes.
 status: 公開
-facts_checked: 2026-11-18
+facts_checked: 2026-12-29
 cta: https://www.klook.com/en-US/destination/c6370-gifu/3-hotel/|Stay in Gifu|Compare hotels in Gifu Prefecture for day trips like Iwamura on Klook.|See stays
 image: Iwamura Nishimachi 2021-01 ac (3).jpg
 image_alt: Old wooden townhouses along the main street of Iwamura castle town
@@ -27,7 +27,7 @@ Iwamura is a small castle town in the hills of Ena, in eastern Gifu. This guide 
 | Walking route | Station → old houses → history museum → castle ruins → sake brewery → station, about 6 hours |
 | Information | Ena Tourism Association, Iwamura branch: +81-573-43-3231 |
 
-*Sources: [Gifu Prefecture tourism, Iwamura main street](https://www.kankou-gifu.jp/spot/detail_1345.html); [Gifu Prefecture tourism, castle-ruins park](https://www.kankou-gifu.jp/spot/detail_8388.html); [Gifu Prefecture tourism, walking route](https://www.kankou-gifu.jp/model/detail_95.html); [Iwamura](https://iwamura.jp/); [Iwamura, access](https://iwamura.jp/access), as of November 2026.*
+*Sources: [Gifu Prefecture tourism, Iwamura main street](https://www.kankou-gifu.jp/spot/detail_1345.html); [Gifu Prefecture tourism, castle-ruins park](https://www.kankou-gifu.jp/spot/detail_8388.html); [Gifu Prefecture tourism, walking route](https://www.kankou-gifu.jp/model/detail_95.html); [Iwamura](https://iwamura.jp/); [Iwamura, access](https://iwamura.jp/access), as of December 2026.*
 
 ## What is Iwamura known for?
 
@@ -71,7 +71,7 @@ Also near Ena: the [Ena Gorge cruise](ena-gorge-cruise.html), a 30-minute jet-bo
 
 ### How do I get to Iwamura by train?
 
-Take the Akechi Railway from JR Ena Station; Iwamura is about 30 minutes away ([Iwamura](https://iwamura.jp/access), as of November 2026).
+Take the Akechi Railway from JR Ena Station; Iwamura is about 30 minutes away ([Iwamura](https://iwamura.jp/access), as of December 2026).
 
 ### How long does it take to see Iwamura and the castle ruins?
 

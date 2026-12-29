@@ -88,6 +88,8 @@ Still deciding? See [Is Hida Furukawa worth visiting?](is-hida-furukawa-worth-vi
 
 Leaving for Nagoya? See [Takayama to Nagoya](takayama-to-nagoya.html) for bus and train times.
 
+Leaving for Kyoto or Osaka? See [Takayama to Kyoto and Osaka](takayama-to-kyoto-osaka.html) for bus and train times.
+
 ## FAQ
 
 ### Is one day enough for Takayama?

@@ -82,6 +82,8 @@ Stopping at Gero Onsen on the way? See [Osaka or Kyoto to Gero Onsen](osaka-kyot
 
 Going on to Shirakawa-go? See [Osaka or Kyoto to Shirakawa-go](osaka-kyoto-to-shirakawa-go.html).
 
+Heading back? See [Takayama to Kyoto and Osaka](takayama-to-kyoto-osaka.html) for the return bus timetable.
+
 ## FAQ
 
 ### How long does it take from Osaka to Takayama?

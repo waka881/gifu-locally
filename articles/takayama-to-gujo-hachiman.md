@@ -72,6 +72,8 @@ Heading straight to Shirakawa-go instead? See [Gujo Hachiman to Shirakawa-go](gu
 
 Going all the way to Nagoya? See [Takayama to Nagoya](takayama-to-nagoya.html) for the full bus timetable.
 
+Continuing to Kyoto or Osaka? See [Takayama to Kyoto and Osaka](takayama-to-kyoto-osaka.html).
+
 ## FAQ
 
 ### How long is the bus from Takayama to Gujo Hachiman?
