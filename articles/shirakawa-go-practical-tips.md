@@ -3,7 +3,7 @@ title: "Shirakawa-go Practical Tips: Luggage Lockers, Entry Fees, Money Exchange
 description: "What to know before Shirakawa-go: walking the village is free, coin lockers at the bus terminal cost ¥500–¥1,000, there are no trash cans, the observatory shuttle costs ¥200 cash, and there is a currency exchange machine. From the Shirakawa-go Tourist Association's FAQ."
 summary: Walking around Shirakawa-go is free and takes about 2–3 hours, with individual houses charging ¥300–¥400 and the open-air museum ¥600; luggage goes in coin lockers at Shirakawago Bus Terminal (8:00–17:00, ¥500 small or medium, ¥1,000 large) or the storage service next door, the village has no trash cans, the observatory shuttle runs from in front of Wada House every 20 minutes from 10:00 to 14:40 for ¥200 cash, and an exchange machine at the bus terminal converts 12 currencies to yen.
 status: 公開
-facts_checked: 2026-11-18
+facts_checked: 2026-12-30
 cta: https://www.klook.com/activity/91141-takayama-shirakawa-go-one-day-bus-tour-takayama/|Shirakawa-go with an English guide|A guided day from Takayama: Takayama Jinya, the old town and Shirakawa-go. Check dates and price on Klook.|See tour
 image: Ogimachi Village-02.jpg
 image_alt: Thatched gassho-style farmhouses in Ogimachi, Shirakawa-go
@@ -30,11 +30,11 @@ Shirakawa-go is a working village, so a few practical things work differently fr
 | Rain | Umbrellas and raincoats sold at the bus terminal, ¥500 each |
 | Wheelchairs | Free: 2 at the bus terminal, 4 at the Seseragi parking information center |
 
-*Source: [Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of November 2026.*
+*Source: [Shirakawa-go Tourist Association FAQ](https://shirakawa-go.gr.jp/en/faq/5/), as of December 2026.*
 
 ## How long do you need, and what does it cost?
 
-The Tourist Association says walking around the village takes about 2–3 hours. Walking around is free; entering individual houses and facilities costs ¥300–¥400 per person, and the open-air museum costs ¥600. There is no sightseeing bus inside the village, because everything is within walking distance ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/faq/5/), as of November 2026).
+The Tourist Association says walking around the village takes about 2–3 hours. Walking around is free; entering individual houses and facilities costs ¥300–¥400 per person, and the open-air museum costs ¥600. There is no sightseeing bus inside the village, because everything is within walking distance ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/faq/5/), as of December 2026).
 
 ## Where can you leave luggage?
 
@@ -64,7 +64,7 @@ Travelling with children? See [Shirakawa-go with kids](shirakawa-go-with-kids.ht
 
 ### Are there coin lockers in Shirakawa-go?
 
-Yes, at Shirakawago Bus Terminal, 8:00–17:00: ¥500 for small or medium boxes and ¥1,000 for large ones, plus a luggage storage service next door until 17:00 ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/faq/5/), as of November 2026).
+Yes, at Shirakawago Bus Terminal, 8:00–17:00: ¥500 for small or medium boxes and ¥1,000 for large ones, plus a luggage storage service next door until 17:00 ([Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/faq/5/), as of December 2026).
 
 ### Is there an entrance fee for Shirakawa-go?
 

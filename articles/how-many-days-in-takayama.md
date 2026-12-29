@@ -90,6 +90,8 @@ Leaving for Nagoya? See [Takayama to Nagoya](takayama-to-nagoya.html) for bus an
 
 Leaving for Kyoto or Osaka? See [Takayama to Kyoto and Osaka](takayama-to-kyoto-osaka.html) for bus and train times.
 
+Leaving for Tokyo? See [Takayama to Tokyo](takayama-to-tokyo.html) for bus and train times.
+
 ## FAQ
 
 ### Is one day enough for Takayama?

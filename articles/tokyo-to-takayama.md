@@ -74,6 +74,8 @@ Stopping at a hot spring on the way? See [Tokyo to Gero Onsen](tokyo-to-gero-ons
 
 Stopping in Nagano on the way? See [Nagano to Takayama](nagano-to-takayama.html) for the routes via Matsumoto and Toyama.
 
+Heading back? See [Takayama to Tokyo](takayama-to-tokyo.html) for the return bus timetable.
+
 ## FAQ
 
 ### How long does it take from Tokyo to Takayama?

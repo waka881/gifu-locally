@@ -51,6 +51,8 @@ Starting in Nagoya? See [Nagoya to Okuhida Onsen](nagoya-to-okuhida-onsen.html) 
 
 Coming from Nagano or Matsumoto? See [Nagano to Takayama](nagano-to-takayama.html); the bus stops at Hirayu Onsen on the way.
 
+Heading to Tokyo from Hirayu? See [Takayama to Tokyo](takayama-to-tokyo.html): the Shinjuku buses stop at Hirayu Onsen.
+
 ## FAQ
 
 ### How much is the bus from Takayama to Hirayu Onsen?

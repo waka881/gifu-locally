@@ -74,6 +74,8 @@ For the opposite direction, see [Nagoya to Takayama](takayama-from-nagoya.html).
 
 Going on to Kyoto or Osaka? See [Takayama to Kyoto and Osaka](takayama-to-kyoto-osaka.html) for the direct buses.
 
+Going on to Tokyo? See [Takayama to Tokyo](takayama-to-tokyo.html) for the Shinjuku bus and trains.
+
 ## FAQ
 
 ### How long is the bus from Takayama to Nagoya?
