@@ -57,6 +57,8 @@ Coming from Kanazawa? See [Kanazawa to Gero Onsen](kanazawa-to-gero-onsen.html).
 
 Continuing to Nagoya? See [Takayama to Nagoya](takayama-to-nagoya.html) for bus and train times.
 
+Deciding where to stay? See [Takayama or Gero Onsen?](takayama-or-gero-onsen.html).
+
 ## FAQ
 
 ### How far is Gero Onsen from Takayama?

@@ -73,6 +73,8 @@ Arriving from Kanazawa? See [Kanazawa to Gero Onsen](kanazawa-to-gero-onsen.html
 
 Travelling with children? See [Gero Onsen with kids](gero-onsen-with-kids.html) for child bath prices and a family plan.
 
+Torn between Gero and Takayama? See [Takayama or Gero Onsen?](takayama-or-gero-onsen.html).
+
 ## FAQ
 
 ### How many ryokan are there in Gero Onsen?

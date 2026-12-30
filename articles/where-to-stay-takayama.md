@@ -126,6 +126,8 @@ Budgeting? See [Takayama accommodation tax](takayama-accommodation-tax.html) for
 
 Travelling with children? See [Takayama with kids](takayama-with-kids.html) for child prices and family tips.
 
+Torn between Takayama and Gero? See [Takayama or Gero Onsen?](takayama-or-gero-onsen.html).
+
 ## FAQ
 
 ### Is it better to stay near Takayama Station or in the old town?

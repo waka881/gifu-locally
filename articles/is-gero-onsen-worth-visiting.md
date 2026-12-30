@@ -75,6 +75,8 @@ Weighing the mountain alternative? See [Is Okuhida worth visiting?](is-okuhida-w
 
 Travelling with children? See [Gero Onsen with kids](gero-onsen-with-kids.html) for child bath prices and a family plan.
 
+Deciding where to stay? See [Takayama or Gero Onsen?](takayama-or-gero-onsen.html).
+
 ## FAQ
 
 ### Is Gero Onsen worth a day trip from Nagoya?
