@@ -99,6 +99,8 @@ If you are continuing to Kanazawa instead, buses run on from Shirakawa-go; see o
 
 **Morning markets:** hours and which one to visit are in our [Takayama morning market guide](takayama-morning-market.html).
 
+Have a third day? See the [Takayama 3-day itinerary](takayama-3-day-itinerary.html) with Okuhida or Hida Furukawa.
+
 ## FAQ
 
 ### Is 2 days in Takayama enough?

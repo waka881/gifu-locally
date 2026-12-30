@@ -92,6 +92,8 @@ Leaving for Kyoto or Osaka? See [Takayama to Kyoto and Osaka](takayama-to-kyoto-
 
 Leaving for Tokyo? See [Takayama to Tokyo](takayama-to-tokyo.html) for bus and train times.
 
+Planning three days? See the [Takayama 3-day itinerary](takayama-3-day-itinerary.html).
+
 ## FAQ
 
 ### Is one day enough for Takayama?

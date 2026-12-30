@@ -94,6 +94,8 @@ Coming from Nagoya? See [Nagoya to Okuhida Onsen and the Shinhotaka Ropeway](nag
 
 Travelling with children? See [Okuhida with kids](okuhida-with-kids.html) for child ropeway and bus prices.
 
+Fitting the ropeway into a longer stay? See the [Takayama 3-day itinerary](takayama-3-day-itinerary.html).
+
 ## FAQ
 
 ### How much is the Shinhotaka Ropeway?

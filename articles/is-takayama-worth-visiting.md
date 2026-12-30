@@ -61,6 +61,8 @@ Deciding when to go? See the [best time to visit Takayama](best-time-to-visit-ta
 
 Looking for a smaller castle town too? See [Is Gujo Hachiman worth visiting?](is-gujo-hachiman-worth-visiting.html).
 
+Planning a longer stay? See the [Takayama 3-day itinerary](takayama-3-day-itinerary.html).
+
 ## FAQ
 
 ### Is Takayama worth visiting?
