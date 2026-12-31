@@ -3,7 +3,7 @@ title: "Gifu in Winter 2026–27: Shirakawa-go, Takayama, Okuhida Onsen and Gett
 description: "Plan a Gifu winter trip: Shirakawa-go light-up 2027 dates, Takayama illuminations, Okuhida onsen, Gero fireworks and snow-safe transport."
 summary: The 41st Shirakawa-go Light-Up is listed for January 11, 17, 24 and 31, 2027, and it is a fully advance-reservation event: you can't join by turning up on the day. Takayama is a winter base about 2 hours 20 minutes from Nagoya Station on the Limited Express Hida, with buses to Shirakawa-go and Okuhida, where the Shinhotaka Ropeway round trip costs 3,800 yen for adults. Snow tires are required to drive to the Shinhotaka Ropeway, Takayama asks visitors not to drive rental cars on normal tires in winter, and Takayama–Shirakawa-go buses can run two hours or more late, so build spare time into each day.
 status: 公開
-facts_checked: 2026-11-18
+facts_checked: 2026-12-31
 cta: https://www.klook.com/activity/15800-takayama-shirakawa-go-day-trip-nagoya/|Leave the snowy roads to someone else|Takayama and Shirakawa-go day trip from Nagoya. Check winter dates and itinerary on Klook.|Check dates
 image: Snow in Ogimachi Area, Shirakawa village, Gifu.JPG
 image_alt: Snow in the Ogimachi area of Shirakawa-go
@@ -23,7 +23,8 @@ The Shirakawa-go light-up is the village's best-known winter event. For a few ev
 
 Visiting during the light-up takes planning:
 
-- **It is a reservation-only event.** For the previous (2026) edition, Gifu Prefecture's tourism site described it as held under a fully advance-reservation system, with no same-day visits (as of October 2026, [Gifu Prefecture Tourism Federation](https://www.kankou-gifu.jp/event/detail_1287.html)). Expect the same approach for 2027 and confirm the rules on the [association's website](https://shirakawa-go.gr.jp/en/).
+- **It is a reservation-only event.** For January 11, 17, 24 and 31, 2027, Gifu Prefecture's tourism site says the light-up is held under a fully advance-reservation system and you cannot join if you just turn up on the day (as of December 2026, [Gifu Prefecture Tourism Federation](https://www.kankou-gifu.jp/event/detail_1287.html)). Confirm the rules on the [association's website](https://shirakawa-go.gr.jp/en/).
+- **Rooms and second-round parking are sold out.** The Tourist Association lists additional light-up accommodation and the second round of car parking reservations (from December 1) as sold out (as of December 2026, [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/)). Without a car or room, the realistic option is a tour such as Nohi Bus's from Takayama: ¥13,000–¥16,000, booked online only, with no waiting list (as of December 2026, [Nohi Bus](https://www.nouhibus.co.jp/shirakawa_lightup_2027en/)).
 - **Car parking:** The first round of regular car parking reservations (from September 10) is listed as **sold out** (as of October 2026, [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/)).
 - **Accommodation:** Rooms handled by the Tourist Association are allocated **by lottery**, not first come, first served (as of October 2026, [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/)).
 - **Tour buses:** A tour bus reservation system starts at Seseragi Park Oro Parking from December 1, 2026. This applies to buses, not private cars (as of October 2026, [Shirakawa-go Tourist Association](https://shirakawa-go.gr.jp/en/)).
@@ -125,7 +126,7 @@ The Shirakawa-go Tourist Association lists the 41st Light-Up on January 11, Janu
 
 ### Do you need a reservation for the Shirakawa-go light-up?
 
-For the 2026 edition, Gifu Prefecture's tourism site described the light-up as held under a fully advance-reservation system, with no same-day visits (as of October 2026, [Gifu Prefecture Tourism Federation](https://www.kankou-gifu.jp/event/detail_1287.html)). Confirm the 2027 rules on the [association's website](https://shirakawa-go.gr.jp/en/).
+Yes. Gifu Prefecture's tourism site says the 2027 light-up (January 11, 17, 24 and 31) is fully advance-reservation only, with no same-day entry (as of December 2026, [Gifu Prefecture Tourism Federation](https://www.kankou-gifu.jp/event/detail_1287.html)). Confirm the rules on the [association's website](https://shirakawa-go.gr.jp/en/).
 
 ### Is the Shinhotaka Ropeway open in winter?
 

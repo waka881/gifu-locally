@@ -77,6 +77,8 @@ Travelling with children? See [Gero Onsen with kids](gero-onsen-with-kids.html) 
 
 Deciding where to stay? See [Takayama or Gero Onsen?](takayama-or-gero-onsen.html).
 
+Staying one night? Follow the [Gero Onsen one-night itinerary](gero-onsen-one-night-itinerary.html).
+
 ## FAQ
 
 ### Is Gero Onsen worth a day trip from Nagoya?

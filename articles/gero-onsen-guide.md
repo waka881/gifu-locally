@@ -141,6 +141,8 @@ Travelling from Tokyo? Our [Tokyo to Gero Onsen guide](tokyo-to-gero-onsen.html)
 
 Going on to Shirakawa-go? See [Gero Onsen to Shirakawa-go](gero-onsen-to-shirakawa-go.html) for the train-and-bus connection via Takayama.
 
+Planning an overnight stop? See the [Gero Onsen one-night itinerary](gero-onsen-one-night-itinerary.html).
+
 ## FAQ
 
 ### How much is the train from Nagoya to Gero Onsen?

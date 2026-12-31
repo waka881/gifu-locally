@@ -75,6 +75,8 @@ Travelling with children? See [Gero Onsen with kids](gero-onsen-with-kids.html) 
 
 Torn between Gero and Takayama? See [Takayama or Gero Onsen?](takayama-or-gero-onsen.html).
 
+For a plan around your stay, see the [Gero Onsen one-night itinerary](gero-onsen-one-night-itinerary.html).
+
 ## FAQ
 
 ### How many ryokan are there in Gero Onsen?

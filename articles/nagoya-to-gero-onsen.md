@@ -92,6 +92,8 @@ Visiting in winter? [Gero Onsen winter fireworks](gero-onsen-winter-fireworks.ht
 
 Coming from Tokyo? See [Tokyo to Gero Onsen](tokyo-to-gero-onsen.html) for the Shinkansen connection and the Japan Rail Pass catch.
 
+Staying the night? See the [Gero Onsen one-night itinerary](gero-onsen-one-night-itinerary.html).
+
 ## FAQ
 
 ### How long does it take from Nagoya to Gero Onsen?
