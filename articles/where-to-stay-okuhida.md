@@ -71,6 +71,8 @@ Not sure Okuhida is for you? See [Is Okuhida worth visiting?](is-okuhida-worth-v
 
 Travelling with children? See [Okuhida with kids](okuhida-with-kids.html) for child ropeway and bus prices.
 
+Planning your night? See the [Okuhida one-night itinerary](okuhida-one-night-itinerary.html).
+
 ## FAQ
 
 ### What are the five Okuhida hot spring villages?

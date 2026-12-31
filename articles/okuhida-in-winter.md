@@ -85,6 +85,8 @@ Coming from Hakuba? See [Hakuba to Takayama](hakuba-to-takayama.html); the Matsu
 
 For a year-round view, see [Is Okuhida worth visiting?](is-okuhida-worth-visiting.html).
 
+For a full overnight plan, see the [Okuhida one-night itinerary](okuhida-one-night-itinerary.html).
+
 ## FAQ
 
 ### When are the Okuhida ice illuminations in 2026–27?

@@ -72,6 +72,8 @@ Hirayu Onsen has the easiest bus connections, Shinhotaka is closest to the ropew
 
 Travelling with children? See [Okuhida with kids](okuhida-with-kids.html) for child ropeway and bus prices.
 
+Staying over? Follow the [Okuhida one-night itinerary](okuhida-one-night-itinerary.html).
+
 ## FAQ
 
 ### Is Okuhida worth visiting in winter?

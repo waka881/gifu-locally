@@ -67,6 +67,8 @@ Just going to Hirayu? See [Takayama to Hirayu Onsen](takayama-to-hirayu-onsen.ht
 
 Travelling from Nagoya? See [Nagoya to Okuhida Onsen](nagoya-to-okuhida-onsen.html) for the leg to Takayama.
 
+Using the pass for an overnight trip? See the [Okuhida one-night itinerary](okuhida-one-night-itinerary.html).
+
 ## FAQ
 
 ### How much is the Okuhida Marugoto Value Ticket?
