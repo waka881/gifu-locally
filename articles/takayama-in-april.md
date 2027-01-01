@@ -66,6 +66,8 @@ Going later in spring? See [Takayama in May](takayama-in-may.html) for Kamikochi
 
 Early April also brings the end of the hina doll displays and the Ikibina procession on April 3; see [Takayama Hina Matsuri](takayama-hina-matsuri.html).
 
+Heading into the mountains? See [Kamikochi in April](kamikochi-in-april.html).
+
 ## FAQ
 
 ### When is the Takayama Spring Festival in 2027?

@@ -3,7 +3,7 @@ title: "Usuzumi Cherry Blossom (Neodani Usuzumi-zakura): How to Get There, Light
 description: "The Neodani Usuzumi-zakura in Motosu, Gifu, is a cherry tree over 1,500 years old and one of Japan's Three Great Cherry Trees. Tarumi Railway from Ogaki (about 1 hour), then 15 minutes on foot; 700 parking spaces; the 2026 light-up ran March 13–April 19, 18:40–21:00."
 summary: The Neodani Usuzumi-zakura in Usuzumi Park, Motosu City, is a cherry tree over 1,500 years old (17.3 m tall, a National Natural Monument and one of Japan's Three Great Cherry Trees) whose blossoms turn from pale pink to white to a pale ink colour; reach it by the Tarumi Railway from JR Ogaki to Tarumi Station (about 1 hour, few trains) and a 15-minute walk, or about 30 minutes by car from Motosu IC, and check the city's bloom report before you go, since in 2026 the petals had already fallen by April 8.
 status: 公開
-facts_checked: 2026-11-19
+facts_checked: 2027-01-02
 cta: https://www.klook.com/en-US/destination/c6370-gifu/3-hotel/|Stay in Gifu for cherry season|Base yourself in Gifu City or near Ogaki for an early start to Usuzumi Park. Compare hotels on Klook.|See stays
 image: Usuzumi zakura.jpg
 image_alt: The Neodani Usuzumi-zakura cherry tree in bloom in Motosu, Gifu
@@ -78,4 +78,4 @@ There is no fixed date; check Motosu City's bloom-status page or live camera. In
 Yes, city temporary parking for about 700 cars, open 24 hours; roads nearby get crowded in the season ([Motosu City](https://www.city.motosu.lg.jp/0000000221.html), as of November 2026).
 
 ---
-*Bloom dates, light-up times and trains change every year. Check Motosu City's bloom page before you go. Facts last checked: 2026-11-19.*
+*Bloom dates, light-up times and trains change every year. Check Motosu City's bloom page before you go. Facts last checked: 2027-01-02.*

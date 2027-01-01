@@ -70,6 +70,8 @@ A day trip works from Takayama or Matsumoto, but an early start and an evening b
 
 Travelling with children? See [Kamikochi with kids](kamikochi-with-kids.html) for easy walks and child bus fares.
 
+Going early in the season? See [Kamikochi in April](kamikochi-in-april.html).
+
 ## FAQ
 
 ### When is Kamikochi open in 2027?

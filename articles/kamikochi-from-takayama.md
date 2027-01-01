@@ -117,6 +117,8 @@ Not sure it's worth the trip? See [Is Kamikochi worth visiting?](is-kamikochi-wo
 
 Travelling with children? See [Kamikochi with kids](kamikochi-with-kids.html) for easy walks and child bus fares.
 
+Travelling at the start of the season? See [Kamikochi in April](kamikochi-in-april.html) for opening dates and bus service.
+
 ## FAQ
 
 ### How long does it take from Takayama to Kamikochi?

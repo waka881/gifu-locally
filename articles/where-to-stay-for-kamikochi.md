@@ -55,6 +55,8 @@ Arriving from Matsumoto? See [Kamikochi from Matsumoto](kamikochi-from-matsumoto
 
 Planning whether to go at all? See [Is Kamikochi worth visiting?](is-kamikochi-worth-visiting.html).
 
+Visiting at the start of the season? See [Kamikochi in April](kamikochi-in-april.html).
+
 ## FAQ
 
 ### Is it better to stay in Kamikochi or Takayama?
