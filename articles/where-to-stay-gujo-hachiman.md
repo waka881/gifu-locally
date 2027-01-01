@@ -51,6 +51,8 @@ Arriving from Gifu City? See [Gifu City to Gujo Hachiman by bus](gifu-city-to-gu
 
 Flying in? See [Centrair Airport to Gujo Hachiman](centrair-airport-to-gujo-hachiman.html) for the train-and-bus combo ticket.
 
+Planning your night? See the [Gujo Hachiman one-night itinerary](gujo-hachiman-one-night-itinerary.html).
+
 ## FAQ
 
 ### Are there hotels in Gujo Hachiman?

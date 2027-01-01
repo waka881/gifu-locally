@@ -65,6 +65,8 @@ Visiting in summer? Stay for [Gujo Odori](gujo-odori.html), the town's dance fes
 
 To spend the evening in town too, see [where to stay in Gujo Hachiman](where-to-stay-gujo-hachiman.html).
 
+Fitting a workshop into an overnight stay? See the [Gujo Hachiman one-night itinerary](gujo-hachiman-one-night-itinerary.html).
+
 ## FAQ
 
 ### Why is Gujo Hachiman famous for food samples?

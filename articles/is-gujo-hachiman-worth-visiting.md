@@ -77,6 +77,8 @@ For a night in town, see [where to stay in Gujo Hachiman](where-to-stay-gujo-hac
 
 Starting from Gifu City? Our [Gifu City to Gujo Hachiman bus guide](gifu-city-to-gujo-hachiman.html) has the timetable both ways.
 
+Staying over? Follow the [Gujo Hachiman one-night itinerary](gujo-hachiman-one-night-itinerary.html).
+
 ## FAQ
 
 ### Is Gujo Hachiman worth a day trip from Nagoya?
