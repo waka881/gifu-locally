@@ -53,6 +53,8 @@ Takayama is the easiest base from the Gifu side; the bus leaves from the termina
 
 **Before you go:** you'll rely on your phone for bus times in the mountains. Our [Japan eSIM guide](japan-esim-takayama.html) explains how much data to get; [Yesim's Japan plans](https://yesim.tpk.lu/T6xnCd9w) start at $4.07 for 1 GB, valid 30 days from first connection (as of December 2026).
 
+Going a little later? See [Kamikochi in May](kamikochi-in-may.html) for Golden Week buses.
+
 ## FAQ
 
 ### When does Kamikochi open in 2027?

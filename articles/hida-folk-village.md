@@ -3,7 +3,7 @@ title: "Hida Folk Village (Hida no Sato): Tickets, Bus from Takayama and Is It W
 description: "Hida Folk Village in Takayama: over 30 thatched and shingled farmhouses on a hillside, open 8:30–17:00, ¥700 for adults, 10 minutes by Sarubobo Bus (¥210) from Takayama Station, the ¥1,000 bus-and-entry combination ticket and the winter illumination."
 summary: Hida Folk Village (Hida no Sato) is an open-air museum of more than 30 traditional Hida buildings, including thatched farmhouses you can walk into, open every day 8:30–17:00 for ¥700 (adults); it is about 10 minutes from the Takayama Nohi Bus Center on the Sarubobo Bus (¥210 each way), or ¥1,000 for Nohi Bus's combination ticket with round-trip bus and entry. It is worth it if you won't reach Shirakawa-go, or want a quieter look at thatched houses close to Takayama.
 status: 公開
-facts_checked: 2026-11-20
+facts_checked: 2027-01-02
 cta: https://www.klook.com/en-US/destination/p50003173-takayama-station/3-hotel/|Stay in Takayama for the Folk Village|The bus to Hida Folk Village leaves from the bus center next to JR Takayama Station. Compare hotels nearby on Klook.|See stays
 image: JP-Takayama-hida-no-sato-2.jpg
 image_alt: Thatched farmhouses at Hida Folk Village in Takayama

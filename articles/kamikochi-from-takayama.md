@@ -119,6 +119,8 @@ Travelling with children? See [Kamikochi with kids](kamikochi-with-kids.html) fo
 
 Travelling at the start of the season? See [Kamikochi in April](kamikochi-in-april.html) for opening dates and bus service.
 
+Travelling around Golden Week? See [Kamikochi in May](kamikochi-in-may.html).
+
 ## FAQ
 
 ### How long does it take from Takayama to Kamikochi?

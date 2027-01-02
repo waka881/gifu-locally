@@ -72,6 +72,8 @@ Travelling with children? See [Kamikochi with kids](kamikochi-with-kids.html) fo
 
 Going early in the season? See [Kamikochi in April](kamikochi-in-april.html).
 
+Going in spring? See [Kamikochi in May](kamikochi-in-may.html).
+
 ## FAQ
 
 ### When is Kamikochi open in 2027?

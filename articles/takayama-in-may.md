@@ -68,6 +68,8 @@ For the month before, see [Takayama in April](takayama-in-april.html), with the 
 
 Going later? See [Takayama in summer](takayama-in-summer.html) for June to August weather and the summer Kamikochi buses.
 
+Adding the mountains? See [Kamikochi in May](kamikochi-in-may.html).
+
 ## FAQ
 
 ### Is May a good time to visit Takayama?
